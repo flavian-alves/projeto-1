@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    top: 0; bottom: 0; right: 0; left: 0;
+}
+body{
+    
+    background-color: #000409;
+}
+
+header{
+    position: fixed;     /* Fixa o elemento na tela durante a rolagem */
+    top: 0;              /* Alinha o elemento no topo exato */
+    left: 0;             /* Alinha à esquerda */
+    width: 100%;         /* Faz o elemento ocupar toda a largura (opcional) */
+    background: linear-gradient(to bottom, #000000, #00000000);
+    /* background: none;    Remove qualquer cor ou imagem de fundo */
+    height: 5vw;
+    display: flex;
+    align-items: center;
+    z-index: 999; /* Garante que o header fique no topo */
+    justify-content: space-between;
+}
+#logosite{
+    padding-left: 20px;
+    width: 10vw;
+    min-width: 90px;   /* Limite mínimo (a imagem não encolhe menos que isso) */
+    max-width: 200px;   /* Limite máximo (a imagem não expande mais que isso) */
+   
+}
+.menu{
+    height: 5vw;
+    list-style: none;
+    padding-right: 20px;
+    display: flex;
+    color: aliceblue;
+    gap: 2vw;               /* Cria um espaçamento uniforme entre os itens do menu */
+    justify-content: center; /* Alinha os itens ao centro (ou space-around / flex-start) */
+    align-items: center;  /* Alinha os links verticalmente no centro do nav */
+    
+}
+.menu li{
+    height: 4vw;
+    display: flex;
+    justify-content: center; /* Alinha os itens ao centro (ou space-around / flex-start) */
+    align-items: center;  /* Alinha os links verticalmente no centro do nav */
+
+
+}
+.menu li a{
+    justify-content: center; /* Alinha os itens ao centro (ou space-around / flex-start) */
+    align-items: center;  /* Alinha os links verticalmente no centro do nav */
+    color: inherit; /* Usa a cor padrão do texto ao redor */
+    text-decoration: none; /* Remove o sublinhado */
+    
+    justify-content: center; /* Alinha os itens ao centro (ou space-around / flex-start) */
+    align-items: center;  /* Alinha os links verticalmente no centro do nav */
+    width: auto;
+
+}
+.menu li:hover {
+    border-bottom: 2px solid #82c302; /* Espessura, estilo e cor */
+    
+    
+}
+
+
+.menu li a:hover {
+    text-shadow: 0px 0px 4px #82c302; /* Sombra no texto */
+}
+
+main{
+    
+}
+.inicio{
+    background-image: url('../img/imagem-inicio.png');
+    height: 85vh;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.tituloinicio{
+    padding-top: 25vh;
+    padding-left: 10vw;
+    font-size: clamp(1.5rem, 3vw, 3rem);
+    color: aliceblue;
+    text-shadow: 0px 0px 3px #000000;
+}
+#titulo-inicio{
+    color: #82c302;
+}
