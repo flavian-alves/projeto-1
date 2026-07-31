@@ -1,8 +1,14 @@
 * {
     margin: 0;
     padding: 0;
-    font-family: "Plus Jakarta Sans", sans-serif;
-    top: 0; bottom: 0; right: 0; left: 0;
+    font-family: "Inter", sans-serif;
+}
+h2{
+    
+    font-weight: 400;
+}
+h3{
+    font-weight: 200;
 }
 body{
     
@@ -32,19 +38,20 @@ header{
 .menu{
     height: 5vw;
     list-style: none;
-    padding-right: 20px;
+    padding-right: 15vw;
     display: flex;
     color: aliceblue;
-    gap: 2vw;               /* Cria um espaçamento uniforme entre os itens do menu */
+    gap: 10vw;               /* Cria um espaçamento uniforme entre os itens do menu */
     justify-content: center; /* Alinha os itens ao centro (ou space-around / flex-start) */
     align-items: center;  /* Alinha os links verticalmente no centro do nav */
     
 }
 .menu li{
-    height: 4vw;
+    height: 3vw;
     display: flex;
     justify-content: center; /* Alinha os itens ao centro (ou space-around / flex-start) */
     align-items: center;  /* Alinha os links verticalmente no centro do nav */
+    letter-spacing: 2px;
 
 
 }
@@ -53,9 +60,6 @@ header{
     align-items: center;  /* Alinha os links verticalmente no centro do nav */
     color: inherit; /* Usa a cor padrão do texto ao redor */
     text-decoration: none; /* Remove o sublinhado */
-    
-    justify-content: center; /* Alinha os itens ao centro (ou space-around / flex-start) */
-    align-items: center;  /* Alinha os links verticalmente no centro do nav */
     width: auto;
 
 }
@@ -71,23 +75,118 @@ header{
 }
 
 main{
+    display: flex;
+    flex-direction: column;
     
 }
-.inicio{
+.inicio1{
+    display: flex;
+    flex-direction: column;
     background-image: url('../img/imagem-inicio.png');
-    height: 85vh;
+    min-height: 85vh; /* faz com que a div não acabe antes de caber tudo*/
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
 }
 
-.tituloinicio{
-    padding-top: 25vh;
-    padding-left: 10vw;
-    font-size: clamp(1.5rem, 3vw, 3rem);
+.tituloinicioh1{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    margin-left: 5vw;
+    font-size: clamp(1.6rem, 3vw, 7rem);
     color: aliceblue;
-    text-shadow: 0px 0px 3px #000000;
+    text-shadow: 1px 1px 3px #000000;
 }
-#titulo-inicio{
+.tituloinicioh1:hover{
+    text-shadow: 1px 1px 6px #005c00;
+}
+.verde-tituloh1{
+    font-family: "Plus Jakarta Sans", sans-serif;
     color: #82c302;
+}
+
+.tituloinicioh2{
+    padding-top: 5vh;
+    margin-left: 5vw;
+    color: aliceblue;
+    font-size: clamp(0.7rem, 1.3vw, 2.4rem);
+    line-height: 1.7;
+}
+#textobotaoinicio{
+    font-size: clamp(0.5rem, 0.9vw, 0.9rem);
+    
+}
+.botaotituloh3{
+    margin-top: 25vh;
+    margin-left: 5vw;
+    margin-bottom: 3vh;
+    padding: 0px 15px;
+    color: aliceblue;
+    display: flex;
+    width: fit-content;
+    align-items: center;
+    background-color: #202224;
+    border-radius: 20vw;
+    gap: 2px;
+    
+    
+}
+
+.imgsinicio{
+    position: relative;
+    margin-top: 3vh;
+    margin-left: 7.5vw;
+    display: flex;
+    width: 4.5vw;
+    justify-content: space-between;
+    gap: 5vw;
+    min-width: 50px;   /* Limite mínimo (a imagem não encolhe menos que isso) */
+    max-width: 4.5vw;   /* Limite máximo (a imagem não expande mais que isso) */
+}
+
+.imgsinicio img{
+    padding-right: 4vw;
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+
+.traçoimg{
+    border-right: 1px solid aliceblue;
+    
+}
+.dicas{
+    display: flex;
+    flex-direction: column;
+    background-color: aliceblue;
+    border-top-left-radius: 2vw;
+    border-top-right-radius: 2vw;
+        margin-left: 4vw;
+    margin-right: 4vw;
+
+}
+
+.dicas1{
+    padding: 20px 5vh;
+    display: flex;
+    justify-content: space-between;
+}
+.dicas2 h1{
+    font-size: clamp(1.0rem, 1.4vw, 1.4rem);
+}
+.dicas2{
+    display: flex;
+    justify-content: space-between;
+    gap: 5vw;
+    flex: 1;
+}
+.dicas3{
+    flex: 2;
+}
+.treinos{
+    padding: 10px 5vh;
+    background-color: aliceblue;
+    margin-left: 4vw;
+    margin-right: 4vw;
+    display: flex;
+    justify-content: space-between;
 }
