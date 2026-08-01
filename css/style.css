@@ -157,10 +157,10 @@ main{
 .dicas{
     display: flex;
     flex-direction: column;
-    background-color: aliceblue;
+    background-color: white;
     border-top-left-radius: 2vw;
     border-top-right-radius: 2vw;
-        margin-left: 4vw;
+    margin-left: 4vw;
     margin-right: 4vw;
 
 }
@@ -177,10 +177,31 @@ main{
     display: flex;
     justify-content: space-between;
     gap: 5vw;
-    flex: 1;
+    flex: 2;
+    height: 20vh;
+}
+.dicas-encpesq{
+    display: flex;
+    flex-direction: column;
+}
+.dicasencontre{
+    width: 50vw;
+    display: flex;
+    justify-content: space-between;
+    
 }
 .dicas3{
-    flex: 2;
+    padding-left: 20px;
+    flex: 1;
+}
+.imgopcoesdicas2{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+.imgiconedicas2{
+
+    width: 10vw;
 }
 .treinos{
     padding: 10px 5vh;
