@@ -2,18 +2,7 @@
     margin: 0;
     padding: 0;
     font-family: "Inter", sans-serif;
-}
-@media (max-width: 900px){
-     .dicas2{
-        flex-direction: column;
-        align-items: center; /* opcional */
-    }
-
-    .dicas3{
-        margin-top: 20px;
-    }
-
-
+    box-sizing:border-box;
 }
 h2{
     
@@ -45,7 +34,9 @@ header{
     width: 10vw;
     min-width: 90px;   /* Limite mínimo (a imagem não encolhe menos que isso) */
     max-width: 200px;   /* Limite máximo (a imagem não expande mais que isso) */
-   
+    filter: drop-shadow(0 0 3px black);
+    
+    
 }
 .menu{
     height: 5vw;
@@ -64,8 +55,8 @@ header{
     justify-content: center; /* Alinha os itens ao centro (ou space-around / flex-start) */
     align-items: center;  /* Alinha os links verticalmente no centro do nav */
     letter-spacing: 2px;
-
-
+    
+    
 }
 .menu li a{
     justify-content: center; /* Alinha os itens ao centro (ou space-around / flex-start) */
@@ -73,7 +64,7 @@ header{
     color: inherit; /* Usa a cor padrão do texto ao redor */
     text-decoration: none; /* Remove o sublinhado */
     width: auto;
-
+    
 }
 .menu li:hover {
     border-bottom: 2px solid #82c302; /* Espessura, estilo e cor */
@@ -89,16 +80,19 @@ header{
 main{
     display: flex;
     flex-direction: column;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
     
 }
 .inicio1{
     display: flex;
     flex-direction: column;
     background-image: url('../img/imagem-inicio.png');
-    min-height: 85vh; /* faz com que a div não acabe antes de caber tudo*/
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
+    padding-bottom: 4vw;
 }
 
 .tituloinicioh1{
@@ -172,35 +166,55 @@ main{
     background-color: white;
     border-top-left-radius: 4vw;
     border-top-right-radius: 4vw;
-
-
+    
+    
 }
 
 .dicas1{
-    padding: 20px 8vw;
     display: flex;
     justify-content: space-between;
     align-items: center;
-
+    padding: 0px 8vw;
+    
 }
+.treinos1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.dicas2{
+    padding: 20px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    
+}
+
 .dicas2 h1{
     font-size: clamp(1.0rem, 1.4vw, 1.4rem);
 }
-.dicas2{
+.opcoesdicas{
+    width: 100%;
+}
+.treinos2{
     display: flex;
     justify-content: space-between;
-    gap: 5vw;
-    flex: 2;
-    padding-bottom: 3vw;
+    flex: 1;
+    padding: 20px 2vw 20px 8vw;
+}
+.treinos2 h1{
+    font-size: clamp(1.0rem, 1.4vw, 1.4rem);
 }
 .dicas-encpesq{
-
+    
     display: flex;
     flex-direction: column;
 }
-.dicasencontre{
-    padding: 2vw;
-    width: 50vw;
+.maintitulos{
+    padding: 2vw 2vw 2vw 0vw;
+    width: 100%;
     display: flex;
     justify-content: space-between;
     
@@ -208,50 +222,173 @@ main{
 .imgopcoesdicas2{
     display: flex;
     justify-content: space-between;
+    max-width: 100%;
+    gap: 20px;
+    
 }
-.treinos{
-    padding: 0px 5vw;
-    padding: 10px 5vh;
-    background-color: white;
+.imgopcoestreinos2{
     display: flex;
     justify-content: space-between;
-}
+    width: 100%;
+    gap: 20px;
 
-.cards{
+    
+}
+.treinos{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+}
+.cardsdicas{
     box-shadow: 2px 2px 4px #8382824d;
     border-radius: 0.7vw;
     height: auto;
     display: flex;
     flex-direction: column;
     align-items: center;
+    max-width: 100%;
+}
+.cardstreinos{
+    box-shadow: 2px 2px 4px #8382824d;
+    border-radius: 0.7vw;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 100%;
+}
+.cardsdicas:hover{
+    border: 2px solid #005c00;
 }
 .imgiconedicas2 {
-    padding: 10px 50px 10px 50px;
-    max-width: 4vw;
+    padding: 10px 50px;
     width: 5vw;  
 }
-.cardsh2{
+.imgiconetreino2{
+    border-radius: 0.7vw;
+    width: 80%;
+    margin-top: 10px;
+}
+.cardsdicash2{
     padding: 5px 10px 5px 10px;
     font-weight: 700;
     font-size: clamp(0.7rem, 1.3vw, 1.3rem);
 }
 
-.cardsh3{
+.cardsdicash3{
     padding: 5px 10px 20px 10px;
     font-weight: 500;
     color: #383b3f;
     font-size: clamp(0.7rem, 1.0vw, 1.0rem);
 }
 .dicas3{
+    display: flex;
+    justify-content: flex-end;
+
     flex: 1;
-    max-width: 50vw;
-    margin: 1vw;
-    padding-left: 2vw;
-    min-width: 20vw;
+    max-width: 90%;
+    padding: 5vh 2vw 0px 2vw;
+    
 }
 .imgrecom{
     border-radius: 2vw;
-    width: 100%;
+    width: 90%;
     height: auto;
     display: block;
 }
+.imgrecom:hover{
+    border: 2px solid #005c00;
+}
+
+.quemsomos{
+    max-width: 100%;
+    background-color: white;
+    padding: 20px 2vw 20px 8vw;
+    display: flex;
+    flex-direction: column;
+}
+
+
+@media (max-width: 1220px){
+    .botaotituloh3{
+        margin-top: 10vh;
+        max-width: 55vw;
+
+    }
+    #textobotaoinicio{
+        font-size: clamp(0.4rem, 1.4vw, 1.4rem);
+    
+    }
+    .dicas1{
+        display: flex;
+        flex-direction: column;
+        align-items: center; /* opcional */
+        justify-content: center;
+
+    }
+    .dicas2{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        max-width: 100%;
+    }
+    
+    .treinos1{
+        display: flex;
+        flex-direction: column;
+        align-items: center; /* opcional */
+    }
+
+   .dicasencontre h1{
+    padding: 10px;
+   }
+
+   .imgiconedicas2{
+    width: 80%;
+
+   }
+   .dicas3{
+    margin: 0%;
+    padding: 10px 0%;
+    max-width: 100%;
+    justify-content: center;
+   }
+
+   .treinos2{
+       display: flex;
+       justify-items: center;
+       align-items: center;
+   
+   }
+   .imgopcoestreinos2{
+    display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+        overflow-x: visible;
+        max-width: 95%;
+   }
+}
+@media (max-width: 500px){
+   
+    .imgopcoesdicas2,
+    .imgopcoestreinos2{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        overflow-x: visible;
+        max-width: 95%;
+    }
+
+    .cardsdicas,
+    .cardstreinos{
+        width: 100%;
+        max-width: none;
+        box-sizing: border-box;
+    }
+
+
+}
+
+
+
+/*Pressione Ctrl + Shift + H (Windows/Linux) ou Cmd + Shift + H (Mac) para abrir a aba de substituição global.Digite o nome antigo da classe no campo de busca.Digite o novo nome no campo de substituição.Clique no botão de Substituir Tudo (ícone com abas) para aplicar em todos os arquivos.*/
