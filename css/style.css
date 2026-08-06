@@ -21,7 +21,7 @@ header{
     top: 0;              /* Alinha o elemento no topo exato */
     left: 0;             /* Alinha à esquerda */
     width: 100%;         /* Faz o elemento ocupar toda a largura (opcional) */
-    background: linear-gradient(to bottom, #000000, #00000000);
+    background: linear-gradient(to bottom, #141d00c5, #00000000);
     /* background: none;    Remove qualquer cor ou imagem de fundo */
     height: 5vw;
     display: flex;
@@ -30,7 +30,7 @@ header{
     justify-content: space-between;
 }
 #logosite{
-    padding-left: 20px;
+    margin-left: 5vw;
     width: 10vw;
     min-width: 90px;   /* Limite mínimo (a imagem não encolhe menos que isso) */
     max-width: 200px;   /* Limite máximo (a imagem não expande mais que isso) */
@@ -55,7 +55,6 @@ header{
     justify-content: center; /* Alinha os itens ao centro (ou space-around / flex-start) */
     align-items: center;  /* Alinha os links verticalmente no centro do nav */
     letter-spacing: 2px;
-    
     
 }
 .menu li a{
@@ -92,7 +91,6 @@ main{
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
-    padding-bottom: 4vw;
 }
 
 .tituloinicioh1{
@@ -122,9 +120,7 @@ main{
     
 }
 .botaotituloh3{
-    margin-top: 25vh;
-    margin-left: 5vw;
-    margin-bottom: 3vh;
+    margin: 25vh 0px 3vh 5vw;
     padding: 0px 15px;
     color: aliceblue;
     display: flex;
@@ -138,28 +134,48 @@ main{
 }
 
 .imgsinicio{
-    position: relative;
-    margin-top: 3vh;
-    margin-left: 7.5vw;
+    margin: 5vh 0px 5vh 8vw;
     display: flex;
-    width: 4.5vw;
+    width: 10vw;
     justify-content: space-between;
     gap: 5vw;
-    min-width: 50px;   /* Limite mínimo (a imagem não encolhe menos que isso) */
-    max-width: 4.5vw;   /* Limite máximo (a imagem não expande mais que isso) */
+    min-width: 80px;   /* Limite mínimo (a imagem não encolhe menos que isso) */
+    max-width: 20vw;   /* Limite máximo (a imagem não expande mais que isso) */
 }
 
 .imgsinicio img{
-    padding-right: 4vw;
     height: 100%;
     width: 100%;
-    object-fit: contain;
+    /*object-fit: contain; DESATIVEI ISSO POIS ESTAVA APERTANDO OS ICONES*/
+}
+.imgiconesinicio{
+    display: flex;
+    flex-direction: column;
+    width: 30vw;
+    justify-content: center;
+    align-items: center;
 }
 
-.traçoimg{
-    border-right: 1px solid aliceblue;
-    
+.imgiconesinicio h2{
+    padding: 10px;
+    font-size: clamp(0.6rem, 1.0vw, 1.0rem);
+    color: #82c302;
+    padding-right: 5vw;
+    padding-left: 2.5vw;
 }
+.tracoimg{
+    padding-right: 5vw;
+    padding-left: 2.5vw;
+    min-width: 13vw;
+    max-width: 13vw;
+    width: 100%;
+    border-right: 1px solid aliceblue;
+}
+
+.imgiconesinicio:last-child .tracoimg{
+    border-right: none;
+}
+    
 .dicas{
     display: flex;
     flex-direction: column;
@@ -168,6 +184,12 @@ main{
     border-top-right-radius: 4vw;
     
     
+}
+.treinos{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 20px 8vw 20px 8vw;
 }
 
 .dicas1{
@@ -196,13 +218,35 @@ main{
     font-size: clamp(1.0rem, 1.4vw, 1.4rem);
 }
 .opcoesdicas{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
     width: 100%;
+    gap: 20px;
+}
+.opcoesdicas{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 20px;
+}
+.opcoestreinos{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 20px;
+
 }
 .treinos2{
     display: flex;
     justify-content: space-between;
     flex: 1;
-    padding: 20px 2vw 20px 8vw;
+    
 }
 .treinos2 h1{
     font-size: clamp(1.0rem, 1.4vw, 1.4rem);
@@ -215,8 +259,6 @@ main{
 .maintitulos{
     padding: 2vw 2vw 2vw 0vw;
     width: 100%;
-    display: flex;
-    justify-content: space-between;
     
 }
 .imgopcoesdicas2{
@@ -224,6 +266,7 @@ main{
     justify-content: space-between;
     max-width: 100%;
     gap: 20px;
+    width: 100%;
     
 }
 .imgopcoestreinos2{
@@ -234,22 +277,19 @@ main{
 
     
 }
-.treinos{
-    display: flex;
-    flex-direction: column;
-    background-color: white;
-}
 .cardsdicas{
-    box-shadow: 2px 2px 4px #8382824d;
+    border: 2px solid #c7c4c44d;
     border-radius: 0.7vw;
     height: auto;
     display: flex;
     flex-direction: column;
     align-items: center;
     max-width: 100%;
+    width: 100%;
+    padding-top: 20px;
 }
 .cardstreinos{
-    box-shadow: 2px 2px 4px #8382824d;
+    border: 2px solid #c7c4c44d;
     border-radius: 0.7vw;
     height: auto;
     display: flex;
@@ -258,10 +298,16 @@ main{
     max-width: 100%;
 }
 .cardsdicas:hover{
+    box-shadow: 2px 2px 4px #8382824d;
     border: 2px solid #005c00;
 }
+.cardstreinos:hover{
+    box-shadow: 2px 2px 4px #8382824d;
+    border: 2px solid #005c00;
+}
+
 .imgiconedicas2 {
-    padding: 10px 50px;
+   
     width: 5vw;  
 }
 .imgiconetreino2{
@@ -284,10 +330,9 @@ main{
 .dicas3{
     display: flex;
     justify-content: flex-end;
-
+    margin-top: 6vh;
     flex: 1;
-    max-width: 90%;
-    padding: 5vh 2vw 0px 2vw;
+    max-width: 40%;
     
 }
 .imgrecom{
@@ -301,15 +346,83 @@ main{
 }
 
 .quemsomos{
-    max-width: 100%;
-    background-color: white;
-    padding: 20px 2vw 20px 8vw;
     display: flex;
     flex-direction: column;
+    background-color: white;
+    padding: 20px 8vw 20px 8vw;
+    
+    
+}
+.quemsomos h1{
+    font-size: clamp(1.0rem, 1.4vw, 1.4rem);
+}
+
+.contato{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px 0px;
+    width: 100%;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: aliceblue;
+    padding: 5px;
+    font-size: clamp(0.7rem, 0.8vw, 0.8rem);
+    text-align: center;
+    background: linear-gradient(to bottom, #000f00, #000000);
+}
+
+
+.menucontato{
+    height: 5vw;
+    list-style: none;
+    display: flex;
+    color: aliceblue;
+    gap: 10vw;               /* Cria um espaçamento uniforme entre os itens do menu */
+    justify-content: center; /* Alinha os itens ao centro (ou space-around / flex-start) */
+    align-items: center;  /* Alinha os links verticalmente no centro do nav */
+
+    
+}
+.menucontato li{
+    padding: 0.2vw 0px;;
+    height: 80%;
+    display: flex;
+    justify-content: center; /* Alinha os itens ao centro (ou space-around / flex-start) */
+    align-items: center;  /* Alinha os links verticalmente no centro do nav */
+    letter-spacing: 2px;
+    
+}
+.menucontato li a{
+    font-size: clamp(0.7rem, 1.0vw, 1.0rem);
+    justify-content: center; /* Alinha os itens ao centro (ou space-around / flex-start) */
+    align-items: center;  /* Alinha os links verticalmente no centro do nav */
+    color: inherit; /* Usa a cor padrão do texto ao redor */
+    text-decoration: none; /* Remove o sublinhado */
+    width: 100%;
+    
+}
+.menucontato li:hover {
+    border-bottom: 2px solid #82c302; /* Espessura, estilo e cor */
+    
+    
+}
+
+
+.menu li a:hover {
+    text-shadow: 0px 0px 4px #82c302; /* Sombra no texto */
 }
 
 
 @media (max-width: 1220px){
+    .logosite{
+        margin-left: 0%;
+        padding-left: 20px;
+    }
     .botaotituloh3{
         margin-top: 10vh;
         max-width: 55vw;
@@ -344,8 +457,17 @@ main{
    }
 
    .imgiconedicas2{
+    padding: 20px;
     width: 80%;
 
+   }
+
+   .imgiconesinicio h2{
+    font-size: 0.8rem;
+   }
+
+   .tracoimg{
+    min-width: 100px;
    }
    .dicas3{
     margin: 0%;
