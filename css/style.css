@@ -138,9 +138,9 @@ main{
     display: flex;
     width: 10vw;
     justify-content: space-between;
-    gap: 5vw;
     min-width: 80px;   /* Limite mínimo (a imagem não encolhe menos que isso) */
     max-width: 20vw;   /* Limite máximo (a imagem não expande mais que isso) */
+  
 }
 
 .imgsinicio img{
@@ -160,16 +160,21 @@ main{
     padding: 10px;
     font-size: clamp(0.6rem, 1.0vw, 1.0rem);
     color: #82c302;
-    padding-right: 5vw;
-    padding-left: 2.5vw;
 }
 .tracoimg{
-    padding-right: 5vw;
-    padding-left: 2.5vw;
-    min-width: 13vw;
-    max-width: 13vw;
-    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 13vw;
+    height: auto;
     border-right: 1px solid aliceblue;
+}
+
+.tracoimg img{
+    min-width: 100px;
+    max-width: 100px;
+    object-fit: contain;
+
 }
 
 .imgiconesinicio:last-child .tracoimg{
@@ -350,13 +355,29 @@ main{
     flex-direction: column;
     background-color: white;
     padding: 20px 8vw 20px 8vw;
+    background-image: url(../img/fundoquemsomos.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
     
     
+}
+.quemsomostexto{
+    width: 40vw;
 }
 .quemsomos h1{
     font-size: clamp(1.0rem, 1.4vw, 1.4rem);
 }
-
+.quemsomos p{
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: justify;
+    text-indent: 30px;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 2px #83c30271;
+    font-weight: 450;
+}
 .contato{
     display: flex;
     justify-content: center;
@@ -425,11 +446,12 @@ footer{
     }
     .botaotituloh3{
         margin-top: 10vh;
-        max-width: 55vw;
+        min-width: 300px;
+        max-width: 500px;
 
     }
     #textobotaoinicio{
-        font-size: clamp(0.4rem, 1.4vw, 1.4rem);
+        font-size: clamp(7.5px, 1vw, 1.0rem);
     
     }
     .dicas1{
@@ -456,6 +478,8 @@ footer{
     padding: 10px;
    }
 
+
+
    .imgiconedicas2{
     padding: 20px;
     width: 80%;
@@ -467,8 +491,19 @@ footer{
    }
 
    .tracoimg{
-    min-width: 100px;
-   }
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 120px;
+    height: auto;
+}
+
+.tracoimg img{
+    min-width: 70px;
+    max-width: 70px;
+    object-fit: contain;
+
+}
    .dicas3{
     margin: 0%;
     padding: 10px 0%;
@@ -488,6 +523,20 @@ footer{
         gap: 15px;
         overflow-x: visible;
         max-width: 95%;
+   }
+   .quemsomos{
+    background-image: url(../img/fundoquemsomos2.png);
+    background-position: center;
+   }
+   .quemsomostexto{
+       width: 100%;
+       padding: 10px;
+       background-color: rgba(240, 248, 255, 0.479);
+       background-size: contain;
+   }
+   .quemsomostexto p{
+    text-shadow: none;
+    border-radius: 1vw;
    }
 }
 @media (max-width: 500px){
