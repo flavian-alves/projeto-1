@@ -4,6 +4,10 @@
     font-family: "Inter", sans-serif;
     box-sizing:border-box;
 }
+img {
+    -webkit-user-drag: none;
+    user-drag: none;
+}
 h2{
     
     font-weight: 400;
@@ -21,9 +25,9 @@ header{
     top: 0;              /* Alinha o elemento no topo exato */
     left: 0;             /* Alinha à esquerda */
     width: 100%;         /* Faz o elemento ocupar toda a largura (opcional) */
-    background: linear-gradient(to bottom, #141d00c5, #00000000);
+    background: linear-gradient(to bottom, #141d00c5, #00000000); /*Gradiente do Menu no head*/
     /* background: none;    Remove qualquer cor ou imagem de fundo */
-    height: 5vw;
+    height: 5vw; /*altura do header/menu*/
     display: flex;
     align-items: center;
     z-index: 999; /* Garante que o header fique no topo */
@@ -34,13 +38,13 @@ header{
     width: 10vw;
     min-width: 90px;   /* Limite mínimo (a imagem não encolhe menos que isso) */
     max-width: 200px;   /* Limite máximo (a imagem não expande mais que isso) */
-    filter: drop-shadow(0 0 3px black);
+    filter: drop-shadow(0 0 3px black); /*sombreamento no logo*/
     
     
 }
 .menu{
     height: 5vw;
-    list-style: none;
+    list-style: none; /*tira os efeitos do li*/
     padding-right: 15vw;
     display: flex;
     color: aliceblue;
@@ -54,7 +58,7 @@ header{
     display: flex;
     justify-content: center; /* Alinha os itens ao centro (ou space-around / flex-start) */
     align-items: center;  /* Alinha os links verticalmente no centro do nav */
-    letter-spacing: 2px;
+    letter-spacing: 2px; /*espaço entre as letras*/
     
 }
 .menu li a{
@@ -62,7 +66,7 @@ header{
     align-items: center;  /* Alinha os links verticalmente no centro do nav */
     color: inherit; /* Usa a cor padrão do texto ao redor */
     text-decoration: none; /* Remove o sublinhado */
-    width: auto;
+    width: auto; 
     
 }
 .menu li:hover {
@@ -71,26 +75,25 @@ header{
     
 }
 
-
 .menu li a:hover {
     text-shadow: 0px 0px 4px #82c302; /* Sombra no texto */
 }
 
 main{
-    display: flex;
-    flex-direction: column;
+    display: flex; 
+    flex-direction: column; /*coloca os containers/divs um em cima do outro*/
     width: 100%;
     max-width: 100%;
-    box-sizing: border-box;
+    box-sizing: border-box; /*deixa a div em seu tamanho real, o que tiver de margin e padding fica dentro do tamanho pré definido da div, por padrão fica content-box, mas para que não aumente o tamanho ao colocar margin e pading usa-se border-box*/
     
 }
 .inicio1{
     display: flex;
     flex-direction: column;
-    background-image: url('../img/imagem-inicio.png');
+    background-image: url('../img/imagem-inicio.png'); /*imagem como plano de fundo*/
     background-repeat: no-repeat;
     background-position: center;
-    background-size: cover;
+    background-size: cover; /*faz com que a imagem se adapte ao tamanho da div*/
 }
 
 .tituloinicioh1{
@@ -112,8 +115,8 @@ main{
     padding-top: 5vh;
     margin-left: 5vw;
     color: aliceblue;
-    font-size: clamp(0.7rem, 1.3vw, 2.4rem);
-    line-height: 1.7;
+    font-size: clamp(0.7rem, 1.3vw, 2.4rem); /*ajusta o tamanho da fonte de acordo com o tamanho da janela, 1 janela pequena, 2 medica e 3 o maximo*/
+    line-height: 1.7; /*altura da linha*/
 }
 #textobotaoinicio{
     font-size: clamp(0.5rem, 0.9vw, 0.9rem);
@@ -124,11 +127,11 @@ main{
     padding: 0px 15px;
     color: aliceblue;
     display: flex;
-    width: fit-content;
+    width: fit-content; /*faz com que a largura seja no maximo o tamanho do seu conteudo, ou seja so exande ate o onde o conteudo expande, mas se definir tamanho minimo pode espermer o conteudo mas nunca passa muito dele por padão com essa opcao*/
     align-items: center;
     background-color: #202224;
     border-radius: 20vw;
-    gap: 2px;
+    gap: 2px; /*distancia uma div da outra dentro do flex-box*/
     
     
 }
@@ -475,7 +478,7 @@ footer{
     }
 
    .dicasencontre h1{
-    padding: 10px;
+        padding: 10px;
    }
 
 
@@ -487,28 +490,28 @@ footer{
    }
 
    .imgiconesinicio h2{
-    font-size: 0.8rem;
+        font-size: 0.8rem;
    }
 
-   .tracoimg{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-width: 120px;
-    height: auto;
-}
+    .tracoimg{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-width: 120px;
+        height: auto;
+    }
 
-.tracoimg img{
-    min-width: 70px;
-    max-width: 70px;
-    object-fit: contain;
+    .tracoimg img{
+        min-width: 70px;
+        max-width: 70px;
+        object-fit: contain;
 
-}
+    }
    .dicas3{
-    margin: 0%;
-    padding: 10px 0%;
-    max-width: 100%;
-    justify-content: center;
+        margin: 0%;
+        padding: 10px 0%;
+        max-width: 100%;
+        justify-content: center;
    }
 
    .treinos2{
@@ -518,25 +521,32 @@ footer{
    
    }
    .imgopcoestreinos2{
-    display: grid;
+        display: grid;
         grid-template-columns: repeat(3, 1fr);
         gap: 15px;
         overflow-x: visible;
         max-width: 95%;
    }
    .quemsomos{
-    background-image: url(../img/fundoquemsomos2.png);
-    background-position: center;
+       background-image: url(../img/fundoquemsomos2.png);
+       background-position: center;
+       gap: 20px;
    }
    .quemsomostexto{
        width: 100%;
-       padding: 10px;
-       background-color: rgba(240, 248, 255, 0.479);
+       /*background-color: rgba(240, 255, 240, 0.575);*/
+       background-color: rgba(0, 20, 0, 0.473);
+       
        background-size: contain;
+       padding: 20px 20px 0px 20px;
+       border-radius: 0.5vw;
    }
    .quemsomostexto p{
-    text-shadow: none;
-    border-radius: 1vw;
+        color: white;
+       font-size: 15px;
+       border-radius: 1vw;
+text-shadow: 0px 0px 1px rgb(3, 12, 0);
+       /*text-shadow: 0px 0px 1px rgba(22, 63, 8, 0.548);*/
    }
 }
 @media (max-width: 500px){
