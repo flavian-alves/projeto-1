@@ -1,554 +1,1030 @@
+/* Seleciona todos os elementos da página. */
 * {
+    /* Define as margens externas do elemento. */
     margin: 0;
+    /* Define o espaço interno entre o conteúdo e a borda. */
     padding: 0;
+    /* Define a família de fonte usada no texto. */
     font-family: "Inter", sans-serif;
+    /* Define como a largura e a altura do elemento são calculadas. */
     box-sizing: border-box;
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona todas as imagens. */
 img {
+    /* Define a propriedade CSS -webkit-user-drag. */
     -webkit-user-drag: none;
+    /* Define a propriedade CSS user-drag. */
     user-drag: none;
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona todos os títulos de nível 2. */
 h2{
     
+    /* Define o peso/espessura da fonte. */
     font-weight: 400;
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona todos os títulos de nível 3. */
 h3{
+    /* Define o peso/espessura da fonte. */
     font-weight: 200;
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona o corpo da página. */
 body{
     
+    /* Define a cor de fundo. */
     background-color: #000409;
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 
+/* Seleciona o cabeçalho. */
 header{
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     position: fixed;     /* Fixa o elemento na tela durante a rolagem */
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     top: 0;              /* Alinha o elemento no topo exato */
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     left: 0;             /* Alinha à esquerda */
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     width: 100%;         /* Faz o elemento ocupar toda a largura (opcional) */
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     background: linear-gradient(to bottom, #141d00c5, #00000000); /*Gradiente do Menu no head*/
+    /* Comentário original/documentação mantida do código. */
     /* background: none;    Remove qualquer cor ou imagem de fundo */
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     height: 5vw; /*altura do header/menu*/
+    /* Define o modelo de exibição do elemento. */
     display: flex;
+    /* Alinha os itens no eixo transversal do flexbox. */
     align-items: center;
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     z-index: 999; /* Garante que o header fique no topo */
+    /* Distribui os itens no eixo principal do flexbox. */
     justify-content: space-between;
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona o logotipo do site. */
 .logo-site{
+    /* Define a propriedade CSS margin-left. */
     margin-left: 5vw;
+    /* Define a largura do elemento. */
     width: 10vw;
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     min-width: 90px;   /* Limite mínimo (a imagem não encolhe menos que isso) */
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     max-width: 200px;   /* Limite máximo (a imagem não expande mais que isso) */
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     filter: drop-shadow(0 0 3px black); /*sombreamento no logo*/
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona a lista do menu principal. */
 .menu-principal{
+    /* Define a altura do elemento. */
     height: 5vw;
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     list-style: none; /*tira os efeitos do li*/
+    /* Define a propriedade CSS padding-right. */
     padding-right: 15vw;
+    /* Define o modelo de exibição do elemento. */
     display: flex;
+    /* Define a cor do texto. */
     color: aliceblue;
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     gap: 10vw;               /* Cria um espaçamento uniforme entre os itens do menu */
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     justify-content: center; /* Alinha os itens ao centro (ou space-around / flex-start) */
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     align-items: center;  /* Alinha os links verticalmente no centro do nav */
     
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona cada item da lista do menu principal. */
 .menu-principal li{
+    /* Define a altura do elemento. */
     height: 3vw;
+    /* Define o modelo de exibição do elemento. */
     display: flex;
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     justify-content: center; /* Alinha os itens ao centro (ou space-around / flex-start) */
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     align-items: center;  /* Alinha os links verticalmente no centro do nav */
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     letter-spacing: 2px; /*espaço entre as letras*/
     
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona os links dentro dos itens do menu principal. */
 .menu-principal li a{
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     justify-content: center; /* Alinha os itens ao centro (ou space-around / flex-start) */
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     align-items: center;  /* Alinha os links verticalmente no centro do nav */
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     color: inherit; /* Usa a cor padrão do texto ao redor */
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     text-decoration: none; /* Remove o sublinhado */
+    /* Define a largura do elemento. */
     width: auto; 
     
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Aplica estilos quando o mouse passa sobre um item do menu principal. */
 .menu-principal li:hover {
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     border-bottom: 2px solid #82c302; /* Espessura, estilo e cor */
     
     
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 
+/* Aplica estilos quando o mouse passa sobre um link do menu principal. */
 .menu-principal li a:hover {
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     text-shadow: 0 0 4px #82c302; /* Sombra no texto */
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 
+/* Seleciona o conteúdo principal. */
 main{
+    /* Define o modelo de exibição do elemento. */
     display: flex; 
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     flex-direction: column; /*coloca os containers/divs um em cima do outro*/
+    /* Define a largura do elemento. */
     width: 100%;
+    /* Define a largura máxima permitida. */
     max-width: 100%;
     
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona a seção inicial. */
 .inicio{
+    /* Define o modelo de exibição do elemento. */
     display: flex;
+    /* Define a direção dos elementos filhos quando o contêiner usa flexbox. */
     flex-direction: column;
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     background-image: url('../img/imagem-inicio.png'); /*imagem como plano de fundo*/
+    /* Define se a imagem de fundo será repetida. */
     background-repeat: no-repeat;
+    /* Define o posicionamento da imagem de fundo. */
     background-position: center;
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     background-size: cover; /*faz com que a imagem se adapte ao tamanho da div*/
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 
+/* Seleciona o título principal da seção inicial. */
 .titulo-inicio{
+    /* Define a família de fonte usada no texto. */
     font-family: "Plus Jakarta Sans", sans-serif;
+    /* Define a propriedade CSS margin-left. */
     margin-left: 5vw;
+    /* Define o tamanho da fonte. */
     font-size: clamp(1.6rem, 3vw, 7rem);
+    /* Define a cor do texto. */
     color: aliceblue;
+    /* Adiciona uma sombra ao texto. */
     text-shadow: 1px 1px 3px #000000;
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Aplica estilos ao título quando o mouse passa sobre ele. */
 .titulo-inicio:hover{
+    /* Adiciona uma sombra ao texto. */
     text-shadow: 1px 1px 6px #005c00;
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona os trechos destacados em verde. */
 .texto-destaque{
+    /* Define a família de fonte usada no texto. */
     font-family: "Plus Jakarta Sans", sans-serif;
+    /* Define a cor do texto. */
     color: #82c302;
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 
+/* Seleciona o subtítulo da seção inicial. */
 .subtitulo-inicio{
+    /* Define a propriedade CSS padding-top. */
     padding-top: 5vh;
+    /* Define a propriedade CSS margin-left. */
     margin-left: 5vw;
+    /* Define a cor do texto. */
     color: aliceblue;
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     font-size: clamp(0.7rem, 1.3vw, 2.4rem); /*ajusta o tamanho da fonte de acordo com o tamanho da janela, 1 janela pequena, 2 medica e 3 o maximo*/
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     line-height: 1.7; /*altura da linha*/
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona o texto de destaque da seção inicial. */
 .texto-destaque-inicio{
+    /* Define o tamanho da fonte. */
     font-size: clamp(0.5rem, 0.9vw, 0.9rem);
     
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona o bloco visual de destaque da seção inicial. */
 .destaque-inicio{
+    /* Define as margens externas do elemento. */
     margin: 25vh 0 3vh 5vw;
+    /* Define o espaço interno entre o conteúdo e a borda. */
     padding: 0 15px;
+    /* Define a cor do texto. */
     color: aliceblue;
+    /* Define o modelo de exibição do elemento. */
     display: flex;
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     width: fit-content; /*faz com que a largura seja no maximo o tamanho do seu conteudo, ou seja so exande ate o onde o conteudo expande, mas se definir tamanho minimo pode espermer o conteudo mas nunca passa muito dele por padão com essa opcao*/
+    /* Alinha os itens no eixo transversal do flexbox. */
     align-items: center;
+    /* Define a cor de fundo. */
     background-color: #202224;
+    /* Arredonda os cantos do elemento. */
     border-radius: 20vw;
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     gap: 2px; /*distancia uma div da outra dentro do flex-box*/
     
     
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 
+/* Seleciona o contêiner dos ícones da seção inicial. */
 .icones-inicio{
+    /* Define as margens externas do elemento. */
     margin: 5vh 0 5vh 8vw;
+    /* Define o modelo de exibição do elemento. */
     display: flex;
+    /* Define a largura do elemento. */
     width: 10vw;
+    /* Distribui os itens no eixo principal do flexbox. */
     justify-content: space-between;
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     min-width: 80px;   /* Limite mínimo (a imagem não encolhe menos que isso) */
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     max-width: 20vw;   /* Limite máximo (a imagem não expande mais que isso) */
   
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 
+/* Seleciona as imagens dentro do contêiner de ícones. */
 .icones-inicio img{
+    /* Define a altura do elemento. */
     height: 100%;
+    /* Define a largura do elemento. */
     width: 100%;
+    /* Comentário original/documentação mantida do código. */
     /*object-fit: contain; DESATIVEI ISSO POIS ESTAVA APERTANDO OS ICONES*/
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona cada bloco individual de ícone. */
 .icone-inicio{
+    /* Define o modelo de exibição do elemento. */
     display: flex;
+    /* Define a direção dos elementos filhos quando o contêiner usa flexbox. */
     flex-direction: column;
+    /* Define a largura do elemento. */
     width: 30vw;
+    /* Distribui os itens no eixo principal do flexbox. */
     justify-content: center;
+    /* Alinha os itens no eixo transversal do flexbox. */
     align-items: center;
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 
+/* Seleciona os títulos dos ícones. */
 .icone-inicio h2{
+    /* Define o espaço interno entre o conteúdo e a borda. */
     padding: 10px;
+    /* Define o tamanho da fonte. */
     font-size: clamp(0.6rem, 1vw, 1rem);
+    /* Define a cor do texto. */
     color: #82c302;
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona o contêiner de cada ícone que recebe a linha separadora. */
 .separador-icone{
+    /* Define o modelo de exibição do elemento. */
     display: flex;
+    /* Distribui os itens no eixo principal do flexbox. */
     justify-content: center;
+    /* Alinha os itens no eixo transversal do flexbox. */
     align-items: center;
+    /* Define a largura do elemento. */
     width: 13vw;
+    /* Define a altura do elemento. */
     height: auto;
+    /* Define especificamente a borda do lado direito. */
     border-right: 1px solid aliceblue;
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 
+/* Seleciona as imagens dentro dos separadores de ícone. */
 .separador-icone img{
+    /* Define a largura mínima permitida. */
     min-width: 100px;
+    /* Define a largura máxima permitida. */
     max-width: 100px;
+    /* Define como uma imagem ou vídeo se ajusta às dimensões do elemento. */
     object-fit: contain;
 
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 
+/* Seleciona o separador do último ícone para remover sua borda direita. */
 .icone-inicio:last-child .separador-icone{
+    /* Define especificamente a borda do lado direito. */
     border-right: none;
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
     
+/* Seleciona a seção de dicas. */
 .dicas{
+    /* Define o modelo de exibição do elemento. */
     display: flex;
+    /* Define a direção dos elementos filhos quando o contêiner usa flexbox. */
     flex-direction: column;
+    /* Define a cor de fundo. */
     background-color: white;
+    /* Define a propriedade CSS border-top-left-radius. */
     border-top-left-radius: 4vw;
+    /* Define a propriedade CSS border-top-right-radius. */
     border-top-right-radius: 4vw;
     
     
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona a seção de treinos. */
 .treinos{
+    /* Define o modelo de exibição do elemento. */
     display: flex;
+    /* Define a direção dos elementos filhos quando o contêiner usa flexbox. */
     flex-direction: column;
+    /* Define a cor de fundo. */
     background-color: white;
+    /* Define o espaço interno entre o conteúdo e a borda. */
     padding: 20px 8vw 20px 8vw;
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 
+/* Seleciona o contêiner geral das dicas. */
 .dicas-container{
+    /* Define o modelo de exibição do elemento. */
     display: flex;
+    /* Distribui os itens no eixo principal do flexbox. */
     justify-content: space-between;
+    /* Alinha os itens no eixo transversal do flexbox. */
     align-items: center;
+    /* Define o espaço interno entre o conteúdo e a borda. */
     padding: 0 8vw;
     
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona o contêiner geral dos treinos. */
 .treinos-container{
+    /* Define o modelo de exibição do elemento. */
     display: flex;
+    /* Distribui os itens no eixo principal do flexbox. */
     justify-content: space-between;
+    /* Alinha os itens no eixo transversal do flexbox. */
     align-items: center;
     
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona o conteúdo principal da seção de dicas. */
 .dicas-conteudo{
+    /* Define o espaço interno entre o conteúdo e a borda. */
     padding: 20px 0;
+    /* Define o modelo de exibição do elemento. */
     display: flex;
+    /* Distribui os itens no eixo principal do flexbox. */
     justify-content: center;
+    /* Alinha os itens no eixo transversal do flexbox. */
     align-items: center;
+    /* Define como o item cresce, encolhe ou ocupa espaço disponível no flexbox. */
     flex: 1;
     
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 
+/* Seleciona o título dentro do conteúdo das dicas. */
 .dicas-conteudo h1{
+    /* Define o tamanho da fonte. */
     font-size: clamp(1rem, 1.4vw, 1.4rem);
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona o agrupamento de opções de dicas. */
 .opcoes-dicas{
+    /* Define o modelo de exibição do elemento. */
     display: flex;
+    /* Distribui os itens no eixo principal do flexbox. */
     justify-content: center;
+    /* Define a direção dos elementos filhos quando o contêiner usa flexbox. */
     flex-direction: column;
+    /* Alinha os itens no eixo transversal do flexbox. */
     align-items: center;
+    /* Define a largura do elemento. */
     width: 100%;
+    /* Define o espaçamento entre os itens do contêiner. */
     gap: 20px;
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona o agrupamento de opções de treinos. */
 .opcoes-treinos{
+    /* Define o modelo de exibição do elemento. */
     display: flex;
+    /* Distribui os itens no eixo principal do flexbox. */
     justify-content: center;
+    /* Define a direção dos elementos filhos quando o contêiner usa flexbox. */
     flex-direction: column;
+    /* Alinha os itens no eixo transversal do flexbox. */
     align-items: center;
+    /* Define a largura do elemento. */
     width: 100%;
+    /* Define o espaçamento entre os itens do contêiner. */
     gap: 20px;
 
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona o conteúdo principal da seção de treinos. */
 .treinos-conteudo{
+    /* Define o modelo de exibição do elemento. */
     display: flex;
+    /* Distribui os itens no eixo principal do flexbox. */
     justify-content: space-between;
+    /* Define como o item cresce, encolhe ou ocupa espaço disponível no flexbox. */
     flex: 1;
     
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona o título dentro do conteúdo dos treinos. */
 .treinos-conteudo h1{
+    /* Define o tamanho da fonte. */
     font-size: clamp(1rem, 1.4vw, 1.4rem);
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona os títulos das seções. */
 .titulo-secao{
+    /* Define o espaço interno entre o conteúdo e a borda. */
     padding: 2vw 2vw 2vw 0;
+    /* Define a largura do elemento. */
     width: 100%;
     
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona a lista de cartões de dicas. */
 .lista-dicas{
+    /* Define o modelo de exibição do elemento. */
     display: flex;
+    /* Distribui os itens no eixo principal do flexbox. */
     justify-content: space-between;
+    /* Define a largura máxima permitida. */
     max-width: 100%;
+    /* Define o espaçamento entre os itens do contêiner. */
     gap: 20px;
+    /* Define a largura do elemento. */
     width: 100%;
     
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona a lista de cartões de treinos. */
 .lista-treinos{
+    /* Define o modelo de exibição do elemento. */
     display: flex;
+    /* Distribui os itens no eixo principal do flexbox. */
     justify-content: space-between;
+    /* Define a largura do elemento. */
     width: 100%;
+    /* Define o espaçamento entre os itens do contêiner. */
     gap: 20px;
 
     
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona cada cartão de dica. */
 .card-dica{
+    /* Define a borda do elemento. */
     border: 2px solid #c7c4c44d;
+    /* Arredonda os cantos do elemento. */
     border-radius: 0.7vw;
+    /* Define a altura do elemento. */
     height: auto;
+    /* Define o modelo de exibição do elemento. */
     display: flex;
+    /* Define a direção dos elementos filhos quando o contêiner usa flexbox. */
     flex-direction: column;
+    /* Alinha os itens no eixo transversal do flexbox. */
     align-items: center;
+    /* Define a largura máxima permitida. */
     max-width: 100%;
+    /* Define a largura do elemento. */
     width: 100%;
+    /* Define a propriedade CSS padding-top. */
     padding-top: 20px;
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona cada cartão de treino. */
 .card-treino{
+    /* Define a borda do elemento. */
     border: 2px solid #c7c4c44d;
+    /* Arredonda os cantos do elemento. */
     border-radius: 0.7vw;
+    /* Define a altura do elemento. */
     height: auto;
+    /* Define o modelo de exibição do elemento. */
     display: flex;
+    /* Define a direção dos elementos filhos quando o contêiner usa flexbox. */
     flex-direction: column;
+    /* Alinha os itens no eixo transversal do flexbox. */
     align-items: center;
+    /* Define a largura máxima permitida. */
     max-width: 100%;
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Aplica estilos quando o mouse passa sobre um cartão de dica. */
 .card-dica:hover{
+    /* Adiciona uma sombra ao redor do elemento. */
     box-shadow: 2px 2px 4px #8382824d;
+    /* Define a borda do elemento. */
     border: 2px solid #005c00;
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Aplica estilos quando o mouse passa sobre um cartão de treino. */
 .card-treino:hover{
+    /* Adiciona uma sombra ao redor do elemento. */
     box-shadow: 2px 2px 4px #8382824d;
+    /* Define a borda do elemento. */
     border: 2px solid #005c00;
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 
+/* Seleciona as imagens dos cartões de dicas. */
 .card-dica-imagem {
    
+    /* Define a largura do elemento. */
     width: 5vw;  
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona as imagens dos cartões de treinos. */
 .card-treino-imagem{
+    /* Arredonda os cantos do elemento. */
     border-radius: 0.7vw;
+    /* Define a largura do elemento. */
     width: 80%;
+    /* Define a propriedade CSS margin-top. */
     margin-top: 10px;
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona os títulos dos cartões. */
 .card-titulo{
+    /* Define o espaço interno entre o conteúdo e a borda. */
     padding: 5px 10px 5px 10px;
+    /* Define o peso/espessura da fonte. */
     font-weight: 700;
+    /* Define o tamanho da fonte. */
     font-size: clamp(0.7rem, 1.3vw, 1.3rem);
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 
+/* Seleciona as descrições dos cartões. */
 .card-descricao{
+    /* Define o espaço interno entre o conteúdo e a borda. */
     padding: 5px 10px 20px 10px;
+    /* Define o peso/espessura da fonte. */
     font-weight: 500;
+    /* Define a cor do texto. */
     color: #383b3f;
+    /* Define o tamanho da fonte. */
     font-size: clamp(0.7rem, 1vw, 1rem);
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona o bloco lateral de recomendações. */
 .dicas-recomendacao{
+    /* Define o modelo de exibição do elemento. */
     display: flex;
+    /* Distribui os itens no eixo principal do flexbox. */
     justify-content: flex-end;
+    /* Define a propriedade CSS margin-top. */
     margin-top: 6vh;
+    /* Define como o item cresce, encolhe ou ocupa espaço disponível no flexbox. */
     flex: 1;
+    /* Define a largura máxima permitida. */
     max-width: 40%;
     
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona a imagem de recomendações. */
 .imagem-recomendacao{
+    /* Arredonda os cantos do elemento. */
     border-radius: 2vw;
+    /* Define a largura do elemento. */
     width: 90%;
+    /* Define a altura do elemento. */
     height: auto;
+    /* Define o modelo de exibição do elemento. */
     display: block;
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Aplica estilos à imagem de recomendações quando o mouse passa sobre ela. */
 .imagem-recomendacao:hover{
+    /* Define a borda do elemento. */
     border: 2px solid #005c00;
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 
+/* Seleciona a seção Sobre. */
 .sobre{
+    /* Define o modelo de exibição do elemento. */
     display: flex;
+    /* Define a direção dos elementos filhos quando o contêiner usa flexbox. */
     flex-direction: column;
+    /* Define a cor de fundo. */
     background-color: white;
+    /* Define o espaço interno entre o conteúdo e a borda. */
     padding: 20px 8vw 20px 8vw;
+    /* Define uma imagem de fundo. */
     background-image: url(../img/fundoquemsomos.png);
+    /* Define o posicionamento da imagem de fundo. */
     background-position: center;
+    /* Define se a imagem de fundo será repetida. */
     background-repeat: no-repeat;
+    /* Define o tamanho da imagem de fundo. */
     background-size: cover;
+    /* Define a largura do elemento. */
     width: 100%;
     
     
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona o contêiner dos textos da seção Sobre. */
 .sobre-conteudo{
+    /* Define a largura do elemento. */
     width: 40vw;
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona o título dentro da seção Sobre. */
 .sobre h1{
+    /* Define o tamanho da fonte. */
     font-size: clamp(1rem, 1.4vw, 1.4rem);
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona os parágrafos dentro da seção Sobre. */
 .sobre p{
+    /* Define o tamanho da fonte. */
     font-size: 16px;
+    /* Define a altura de cada linha de texto. */
     line-height: 1.6;
+    /* Define o alinhamento horizontal do texto. */
     text-align: justify;
+    /* Define o recuo da primeira linha de um parágrafo. */
     text-indent: 30px;
+    /* Define a propriedade CSS margin-bottom. */
     margin-bottom: 20px;
+    /* Adiciona uma sombra ao texto. */
     text-shadow: 1px 1px 2px #83c30271;
+    /* Define o peso/espessura da fonte. */
     font-weight: 450;
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona a seção do menu de contato. */
 .contato{
+    /* Define o modelo de exibição do elemento. */
     display: flex;
+    /* Distribui os itens no eixo principal do flexbox. */
     justify-content: center;
+    /* Alinha os itens no eixo transversal do flexbox. */
     align-items: center;
+    /* Define as margens externas do elemento. */
     margin: 10px 0px;
+    /* Define a largura do elemento. */
     width: 100%;
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 
+/* Seleciona o rodapé. */
 footer{
+    /* Define o modelo de exibição do elemento. */
     display: flex;
+    /* Distribui os itens no eixo principal do flexbox. */
     justify-content: center;
+    /* Alinha os itens no eixo transversal do flexbox. */
     align-items: center;
+    /* Define a cor do texto. */
     color: aliceblue;
+    /* Define o espaço interno entre o conteúdo e a borda. */
     padding: 5px;
+    /* Define o tamanho da fonte. */
     font-size: clamp(0.7rem, 0.8vw, 0.8rem);
+    /* Define o alinhamento horizontal do texto. */
     text-align: center;
+    /* Define o fundo do elemento. */
     background: linear-gradient(to bottom, #000f00, #000000);
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 
 
+/* Seleciona a lista do menu inferior. */
 .menu-contato{
+    /* Define a altura do elemento. */
     height: 5vw;
+    /* Define o marcador e o estilo de uma lista. */
     list-style: none;
+    /* Define o modelo de exibição do elemento. */
     display: flex;
+    /* Define a cor do texto. */
     color: aliceblue;
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     gap: 10vw;               /* Cria um espaçamento uniforme entre os itens do menu */
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     justify-content: center; /* Alinha os itens ao centro (ou space-around / flex-start) */
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     align-items: center;  /* Alinha os links verticalmente no centro do nav */
 
     
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona cada item do menu inferior. */
 .menu-contato li{
+    /* Define o espaço interno entre o conteúdo e a borda. */
     padding: 0.2vw 0;
+    /* Define a altura do elemento. */
     height: 80%;
+    /* Define o modelo de exibição do elemento. */
     display: flex;
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     justify-content: center; /* Alinha os itens ao centro (ou space-around / flex-start) */
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     align-items: center;  /* Alinha os links verticalmente no centro do nav */
+    /* Define o espaçamento entre caracteres. */
     letter-spacing: 2px;
     
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Seleciona os links do menu inferior. */
 .menu-contato li a{
+    /* Define o tamanho da fonte. */
     font-size: clamp(0.7rem, 1vw, 1rem);
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     justify-content: center; /* Alinha os itens ao centro (ou space-around / flex-start) */
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     align-items: center;  /* Alinha os links verticalmente no centro do nav */
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     color: inherit; /* Usa a cor padrão do texto ao redor */
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     text-decoration: none; /* Remove o sublinhado */
+    /* Define a largura do elemento. */
     width: 100%;
     
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Aplica estilos quando o mouse passa sobre um item do menu inferior. */
 .menu-contato li:hover {
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     border-bottom: 2px solid #82c302; /* Espessura, estilo e cor */
     
     
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 
 
+/* Aplica estilos quando o mouse passa sobre um link do menu principal. */
 .menu-principal li a:hover {
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     text-shadow: 0 0 4px #82c302; /* Sombra no texto */
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 
 
+/* Inicia uma regra CSS condicional para diferentes tamanhos de tela. */
 @media (max-width: 1220px){
+    /* Seleciona o elemento correspondente ao seletor .logosite. */
     .logosite{
+        /* Define a propriedade CSS margin-left. */
         margin-left: 0;
+        /* Define a propriedade CSS padding-left. */
         padding-left: 20px;
+    /* Fecha o bloco de regras CSS aberto anteriormente. */
     }
+    /* Seleciona o bloco visual de destaque da seção inicial. */
     .destaque-inicio{
+        /* Define a propriedade CSS margin-top. */
         margin-top: 10vh;
+        /* Define a largura mínima permitida. */
         min-width: 300px;
+        /* Define a largura máxima permitida. */
         max-width: 500px;
 
+    /* Fecha o bloco de regras CSS aberto anteriormente. */
     }
+    /* Seleciona o texto de destaque da seção inicial. */
     .texto-destaque-inicio{
+        /* Define o tamanho da fonte. */
         font-size: clamp(7.5px, 1vw, 1rem);
     
+    /* Fecha o bloco de regras CSS aberto anteriormente. */
     }
+    /* Seleciona o contêiner geral das dicas. */
     .dicas-container{
+        /* Define o modelo de exibição do elemento. */
         display: flex;
+        /* Define a direção dos elementos filhos quando o contêiner usa flexbox. */
         flex-direction: column;
+        /* Mantém esta linha como parte da estrutura original do CSS. */
         align-items: center; /* opcional */
+        /* Distribui os itens no eixo principal do flexbox. */
         justify-content: center;
 
+    /* Fecha o bloco de regras CSS aberto anteriormente. */
     }
+    /* Seleciona o conteúdo principal da seção de dicas. */
     .dicas-conteudo{
+        /* Define o modelo de exibição do elemento. */
         display: flex;
+        /* Distribui os itens no eixo principal do flexbox. */
         justify-content: center;
+        /* Alinha os itens no eixo transversal do flexbox. */
         align-items: center;
+        /* Define a largura máxima permitida. */
         max-width: 100%;
+    /* Fecha o bloco de regras CSS aberto anteriormente. */
     }
     
+    /* Seleciona o contêiner geral dos treinos. */
     .treinos-container{
+        /* Define o modelo de exibição do elemento. */
         display: flex;
+        /* Define a direção dos elementos filhos quando o contêiner usa flexbox. */
         flex-direction: column;
+        /* Mantém esta linha como parte da estrutura original do CSS. */
         align-items: center; /* opcional */
+    /* Fecha o bloco de regras CSS aberto anteriormente. */
     }
 
 
+   /* Seleciona as imagens dos cartões de dicas. */
    .card-dica-imagem{
+    /* Define o espaço interno entre o conteúdo e a borda. */
     padding: 20px;
+    /* Define a largura do elemento. */
     width: 80%;
 
+   /* Fecha o bloco de regras CSS aberto anteriormente. */
    }
 
+   /* Seleciona os títulos dos ícones. */
    .icone-inicio h2{
+        /* Define o tamanho da fonte. */
         font-size: 0.8rem;
+   /* Fecha o bloco de regras CSS aberto anteriormente. */
    }
 
+    /* Seleciona o contêiner de cada ícone que recebe a linha separadora. */
     .separador-icone{
+        /* Define o modelo de exibição do elemento. */
         display: flex;
+        /* Distribui os itens no eixo principal do flexbox. */
         justify-content: center;
+        /* Alinha os itens no eixo transversal do flexbox. */
         align-items: center;
+        /* Define a largura mínima permitida. */
         min-width: 120px;
+        /* Define a altura do elemento. */
         height: auto;
+    /* Fecha o bloco de regras CSS aberto anteriormente. */
     }
 
+    /* Seleciona as imagens dentro dos separadores de ícone. */
     .separador-icone img{
+        /* Define a largura mínima permitida. */
         min-width: 70px;
+        /* Define a largura máxima permitida. */
         max-width: 70px;
+        /* Define como uma imagem ou vídeo se ajusta às dimensões do elemento. */
         object-fit: contain;
 
+    /* Fecha o bloco de regras CSS aberto anteriormente. */
     }
+   /* Seleciona o bloco lateral de recomendações. */
    .dicas-recomendacao{
+        /* Define as margens externas do elemento. */
         margin: 0%;
+        /* Define o espaço interno entre o conteúdo e a borda. */
         padding: 10px 0%;
+        /* Define a largura máxima permitida. */
         max-width: 100%;
+        /* Distribui os itens no eixo principal do flexbox. */
         justify-content: center;
+   /* Fecha o bloco de regras CSS aberto anteriormente. */
    }
 
+   /* Seleciona o conteúdo principal da seção de treinos. */
    .treinos-conteudo{
+       /* Define o modelo de exibição do elemento. */
        display: flex;
+       /* Controla o alinhamento dos itens dentro das células de um grid. */
        justify-items: center;
+       /* Alinha os itens no eixo transversal do flexbox. */
        align-items: center;
    
+   /* Fecha o bloco de regras CSS aberto anteriormente. */
    }
+   /* Seleciona a lista de cartões de treinos. */
    .lista-treinos{
+        /* Define o modelo de exibição do elemento. */
         display: grid;
+        /* Define a propriedade CSS grid-template-columns. */
         grid-template-columns: repeat(3, 1fr);
+        /* Define o espaçamento entre os itens do contêiner. */
         gap: 15px;
+        /* Define o comportamento do conteúdo que ultrapassa a largura horizontal. */
         overflow-x: visible;
+        /* Define a largura máxima permitida. */
         max-width: 95%;
+   /* Fecha o bloco de regras CSS aberto anteriormente. */
    }
+   /* Seleciona a seção Sobre. */
    .sobre{
+       /* Define uma imagem de fundo. */
        background-image: url(../img/fundoquemsomos2.png);
+       /* Define o posicionamento da imagem de fundo. */
        background-position: center;
+       /* Define o espaçamento entre os itens do contêiner. */
        gap: 20px;
+   /* Fecha o bloco de regras CSS aberto anteriormente. */
    }
+   /* Seleciona o contêiner dos textos da seção Sobre. */
    .sobre-conteudo{
+       /* Define a largura do elemento. */
        width: 100%;
+       /* Comentário original/documentação mantida do código. */
        /*background-color: rgba(240, 255, 240, 0.575);*/
+       /* Define a cor de fundo. */
        background-color: rgba(0, 20, 0, 0.473);
        
+       /* Define o tamanho da imagem de fundo. */
        background-size: contain;
+       /* Define o espaço interno entre o conteúdo e a borda. */
        padding: 20px 20px 0px 20px;
+       /* Arredonda os cantos do elemento. */
        border-radius: 0.5vw;
+   /* Fecha o bloco de regras CSS aberto anteriormente. */
    }
+   /* Seleciona o elemento correspondente ao seletor .sobre-conteudo p. */
    .sobre-conteudo p{
+        /* Define a cor do texto. */
         color: white;
+       /* Define o tamanho da fonte. */
        font-size: 15px;
+       /* Arredonda os cantos do elemento. */
        border-radius: 1vw;
+/* Adiciona uma sombra ao texto. */
 text-shadow: 0 0 1px rgb(3, 12, 0);
+       /* Comentário original/documentação mantida do código. */
        /*text-shadow: 0 0 1px rgba(22, 63, 8, 0.548);*/
+   /* Fecha o bloco de regras CSS aberto anteriormente. */
    }
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+/* Inicia uma regra CSS condicional para diferentes tamanhos de tela. */
 @media (max-width: 500px){
    
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     .lista-dicas,
+    /* Seleciona a lista de cartões de treinos. */
     .lista-treinos{
+        /* Define o modelo de exibição do elemento. */
         display: grid;
+        /* Define a propriedade CSS grid-template-columns. */
         grid-template-columns: repeat(2, 1fr);
+        /* Define o espaçamento entre os itens do contêiner. */
         gap: 15px;
+        /* Define o comportamento do conteúdo que ultrapassa a largura horizontal. */
         overflow-x: visible;
+        /* Define a largura máxima permitida. */
         max-width: 95%;
+    /* Fecha o bloco de regras CSS aberto anteriormente. */
     }
 
+    /* Mantém esta linha como parte da estrutura original do CSS. */
     .card-dica,
+    /* Seleciona cada cartão de treino. */
     .card-treino{
+        /* Define a largura do elemento. */
         width: 100%;
+        /* Define a largura máxima permitida. */
         max-width: none;
+        /* Define como a largura e a altura do elemento são calculadas. */
         box-sizing: border-box;
+    /* Fecha o bloco de regras CSS aberto anteriormente. */
     }
 
 
+/* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 
 
 
+/* Comentário original/documentação mantida do código. */
 /*Pressione Ctrl + Shift + H (Windows/Linux) ou Cmd + Shift + H (Mac) para abrir a aba de substituição global.Digite o nome antigo da classe no campo de busca.Digite o novo nome no campo de substituição.Clique no botão de Substituir Tudo (ícone com abas) para aplicar em todos os arquivos.*/

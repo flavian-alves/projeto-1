@@ -1,176 +1,338 @@
+<!-- Informa ao navegador que o documento utiliza HTML5. -->
 <!DOCTYPE html>
+<!-- Inicia o documento HTML e informa que o idioma principal é português do Brasil. -->
 <html lang="pt-BR">
+<!-- Inicia a área de configurações e metadados da página, que não são exibidos diretamente no conteúdo. -->
 <head>
+    <!-- Define UTF-8 como codificação de caracteres, permitindo acentos e caracteres especiais. -->
     <meta charset="UTF-8">
+    <!-- Faz a página se adaptar à largura da tela e define a escala inicial em dispositivos móveis. -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Define o título exibido na aba do navegador. -->
     <title>Viva Saudável</title>
+    <!-- Informa nos metadados quem é o autor da página. -->
     <meta name="author" content="Flavian Alves">
-    <link rel="stylesheet" href="css/style.css">
+    <!-- Conecta este HTML ao arquivo CSS responsável pela aparência da página. -->
+    <link rel="stylesheet" href="./Código%20colado%282%29.css">
+    <!-- Pede ao navegador para antecipar a conexão com o servidor do Google Fonts. -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <!-- Prepara uma conexão antecipada com o servidor que fornece os arquivos das fontes. -->
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Carrega as fontes Inter e Plus Jakarta Sans em diferentes pesos para uso no site. -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- Fecha a área de configurações do documento. -->
 </head>
+<!-- Inicia o conteúdo visível da página e desativa o menu de contexto do botão direito. -->
 <body oncontextmenu="return false;">
     
+    <!-- Inicia o cabeçalho principal do site. -->
     <header>
+        <!-- Exibe o logotipo do site, aplica a classe de estilo e fornece um texto alternativo para acessibilidade. -->
         <img class="logo-site" src="img/LogoVidaSaudável.png" alt="Viva Saudável">
+        <!-- Inicia uma área de navegação com links do site. -->
         <nav>
+            <!-- Cria uma lista não ordenada para organizar os itens do menu principal. -->
             <ul class="menu-principal">
+                <!-- Cria o link do menu inferior para a seção inicial. -->
                 <li><a href="#inicio">Início</a></li>
+                <!-- Cria o link do menu inferior para a seção de dicas. -->
                 <li><a href="#dicas">Dicas</a></li>
+                <!-- Cria o link do menu inferior para a seção atualmente identificada como dicas. -->
                 <li><a href="#dicas">Receitas Fit</a></li>
+                <!-- Cria o link do menu inferior para a seção Sobre. -->
                 <li><a href="#sobre">Sobre</a></li>
+            <!-- Fecha a lista de itens do menu. -->
             </ul>
+        <!-- Fecha a área de navegação. -->
         </nav>
+    <!-- Fecha o cabeçalho principal. -->
     </header>
+    <!-- Inicia o conteúdo principal da página. -->
     <main>
+        <!-- Inicia a seção inicial, usando a classe inicio para CSS e o id inicio para navegação por âncora. -->
         <section class="inicio" id="inicio">
+            <!-- Cria o bloco visual de destaque da seção inicial. -->
             <div class="destaque-inicio">
+                <!-- Exibe a imagem decorativa de um raio; alt vazio indica que ela é apenas decorativa. -->
                 <img src="img/raio.png" alt="">
+                <!-- Exibe a frase de destaque em um título de nível 3. -->
                 <h3 class="texto-destaque-inicio">COMECE AGORA A MUDANÇA NA SUA VIDA, PENSANDO NO FUTURO</h3>
+            <!-- Fecha o bloco div iniciado anteriormente. -->
             </div>
+            <!-- Exibe o título principal da página; br força uma quebra de linha e span permite estilizar apenas parte do texto. -->
             <h1 class="titulo-inicio">Saúde é um estilo <br>de vida, <span class="texto-destaque">escolha o seu.</span></h1>
+            <!-- Exibe o subtítulo da página e usa br para definir quebras de linha. -->
             <h2 class="subtitulo-inicio">Receitas saúdaveis, links de matérias de especialistas, <br>treinos para iniciantes e dicas que vão transformar <br>seus hábitos todos os dias!</h2>
+            <!-- Cria o contêiner que agrupa os três blocos de ícones da página inicial. -->
             <div class="icones-inicio">
+                <!-- Cria um bloco individual para um dos ícones e seu título. -->
                 <div class="icone-inicio">
+                    <!-- Cria o contêiner do ícone, que também recebe a linha separadora pelo CSS. -->
                     <div class="separador-icone">
+                        <!-- Exibe o ícone relacionado a treinos e fornece uma descrição alternativa. -->
                         <img src="img/imgtreino.png" alt="Ícone representando treinos">
+                    <!-- Fecha o bloco div iniciado anteriormente. -->
                     </div>
+                    <!-- Exibe o nome da primeira categoria. -->
                     <h2>Treinos</h2>
+                <!-- Fecha o bloco div iniciado anteriormente. -->
                 </div>
+                <!-- Cria um bloco individual para um dos ícones e seu título. -->
                 <div class="icone-inicio">
+                    <!-- Cria o contêiner do ícone, que também recebe a linha separadora pelo CSS. -->
                     <div class="separador-icone">
+                        <!-- Exibe o ícone relacionado às dicas. -->
                         <img src="img/imglinksreceitas.png" alt="Ícone representando dicas">
+                    <!-- Fecha o bloco div iniciado anteriormente. -->
                     </div>
+                    <!-- Exibe o nome da segunda categoria. -->
                     <h2>Dicas</h2>                    
+                <!-- Fecha o bloco div iniciado anteriormente. -->
                 </div>
+                <!-- Cria um bloco individual para um dos ícones e seu título. -->
                 <div class="icone-inicio">
+                    <!-- Cria o contêiner do ícone, que também recebe a linha separadora pelo CSS. -->
                     <div class="separador-icone">
+                        <!-- Exibe o ícone relacionado às receitas. -->
                         <img src="img/imgreceitas.png" alt="Ícone representando receitas">
+                    <!-- Fecha o bloco div iniciado anteriormente. -->
                     </div>
+                    <!-- Exibe o nome da terceira categoria. -->
                     <h2>Receitas</h2>
+                <!-- Fecha o bloco div iniciado anteriormente. -->
                 </div>
+            <!-- Fecha o bloco div iniciado anteriormente. -->
             </div>
+        <!-- Fecha a seção inicial. -->
         </section>
+        <!-- Inicia a seção de dicas e cria o ponto de navegação com id dicas. -->
         <section class="dicas" id="dicas">
+            <!-- Cria o contêiner geral que organiza o conteúdo das dicas. -->
             <div class="dicas-container">
+                <!-- Cria o contêiner do conteúdo principal das dicas. -->
                 <div class="dicas-conteudo">
+                        <!-- Agrupa o título e os cartões de opções de dicas. -->
                         <div class="opcoes-dicas">
+                            <!-- Cria o contêiner do título da seção. -->
                             <div class="titulo-secao">
+                                <!-- Inicia/configura o elemento <h1> desta parte da estrutura HTML. -->
                                 <h1>Encontre as dicas que <span      class="texto-destaque" >você precisa</span></h1>
+                                <!-- Mantém um botão de pesquisa desativado por enquanto, sem removê-lo do código. -->
                                 <!-- <button>Pesquisa</button> -->
+                            <!-- Fecha o bloco div iniciado anteriormente. -->
                             </div>
+                            <!-- Cria o contêiner que organiza os cartões de dicas. -->
                             <div class="lista-dicas">
+                                <!-- Cria um cartão individual de dica. -->
                                 <div class="card-dica">
+                                    <!-- Exibe a imagem do cartão sobre treino para iniciantes. -->
                                     <img class="card-dica-imagem" src="img/imgtreininiciantes.png" alt="Ilustração de treino para iniciantes">
+                                        <!-- Exibe o título do cartão. -->
                                         <h2 class="card-titulo">Iniciantes</h2>
+                                        <!-- Exibe a descrição curta do cartão. -->
                                         <h3 class="card-descricao">Comece Aqui</h3>
+                                <!-- Fecha o bloco div iniciado anteriormente. -->
                                 </div>    
+                                <!-- Cria um cartão individual de dica. -->
                                 <div class="card-dica">
+                                    <!-- Exibe a imagem do cartão sobre treino em casa. -->
                                     <img class="card-dica-imagem" src="img/imgtreinemcasa.png" alt="Ilustração de treino em casa">
+                                    <!-- Exibe o título do cartão de treino em casa. -->
                                     <h2 class="card-titulo">Em Casa</h2>
+                                    <!-- Exibe a descrição do cartão de treino em casa. -->
                                     <h3 class="card-descricao">Treinos Práticos</h3>
+                                <!-- Fecha o bloco div iniciado anteriormente. -->
                                 </div>
+                                <!-- Cria um cartão individual de dica. -->
                                 <div class="card-dica">
+                                    <!-- Exibe a imagem do cartão sobre musculação. -->
                                     <img class="card-dica-imagem" src="img/imgtreinos.png" alt="Ilustração de musculação">
+                                    <!-- Exibe o título do cartão sobre musculação. -->
                                     <h2 class="card-titulo">Musulação</h2>
+                                    <!-- Exibe a descrição do cartão sobre musculação. -->
                                     <h3 class="card-descricao">Ganhe Froça</h3>
+                                <!-- Fecha o bloco div iniciado anteriormente. -->
                                 </div>
+                                <!-- Cria um cartão individual de dica. -->
                                 <div class="card-dica">
+                                    <!-- Exibe a imagem do cartão sobre alimentação. -->
                                     <img class="card-dica-imagem" src="img/imgaliment.png" alt="Ilustração sobre alimentação">
+                                    <!-- Exibe o título do cartão sobre alimentação. -->
                                     <h2 class="card-titulo">Alimentação</h2>
+                                    <!-- Exibe a descrição do cartão sobre alimentação. -->
                                     <h3 class="card-descricao">Receitas Fit</h3>
+                                <!-- Fecha o bloco div iniciado anteriormente. -->
                                 </div>
+                        <!-- Fecha o bloco div iniciado anteriormente. -->
                         </div>
+                    <!-- Fecha o bloco div iniciado anteriormente. -->
                     </div>
+                <!-- Fecha o bloco div iniciado anteriormente. -->
                 </div>
+                <!-- Inicia um conteúdo complementar relacionado às recomendações. -->
                 <aside class="dicas-recomendacao">
+                    <!-- Exibe a imagem usada para representar recomendações. -->
                     <img class="imagem-recomendacao" src="img/recomendacoes2.png" alt="Ilustração de recomendações">
 
+                <!-- Fecha o conteúdo complementar. -->
                 </aside>
+            <!-- Fecha o bloco div iniciado anteriormente. -->
             </div>
 
+        <!-- Fecha a seção inicial. -->
         </section>
+        <!-- Inicia a seção de treinos. -->
         <section class="treinos">
+            <!-- Cria o contêiner geral da seção de treinos. -->
             <div class="treinos-container">
+                <!-- Cria o contêiner do conteúdo principal dos treinos. -->
                 <div class="treinos-conteudo">
+                        <!-- Agrupa o título e os cartões de treino. -->
                         <div class="opcoes-treinos">
+                            <!-- Cria o contêiner do título da seção. -->
                             <div class="titulo-secao">
+                                <!-- Inicia/configura o elemento <h1> desta parte da estrutura HTML. -->
                                 <h1>Selecione o treino que <span      class="texto-destaque" >você precisa</span></h1>
+                                <!-- Mantém o botão Ver todos desativado por enquanto. -->
                                 <!-- <button>Ver todos</button> -->
+                            <!-- Fecha o bloco div iniciado anteriormente. -->
                             </div>
+                            <!-- Cria o contêiner que organiza os cartões de treino. -->
                             <div class="lista-treinos">
+                                <!-- Cria um cartão individual de treino. -->
                                 <div class="card-treino">
+                                    <!-- Exibe a imagem correspondente ao treino do dia 1. -->
                                     <img class="card-treino-imagem" src="img/treinodia1.png" alt="Ilustração do treino do dia 1">
+                                        <!-- Exibe o nível do treino. -->
                                         <h2 class="card-titulo">Iniciante</h2>
+                                        <!-- Exibe a identificação do treino. -->
                                         <h3 class="card-descricao">Dia 1</h3>
+                                <!-- Fecha o bloco div iniciado anteriormente. -->
                                 </div>    
+                                <!-- Cria um cartão individual de treino. -->
                                 <div class="card-treino">
+                                    <!-- Exibe a imagem correspondente ao treino do dia 2. -->
                                     <img class="card-treino-imagem" src="img/treinodia2.png" alt="Ilustração do treino do dia 2">
+                                    <!-- Exibe o nível do treino. -->
                                     <h2 class="card-titulo">Iniciante</h2>
+                                    <!-- Exibe a identificação do treino do dia 2. -->
                                     <h3 class="card-descricao">Dia 2</h3>
+                                <!-- Fecha o bloco div iniciado anteriormente. -->
                                 </div>
+                                <!-- Cria um cartão individual de treino. -->
                                 <div class="card-treino">
+                                    <!-- Exibe a imagem correspondente ao treino do dia 3. -->
                                     <img class="card-treino-imagem" src="img/treinodia3.png" alt="Ilustração do treino do dia 3">
+                                    <!-- Exibe o nível indicado para o treino do dia 3. -->
                                     <h2 class="card-titulo">Inciante</h2>
+                                    <!-- Exibe a identificação do treino do dia 3. -->
                                     <h3 class="card-descricao">Dia 3</h3>
+                                <!-- Fecha o bloco div iniciado anteriormente. -->
                                 </div>
+                                <!-- Cria um cartão individual de treino. -->
                                 <div class="card-treino">
+                                    <!-- Exibe a imagem correspondente ao treino do dia 4. -->
                                     <img class="card-treino-imagem" src="img/treinodia4.png" alt="Ilustração do treino do dia 4">
+                                    <!-- Exibe o nível indicado para o treino do dia 3. -->
                                     <h2 class="card-titulo">Inciante</h2>
+                                    <!-- Exibe a identificação do treino do dia 4. -->
                                     <h3 class="card-descricao">Dia 4</h3>
+                                <!-- Fecha o bloco div iniciado anteriormente. -->
                                 </div>
+                                 <!-- Cria um cartão individual de treino. -->
                                  <div class="card-treino">
+                                    <!-- Exibe a imagem correspondente ao treino do dia 5. -->
                                     <img class="card-treino-imagem" src="img/treinodia5.png" alt="Ilustração do treino do dia 5">
+                                    <!-- Exibe o nível indicado para o treino do dia 3. -->
                                     <h2 class="card-titulo">Inciante</h2>
+                                    <!-- Exibe a identificação do treino do dia 5. -->
                                     <h3 class="card-descricao">Dia 5</h3>
+                                <!-- Fecha o bloco div iniciado anteriormente. -->
                                 </div>
+                                <!-- Cria um cartão individual de treino. -->
                                 <div class="card-treino">
+                                    <!-- Exibe a imagem do treino realizado em casa. -->
                                     <img class="card-treino-imagem" src="img/treinoemcasa.png" alt="Ilustração de treino em casa">
+                                    <!-- Exibe o nível do treino. -->
                                     <h2 class="card-titulo">Iniciante</h2>
+                                    <!-- Exibe a descrição do treino em casa. -->
                                     <h3 class="card-descricao">Treino em Casa</h3>
+                                <!-- Fecha o bloco div iniciado anteriormente. -->
                                 </div>
+                        <!-- Fecha o bloco div iniciado anteriormente. -->
                         </div>
+                    <!-- Fecha o bloco div iniciado anteriormente. -->
                     </div>
+                <!-- Fecha o bloco div iniciado anteriormente. -->
                 </div>
+            <!-- Fecha o bloco div iniciado anteriormente. -->
             </div>
 
+        <!-- Fecha a seção inicial. -->
         </section>
+        <!-- Inicia a seção Sobre e cria o ponto de navegação com id sobre. -->
         <section class="sobre" id="sobre">
+            <!-- Exibe o título da seção Sobre e destaca visualmente a palavra sobre. -->
             <h1 class="titulo-secao">Saiba mais, <span class="texto-destaque">sobre</span> esse projeto</h1>
+            <!-- Cria o contêiner que agrupa os parágrafos da seção Sobre. -->
             <div class="sobre-conteudo"> 
+            <!-- Inicia/configura o elemento <p> desta parte da estrutura HTML. -->
             <p>Todo mundo começa de algum lugar. Este projeto nasceu justamente da vontade de tornar o início dessa caminhada mais simples, menos intimidador e mais motivador. </p>
 
+<!-- Inicia/configura o elemento <p> desta parte da estrutura HTML. -->
 <p>Sabemos como pode ser difícil dar os primeiros passos em direção a uma vida mais saudável. São tantas informações, opiniões diferentes e métodos milagrosos que, muitas vezes, quem está começando acaba desistindo antes mesmo de criar um hábito. Foi pensando nisso que este espaço foi criado. </p>
 
+<!-- Inicia/configura o elemento <p> desta parte da estrutura HTML. -->
 <p>Aqui você encontrará treinos para iniciantes, dicas de alimentação, sugestões para melhorar a rotina, curiosidades e pequenas mudanças que podem fazer diferença no dia a dia. Todo o conteúdo foi reunido por pessoas comuns, apaixonadas por aprender mais sobre saúde, bem-estar e qualidade de vida, que pesquisam constantemente e compartilham aquilo que funcionou em suas próprias experiências. </p>
 
+<!-- Inicia/configura o elemento <p> desta parte da estrutura HTML. -->
 <p>É importante destacar que este projeto não é elaborado por profissionais da área da saúde, nutrição ou educação física. As informações disponibilizadas têm caráter informativo e refletem experiências, pesquisas e hábitos que contribuíram para melhorar nossa rotina. Sempre que possível, recomendamos buscar orientação de profissionais qualificados para necessidades específicas, condições de saúde ou objetivos individuais. </p>
 
+<!-- Inicia/configura o elemento <p> desta parte da estrutura HTML. -->
 <p>Nosso maior objetivo não é mostrar o caminho perfeito, mas incentivar você a dar o primeiro passo. Acreditamos que hábitos saudáveis são construídos aos poucos, com constância, paciência e pequenas escolhas feitas todos os dias. </p>
 
+<!-- Inicia/configura o elemento <p> desta parte da estrutura HTML. -->
 <p>Se uma dica aqui conseguir motivar alguém a caminhar alguns minutos, trocar um alimento ultraprocessado por uma opção mais nutritiva, começar a treinar ou simplesmente acreditar que é possível mudar de vida, então este projeto já terá cumprido sua missão. </p>
 
+<!-- Inicia/configura o elemento <p> desta parte da estrutura HTML. -->
 <p>Bem-vindo(a)! Esperamos que este espaço possa inspirar você a construir uma versão mais saudável de si mesmo, um passo de cada vez. </p></div>
+        <!-- Fecha a seção inicial. -->
         </section>
+        <!-- Inicia a seção de navegação localizada antes do rodapé. -->
         <section class="contato">
+            <!-- Inicia uma área de navegação com links do site. -->
             <nav>
+                <!-- Cria a lista usada para organizar os links do menu inferior. -->
                 <ul class="menu-contato">
+                    <!-- Cria o link do menu inferior para a seção inicial. -->
                     <li><a href="#inicio">Início</a></li>
+                    <!-- Cria o link do menu inferior para a seção de dicas. -->
                     <li><a href="#dicas">Dicas</a></li>
+                    <!-- Cria o link do menu inferior para a seção atualmente identificada como dicas. -->
                     <li><a href="#dicas">Receitas Fit</a></li>
+                    <!-- Cria o link do menu inferior para a seção Sobre. -->
                     <li><a href="#sobre">Sobre</a></li>
+                <!-- Fecha a lista de itens do menu. -->
                 </ul>
+            <!-- Fecha a área de navegação. -->
             </nav>
+        <!-- Fecha a seção inicial. -->
         </section>
+    <!-- Fecha o conteúdo principal. -->
     </main>
+    <!-- Inicia o rodapé da página. -->
     <footer>
         
+            <!-- Exibe o aviso de direitos autorais e a informação sobre reprodução do conteúdo. -->
             <p>&copy; 2026 Vida Saudável - Flavian Alves. Todos os direitos reservados. É proibida a reprodução total ou parcial deste conteúdo sem autorização.</p>
         
+    <!-- Fecha o rodapé. -->
     </footer>
+<!-- Fecha o corpo visível da página. -->
 </body>
+<!-- Fecha o documento HTML. -->
 </html>
+
 
 <!-- <!DOCTYPE html>
 <html lang="pt-BR">
