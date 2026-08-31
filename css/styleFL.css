@@ -1,0 +1,574 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", sans-serif;
+    box-sizing:border-box;
+}
+img {
+    -webkit-user-drag: none;
+    user-drag: none;
+}
+h2{
+    
+    font-weight: 400;
+}
+h3{
+    font-weight: 200;
+}
+body{
+    
+    background-color: #000409;
+}
+
+header{
+    position: fixed;     /* Fixa o elemento na tela durante a rolagem */
+    top: 0;              /* Alinha o elemento no topo exato */
+    left: 0;             /* Alinha à esquerda */
+    width: 100%;         /* Faz o elemento ocupar toda a largura (opcional) */
+    background: linear-gradient(to bottom, #141d00c5, #00000000); /*Gradiente do Menu no head*/
+    /* background: none;    Remove qualquer cor ou imagem de fundo */
+    height: 5vw; /*altura do header/menu*/
+    display: flex;
+    align-items: center;
+    z-index: 999; /* Garante que o header fique no topo */
+    justify-content: space-between;
+}
+#logosite{
+    margin-left: 5vw;
+    width: 10vw;
+    min-width: 90px;   /* Limite mínimo (a imagem não encolhe menos que isso) */
+    max-width: 200px;   /* Limite máximo (a imagem não expande mais que isso) */
+    filter: drop-shadow(0 0 3px black); /*sombreamento no logo*/
+}
+.menu{
+    height: 5vw;
+    list-style: none; /*tira os efeitos do li*/
+    padding-right: 15vw;
+    display: flex;
+    color: aliceblue;
+    gap: 10vw;               /* Cria um espaçamento uniforme entre os itens do menu */
+    justify-content: center; /* Alinha os itens ao centro (ou space-around / flex-start) */
+    align-items: center;  /* Alinha os links verticalmente no centro do nav */
+    
+}
+.menu li{
+    height: 3vw;
+    display: flex;
+    justify-content: center; /* Alinha os itens ao centro (ou space-around / flex-start) */
+    align-items: center;  /* Alinha os links verticalmente no centro do nav */
+    letter-spacing: 2px; /*espaço entre as letras*/
+    
+}
+.menu li a{
+    justify-content: center; /* Alinha os itens ao centro (ou space-around / flex-start) */
+    align-items: center;  /* Alinha os links verticalmente no centro do nav */
+    color: inherit; /* Usa a cor padrão do texto ao redor */
+    text-decoration: none; /* Remove o sublinhado */
+    width: auto; 
+    
+}
+.menu li:hover {
+    border-bottom: 2px solid #82c302; /* Espessura, estilo e cor */
+    
+    
+}
+
+.menu li a:hover {
+    text-shadow: 0px 0px 4px #82c302; /* Sombra no texto */
+}
+
+main{
+    display: flex; 
+    flex-direction: column; /*coloca os containers/divs um em cima do outro*/
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box; /*deixa a div em seu tamanho real, o que tiver de margin e padding fica dentro do tamanho pré definido da div, por padrão fica content-box, mas para que não aumente o tamanho ao colocar margin e pading usa-se border-box*/
+    
+}
+.inicio1{
+    display: flex;
+    flex-direction: column;
+    background-image: url('../img/imagem-inicio.png'); /*imagem como plano de fundo*/
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover; /*faz com que a imagem se adapte ao tamanho da div*/
+}
+
+.tituloinicioh1{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    margin-left: 5vw;
+    font-size: clamp(1.6rem, 3vw, 7rem);
+    color: aliceblue;
+    text-shadow: 1px 1px 3px #000000;
+}
+.tituloinicioh1:hover{
+    text-shadow: 1px 1px 6px #005c00;
+}
+.verde-tituloh1{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    color: #82c302;
+}
+
+.tituloinicioh2{
+    padding-top: 5vh;
+    margin-left: 5vw;
+    color: aliceblue;
+    font-size: clamp(0.7rem, 1.3vw, 2.4rem); /*ajusta o tamanho da fonte de acordo com o tamanho da janela, 1 janela pequena, 2 medica e 3 o maximo*/
+    line-height: 1.7; /*altura da linha*/
+}
+#textobotaoinicio{
+    font-size: clamp(0.5rem, 0.9vw, 0.9rem);
+    
+}
+.botaotituloh3{
+    margin: 25vh 0px 3vh 5vw;
+    padding: 0px 15px;
+    color: aliceblue;
+    display: flex;
+    width: fit-content; /*faz com que a largura seja no maximo o tamanho do seu conteudo, ou seja so exande ate o onde o conteudo expande, mas se definir tamanho minimo pode espermer o conteudo mas nunca passa muito dele por padão com essa opcao*/
+    align-items: center;
+    background-color: #202224;
+    border-radius: 20vw;
+    gap: 2px; /*distancia uma div da outra dentro do flex-box*/
+    
+    
+}
+
+.imgsinicio{
+    margin: 5vh 0px 5vh 8vw;
+    display: flex;
+    width: 10vw;
+    justify-content: space-between;
+    min-width: 80px;   /* Limite mínimo (a imagem não encolhe menos que isso) */
+    max-width: 20vw;   /* Limite máximo (a imagem não expande mais que isso) */
+  
+}
+
+.imgsinicio img{
+    height: 100%;
+    width: 100%;
+    /*object-fit: contain; DESATIVEI ISSO POIS ESTAVA APERTANDO OS ICONES*/
+}
+.imgiconesinicio{
+    display: flex;
+    flex-direction: column;
+    width: 30vw;
+    justify-content: center;
+    align-items: center;
+}
+
+.imgiconesinicio h2{
+    padding: 10px;
+    font-size: clamp(0.6rem, 1.0vw, 1.0rem);
+    color: #82c302;
+}
+.tracoimg{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 13vw;
+    height: auto;
+    border-right: 1px solid aliceblue;
+}
+
+.tracoimg img{
+    min-width: 100px;
+    max-width: 100px;
+    object-fit: contain;
+
+}
+
+.imgiconesinicio:last-child .tracoimg{
+    border-right: none;
+}
+    
+.dicas{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-top-left-radius: 4vw;
+    border-top-right-radius: 4vw;
+    
+    
+}
+.treinos{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 20px 8vw 20px 8vw;
+}
+
+.dicas1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 8vw;
+    
+}
+.treinos1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.dicas2{
+    padding: 20px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    
+}
+
+.dicas2 h1{
+    font-size: clamp(1.0rem, 1.4vw, 1.4rem);
+}
+.opcoesdicas{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 20px;
+}
+.opcoesdicas{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 20px;
+}
+.opcoestreinos{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 20px;
+
+}
+.treinos2{
+    display: flex;
+    justify-content: space-between;
+    flex: 1;
+    
+}
+.treinos2 h1{
+    font-size: clamp(1.0rem, 1.4vw, 1.4rem);
+}
+.dicas-encpesq{
+    
+    display: flex;
+    flex-direction: column;
+}
+.maintitulos{
+    padding: 2vw 2vw 2vw 0vw;
+    width: 100%;
+    
+}
+.imgopcoesdicas2{
+    display: flex;
+    justify-content: space-between;
+    max-width: 100%;
+    gap: 20px;
+    width: 100%;
+    
+}
+.imgopcoestreinos2{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 20px;
+
+    
+}
+.cardsdicas{
+    border: 2px solid #c7c4c44d;
+    border-radius: 0.7vw;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 100%;
+    width: 100%;
+    padding-top: 20px;
+}
+.cardstreinos{
+    border: 2px solid #c7c4c44d;
+    border-radius: 0.7vw;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 100%;
+}
+.cardsdicas:hover{
+    box-shadow: 2px 2px 4px #8382824d;
+    border: 2px solid #005c00;
+}
+.cardstreinos:hover{
+    box-shadow: 2px 2px 4px #8382824d;
+    border: 2px solid #005c00;
+}
+
+.imgiconedicas2 {
+   
+    width: 5vw;  
+}
+.imgiconetreino2{
+    border-radius: 0.7vw;
+    width: 80%;
+    margin-top: 10px;
+}
+.cardsdicash2{
+    padding: 5px 10px 5px 10px;
+    font-weight: 700;
+    font-size: clamp(0.7rem, 1.3vw, 1.3rem);
+}
+
+.cardsdicash3{
+    padding: 5px 10px 20px 10px;
+    font-weight: 500;
+    color: #383b3f;
+    font-size: clamp(0.7rem, 1.0vw, 1.0rem);
+}
+.dicas3{
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 6vh;
+    flex: 1;
+    max-width: 40%;
+    
+}
+.imgrecom{
+    border-radius: 2vw;
+    width: 90%;
+    height: auto;
+    display: block;
+}
+.imgrecom:hover{
+    border: 2px solid #005c00;
+}
+
+.quemsomos{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 20px 8vw 20px 8vw;
+    background-image: url(../img/fundoquemsomos.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    
+    
+}
+.quemsomostexto{
+    width: 40vw;
+}
+.quemsomos h1{
+    font-size: clamp(1.0rem, 1.4vw, 1.4rem);
+}
+.quemsomos p{
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: justify;
+    text-indent: 30px;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 2px #83c30271;
+    font-weight: 450;
+}
+.contato{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px 0px;
+    width: 100%;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: aliceblue;
+    padding: 5px;
+    font-size: clamp(0.7rem, 0.8vw, 0.8rem);
+    text-align: center;
+    background: linear-gradient(to bottom, #000f00, #000000);
+}
+
+
+.menucontato{
+    height: 5vw;
+    list-style: none;
+    display: flex;
+    color: aliceblue;
+    gap: 10vw;               /* Cria um espaçamento uniforme entre os itens do menu */
+    justify-content: center; /* Alinha os itens ao centro (ou space-around / flex-start) */
+    align-items: center;  /* Alinha os links verticalmente no centro do nav */
+
+    
+}
+.menucontato li{
+    padding: 0.2vw 0px;;
+    height: 80%;
+    display: flex;
+    justify-content: center; /* Alinha os itens ao centro (ou space-around / flex-start) */
+    align-items: center;  /* Alinha os links verticalmente no centro do nav */
+    letter-spacing: 2px;
+    
+}
+.menucontato li a{
+    font-size: clamp(0.7rem, 1.0vw, 1.0rem);
+    justify-content: center; /* Alinha os itens ao centro (ou space-around / flex-start) */
+    align-items: center;  /* Alinha os links verticalmente no centro do nav */
+    color: inherit; /* Usa a cor padrão do texto ao redor */
+    text-decoration: none; /* Remove o sublinhado */
+    width: 100%;
+    
+}
+.menucontato li:hover {
+    border-bottom: 2px solid #82c302; /* Espessura, estilo e cor */
+    
+    
+}
+
+
+.menu li a:hover {
+    text-shadow: 0px 0px 4px #82c302; /* Sombra no texto */
+}
+
+
+@media (max-width: 1220px){
+    .logosite{
+        margin-left: 0%;
+        padding-left: 20px;
+    }
+    .botaotituloh3{
+        margin-top: 10vh;
+        min-width: 300px;
+        max-width: 500px;
+
+    }
+    #textobotaoinicio{
+        font-size: clamp(7.5px, 1vw, 1.0rem);
+    
+    }
+    .dicas1{
+        display: flex;
+        flex-direction: column;
+        align-items: center; /* opcional */
+        justify-content: center;
+
+    }
+    .dicas2{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        max-width: 100%;
+    }
+    
+    .treinos1{
+        display: flex;
+        flex-direction: column;
+        align-items: center; /* opcional */
+    }
+
+   .dicasencontre h1{
+        padding: 10px;
+   }
+
+
+
+   .imgiconedicas2{
+    padding: 20px;
+    width: 80%;
+
+   }
+
+   .imgiconesinicio h2{
+        font-size: 0.8rem;
+   }
+
+    .tracoimg{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-width: 120px;
+        height: auto;
+    }
+
+    .tracoimg img{
+        min-width: 70px;
+        max-width: 70px;
+        object-fit: contain;
+
+    }
+   .dicas3{
+        margin: 0%;
+        padding: 10px 0%;
+        max-width: 100%;
+        justify-content: center;
+   }
+
+   .treinos2{
+       display: flex;
+       justify-items: center;
+       align-items: center;
+   
+   }
+   .imgopcoestreinos2{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+        overflow-x: visible;
+        max-width: 95%;
+   }
+   .quemsomos{
+       background-image: url(../img/fundoquemsomos2.png);
+       background-position: center;
+       gap: 20px;
+   }
+   .quemsomostexto{
+       width: 100%;
+       /*background-color: rgba(240, 255, 240, 0.575);*/
+       background-color: rgba(0, 20, 0, 0.473);
+       
+       background-size: contain;
+       padding: 20px 20px 0px 20px;
+       border-radius: 0.5vw;
+   }
+   .quemsomostexto p{
+        color: white;
+       font-size: 15px;
+       border-radius: 1vw;
+text-shadow: 0px 0px 1px rgb(3, 12, 0);
+       /*text-shadow: 0px 0px 1px rgba(22, 63, 8, 0.548);*/
+   }
+}
+@media (max-width: 500px){
+   
+    .imgopcoesdicas2,
+    .imgopcoestreinos2{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        overflow-x: visible;
+        max-width: 95%;
+    }
+
+    .cardsdicas,
+    .cardstreinos{
+        width: 100%;
+        max-width: none;
+        box-sizing: border-box;
+    }
+
+
+}
+
+
+
+/*Pressione Ctrl + Shift + H (Windows/Linux) ou Cmd + Shift + H (Mac) para abrir a aba de substituição global.Digite o nome antigo da classe no campo de busca.Digite o novo nome no campo de substituição.Clique no botão de Substituir Tudo (ícone com abas) para aplicar em todos os arquivos.*/

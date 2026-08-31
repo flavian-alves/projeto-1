@@ -2,7 +2,7 @@
     margin: 0;
     padding: 0;
     font-family: "Inter", sans-serif;
-    box-sizing:border-box;
+    box-sizing: border-box;
 }
 img {
     -webkit-user-drag: none;
@@ -33,16 +33,14 @@ header{
     z-index: 999; /* Garante que o header fique no topo */
     justify-content: space-between;
 }
-#logosite{
+.logo-site{
     margin-left: 5vw;
     width: 10vw;
     min-width: 90px;   /* Limite mínimo (a imagem não encolhe menos que isso) */
     max-width: 200px;   /* Limite máximo (a imagem não expande mais que isso) */
     filter: drop-shadow(0 0 3px black); /*sombreamento no logo*/
-    
-    
 }
-.menu{
+.menu-principal{
     height: 5vw;
     list-style: none; /*tira os efeitos do li*/
     padding-right: 15vw;
@@ -53,7 +51,7 @@ header{
     align-items: center;  /* Alinha os links verticalmente no centro do nav */
     
 }
-.menu li{
+.menu-principal li{
     height: 3vw;
     display: flex;
     justify-content: center; /* Alinha os itens ao centro (ou space-around / flex-start) */
@@ -61,7 +59,7 @@ header{
     letter-spacing: 2px; /*espaço entre as letras*/
     
 }
-.menu li a{
+.menu-principal li a{
     justify-content: center; /* Alinha os itens ao centro (ou space-around / flex-start) */
     align-items: center;  /* Alinha os links verticalmente no centro do nav */
     color: inherit; /* Usa a cor padrão do texto ao redor */
@@ -69,14 +67,14 @@ header{
     width: auto; 
     
 }
-.menu li:hover {
+.menu-principal li:hover {
     border-bottom: 2px solid #82c302; /* Espessura, estilo e cor */
     
     
 }
 
-.menu li a:hover {
-    text-shadow: 0px 0px 4px #82c302; /* Sombra no texto */
+.menu-principal li a:hover {
+    text-shadow: 0 0 4px #82c302; /* Sombra no texto */
 }
 
 main{
@@ -84,10 +82,9 @@ main{
     flex-direction: column; /*coloca os containers/divs um em cima do outro*/
     width: 100%;
     max-width: 100%;
-    box-sizing: border-box; /*deixa a div em seu tamanho real, o que tiver de margin e padding fica dentro do tamanho pré definido da div, por padrão fica content-box, mas para que não aumente o tamanho ao colocar margin e pading usa-se border-box*/
     
 }
-.inicio1{
+.inicio{
     display: flex;
     flex-direction: column;
     background-image: url('../img/imagem-inicio.png'); /*imagem como plano de fundo*/
@@ -96,35 +93,35 @@ main{
     background-size: cover; /*faz com que a imagem se adapte ao tamanho da div*/
 }
 
-.tituloinicioh1{
+.titulo-inicio{
     font-family: "Plus Jakarta Sans", sans-serif;
     margin-left: 5vw;
     font-size: clamp(1.6rem, 3vw, 7rem);
     color: aliceblue;
     text-shadow: 1px 1px 3px #000000;
 }
-.tituloinicioh1:hover{
+.titulo-inicio:hover{
     text-shadow: 1px 1px 6px #005c00;
 }
-.verde-tituloh1{
+.texto-destaque{
     font-family: "Plus Jakarta Sans", sans-serif;
     color: #82c302;
 }
 
-.tituloinicioh2{
+.subtitulo-inicio{
     padding-top: 5vh;
     margin-left: 5vw;
     color: aliceblue;
     font-size: clamp(0.7rem, 1.3vw, 2.4rem); /*ajusta o tamanho da fonte de acordo com o tamanho da janela, 1 janela pequena, 2 medica e 3 o maximo*/
     line-height: 1.7; /*altura da linha*/
 }
-#textobotaoinicio{
+.texto-destaque-inicio{
     font-size: clamp(0.5rem, 0.9vw, 0.9rem);
     
 }
-.botaotituloh3{
-    margin: 25vh 0px 3vh 5vw;
-    padding: 0px 15px;
+.destaque-inicio{
+    margin: 25vh 0 3vh 5vw;
+    padding: 0 15px;
     color: aliceblue;
     display: flex;
     width: fit-content; /*faz com que a largura seja no maximo o tamanho do seu conteudo, ou seja so exande ate o onde o conteudo expande, mas se definir tamanho minimo pode espermer o conteudo mas nunca passa muito dele por padão com essa opcao*/
@@ -136,8 +133,8 @@ main{
     
 }
 
-.imgsinicio{
-    margin: 5vh 0px 5vh 8vw;
+.icones-inicio{
+    margin: 5vh 0 5vh 8vw;
     display: flex;
     width: 10vw;
     justify-content: space-between;
@@ -146,12 +143,12 @@ main{
   
 }
 
-.imgsinicio img{
+.icones-inicio img{
     height: 100%;
     width: 100%;
     /*object-fit: contain; DESATIVEI ISSO POIS ESTAVA APERTANDO OS ICONES*/
 }
-.imgiconesinicio{
+.icone-inicio{
     display: flex;
     flex-direction: column;
     width: 30vw;
@@ -159,12 +156,12 @@ main{
     align-items: center;
 }
 
-.imgiconesinicio h2{
+.icone-inicio h2{
     padding: 10px;
-    font-size: clamp(0.6rem, 1.0vw, 1.0rem);
+    font-size: clamp(0.6rem, 1vw, 1rem);
     color: #82c302;
 }
-.tracoimg{
+.separador-icone{
     display: flex;
     justify-content: center;
     align-items: center;
@@ -173,14 +170,14 @@ main{
     border-right: 1px solid aliceblue;
 }
 
-.tracoimg img{
+.separador-icone img{
     min-width: 100px;
     max-width: 100px;
     object-fit: contain;
 
 }
 
-.imgiconesinicio:last-child .tracoimg{
+.icone-inicio:last-child .separador-icone{
     border-right: none;
 }
     
@@ -200,21 +197,21 @@ main{
     padding: 20px 8vw 20px 8vw;
 }
 
-.dicas1{
+.dicas-container{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 0px 8vw;
+    padding: 0 8vw;
     
 }
-.treinos1{
+.treinos-container{
     display: flex;
     justify-content: space-between;
     align-items: center;
     
 }
-.dicas2{
-    padding: 20px 0px;
+.dicas-conteudo{
+    padding: 20px 0;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -222,10 +219,10 @@ main{
     
 }
 
-.dicas2 h1{
-    font-size: clamp(1.0rem, 1.4vw, 1.4rem);
+.dicas-conteudo h1{
+    font-size: clamp(1rem, 1.4vw, 1.4rem);
 }
-.opcoesdicas{
+.opcoes-dicas{
     display: flex;
     justify-content: center;
     flex-direction: column;
@@ -233,15 +230,7 @@ main{
     width: 100%;
     gap: 20px;
 }
-.opcoesdicas{
-    display: flex;
-    justify-content: center;
-    flex-direction: column;
-    align-items: center;
-    width: 100%;
-    gap: 20px;
-}
-.opcoestreinos{
+.opcoes-treinos{
     display: flex;
     justify-content: center;
     flex-direction: column;
@@ -250,26 +239,21 @@ main{
     gap: 20px;
 
 }
-.treinos2{
+.treinos-conteudo{
     display: flex;
     justify-content: space-between;
     flex: 1;
     
 }
-.treinos2 h1{
-    font-size: clamp(1.0rem, 1.4vw, 1.4rem);
+.treinos-conteudo h1{
+    font-size: clamp(1rem, 1.4vw, 1.4rem);
 }
-.dicas-encpesq{
-    
-    display: flex;
-    flex-direction: column;
-}
-.maintitulos{
-    padding: 2vw 2vw 2vw 0vw;
+.titulo-secao{
+    padding: 2vw 2vw 2vw 0;
     width: 100%;
     
 }
-.imgopcoesdicas2{
+.lista-dicas{
     display: flex;
     justify-content: space-between;
     max-width: 100%;
@@ -277,7 +261,7 @@ main{
     width: 100%;
     
 }
-.imgopcoestreinos2{
+.lista-treinos{
     display: flex;
     justify-content: space-between;
     width: 100%;
@@ -285,7 +269,7 @@ main{
 
     
 }
-.cardsdicas{
+.card-dica{
     border: 2px solid #c7c4c44d;
     border-radius: 0.7vw;
     height: auto;
@@ -296,7 +280,7 @@ main{
     width: 100%;
     padding-top: 20px;
 }
-.cardstreinos{
+.card-treino{
     border: 2px solid #c7c4c44d;
     border-radius: 0.7vw;
     height: auto;
@@ -305,37 +289,37 @@ main{
     align-items: center;
     max-width: 100%;
 }
-.cardsdicas:hover{
+.card-dica:hover{
     box-shadow: 2px 2px 4px #8382824d;
     border: 2px solid #005c00;
 }
-.cardstreinos:hover{
+.card-treino:hover{
     box-shadow: 2px 2px 4px #8382824d;
     border: 2px solid #005c00;
 }
 
-.imgiconedicas2 {
+.card-dica-imagem {
    
     width: 5vw;  
 }
-.imgiconetreino2{
+.card-treino-imagem{
     border-radius: 0.7vw;
     width: 80%;
     margin-top: 10px;
 }
-.cardsdicash2{
+.card-titulo{
     padding: 5px 10px 5px 10px;
     font-weight: 700;
     font-size: clamp(0.7rem, 1.3vw, 1.3rem);
 }
 
-.cardsdicash3{
+.card-descricao{
     padding: 5px 10px 20px 10px;
     font-weight: 500;
     color: #383b3f;
-    font-size: clamp(0.7rem, 1.0vw, 1.0rem);
+    font-size: clamp(0.7rem, 1vw, 1rem);
 }
-.dicas3{
+.dicas-recomendacao{
     display: flex;
     justify-content: flex-end;
     margin-top: 6vh;
@@ -343,17 +327,17 @@ main{
     max-width: 40%;
     
 }
-.imgrecom{
+.imagem-recomendacao{
     border-radius: 2vw;
     width: 90%;
     height: auto;
     display: block;
 }
-.imgrecom:hover{
+.imagem-recomendacao:hover{
     border: 2px solid #005c00;
 }
 
-.quemsomos{
+.sobre{
     display: flex;
     flex-direction: column;
     background-color: white;
@@ -366,13 +350,13 @@ main{
     
     
 }
-.quemsomostexto{
+.sobre-conteudo{
     width: 40vw;
 }
-.quemsomos h1{
-    font-size: clamp(1.0rem, 1.4vw, 1.4rem);
+.sobre h1{
+    font-size: clamp(1rem, 1.4vw, 1.4rem);
 }
-.quemsomos p{
+.sobre p{
     font-size: 16px;
     line-height: 1.6;
     text-align: justify;
@@ -401,7 +385,7 @@ footer{
 }
 
 
-.menucontato{
+.menu-contato{
     height: 5vw;
     list-style: none;
     display: flex;
@@ -412,8 +396,8 @@ footer{
 
     
 }
-.menucontato li{
-    padding: 0.2vw 0px;;
+.menu-contato li{
+    padding: 0.2vw 0;
     height: 80%;
     display: flex;
     justify-content: center; /* Alinha os itens ao centro (ou space-around / flex-start) */
@@ -421,8 +405,8 @@ footer{
     letter-spacing: 2px;
     
 }
-.menucontato li a{
-    font-size: clamp(0.7rem, 1.0vw, 1.0rem);
+.menu-contato li a{
+    font-size: clamp(0.7rem, 1vw, 1rem);
     justify-content: center; /* Alinha os itens ao centro (ou space-around / flex-start) */
     align-items: center;  /* Alinha os links verticalmente no centro do nav */
     color: inherit; /* Usa a cor padrão do texto ao redor */
@@ -430,70 +414,65 @@ footer{
     width: 100%;
     
 }
-.menucontato li:hover {
+.menu-contato li:hover {
     border-bottom: 2px solid #82c302; /* Espessura, estilo e cor */
     
     
 }
 
 
-.menu li a:hover {
-    text-shadow: 0px 0px 4px #82c302; /* Sombra no texto */
+.menu-principal li a:hover {
+    text-shadow: 0 0 4px #82c302; /* Sombra no texto */
 }
 
 
 @media (max-width: 1220px){
     .logosite{
-        margin-left: 0%;
+        margin-left: 0;
         padding-left: 20px;
     }
-    .botaotituloh3{
+    .destaque-inicio{
         margin-top: 10vh;
         min-width: 300px;
         max-width: 500px;
 
     }
-    #textobotaoinicio{
-        font-size: clamp(7.5px, 1vw, 1.0rem);
+    .texto-destaque-inicio{
+        font-size: clamp(7.5px, 1vw, 1rem);
     
     }
-    .dicas1{
+    .dicas-container{
         display: flex;
         flex-direction: column;
         align-items: center; /* opcional */
         justify-content: center;
 
     }
-    .dicas2{
+    .dicas-conteudo{
         display: flex;
         justify-content: center;
         align-items: center;
         max-width: 100%;
     }
     
-    .treinos1{
+    .treinos-container{
         display: flex;
         flex-direction: column;
         align-items: center; /* opcional */
     }
 
-   .dicasencontre h1{
-        padding: 10px;
-   }
 
-
-
-   .imgiconedicas2{
+   .card-dica-imagem{
     padding: 20px;
     width: 80%;
 
    }
 
-   .imgiconesinicio h2{
+   .icone-inicio h2{
         font-size: 0.8rem;
    }
 
-    .tracoimg{
+    .separador-icone{
         display: flex;
         justify-content: center;
         align-items: center;
@@ -501,38 +480,38 @@ footer{
         height: auto;
     }
 
-    .tracoimg img{
+    .separador-icone img{
         min-width: 70px;
         max-width: 70px;
         object-fit: contain;
 
     }
-   .dicas3{
+   .dicas-recomendacao{
         margin: 0%;
         padding: 10px 0%;
         max-width: 100%;
         justify-content: center;
    }
 
-   .treinos2{
+   .treinos-conteudo{
        display: flex;
        justify-items: center;
        align-items: center;
    
    }
-   .imgopcoestreinos2{
+   .lista-treinos{
         display: grid;
         grid-template-columns: repeat(3, 1fr);
         gap: 15px;
         overflow-x: visible;
         max-width: 95%;
    }
-   .quemsomos{
+   .sobre{
        background-image: url(../img/fundoquemsomos2.png);
        background-position: center;
        gap: 20px;
    }
-   .quemsomostexto{
+   .sobre-conteudo{
        width: 100%;
        /*background-color: rgba(240, 255, 240, 0.575);*/
        background-color: rgba(0, 20, 0, 0.473);
@@ -541,18 +520,18 @@ footer{
        padding: 20px 20px 0px 20px;
        border-radius: 0.5vw;
    }
-   .quemsomostexto p{
+   .sobre-conteudo p{
         color: white;
        font-size: 15px;
        border-radius: 1vw;
-text-shadow: 0px 0px 1px rgb(3, 12, 0);
-       /*text-shadow: 0px 0px 1px rgba(22, 63, 8, 0.548);*/
+text-shadow: 0 0 1px rgb(3, 12, 0);
+       /*text-shadow: 0 0 1px rgba(22, 63, 8, 0.548);*/
    }
 }
 @media (max-width: 500px){
    
-    .imgopcoesdicas2,
-    .imgopcoestreinos2{
+    .lista-dicas,
+    .lista-treinos{
         display: grid;
         grid-template-columns: repeat(2, 1fr);
         gap: 15px;
@@ -560,8 +539,8 @@ text-shadow: 0px 0px 1px rgb(3, 12, 0);
         max-width: 95%;
     }
 
-    .cardsdicas,
-    .cardstreinos{
+    .card-dica,
+    .card-treino{
         width: 100%;
         max-width: none;
         box-sizing: border-box;
