@@ -11,29 +11,29 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><!-- Prepara uma conexão antecipada com o servidor que fornece os arquivos das fontes. -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"><!-- Carrega as fontes Inter e Plus Jakarta Sans em diferentes pesos para uso no site. -->
 </head>
-<body > <!--   oncontextmenu="return false;"    oncontextmenu não deixa clicar na tela-->
+<body > <!--   oncontextmenu="return false;"    oncontextmenu não deixa clicar na tela / Inicia o conteúdo visível da página e desativa o menu de contexto do botão direito. -->
     
-    <header>
-        <img class="logo-site" src="img/LogoVidaSaudável.png" alt="Viva Saudável">
-        <nav>
-            <ul class="menu-principal">
-                <li><a href="#inicio">Início</a></li>
-                <li><a href="#dicas">Dicas</a></li>
-                <li><a href="#dicas">Receitas Fit</a></li>
-                <li><a href="#sobre">Sobre</a></li>
+    <header><!-- Inicia o cabeçalho principal do site. -->
+        <img class="logo-site" src="img/LogoVidaSaudável.png" alt="Viva Saudável"><!-- Exibe o logotipo do site, aplica a classe de estilo e fornece um texto alternativo para acessibilidade. -->
+        <nav><!-- Inicia uma área de navegação/menu do site, com links do site. -->
+            <ul class="menu-principal"><!-- Cria uma lista não ordenada para organizar os itens do menu principal. -->
+                <li><a href="#inicio">Início</a></li><!-- Cria o link do menu inferior para a seção inicial. -->
+                <li><a href="#dicas">Dicas</a></li><!-- Cria o link do menu inferior para a seção de dicas. -->
+                <li><a href="#dicas">Receitas Fit</a></li><!-- Cria o link do menu inferior para a seção atualmente identificada como dicas. -->
+                <li><a href="#sobre">Sobre</a></li><!-- Cria o link do menu inferior para a seção Sobre. -->
             </ul>
         </nav>
     </header>
-    <main>
-        <section class="inicio" id="inicio">
-            <div class="destaque-inicio">
-                <img src="img/raio.png" alt="">
-                <h3 class="texto-destaque-inicio">COMECE AGORA A MUDANÇA NA SUA VIDA, PENSANDO NO FUTURO</h3>
+    <main><!-- Inicia o conteúdo principal da página. -->
+        <section class="inicio" id="secao-inicio"><!-- Inicia a seção inicial, usando a classe inicio para CSS e o id inicio para navegação por âncora. -->
+            <div class="destaque-inicio"><!-- Cria o bloco visual de destaque da seção inicial. -->
+                <img src="img/raio.png" alt=""><!-- Exibe a imagem decorativa de um raio; alt vazio indica que ela é apenas decorativa. -->
+                <h3 class="texto-destaque-inicio">COMECE AGORA A MUDANÇA NA SUA VIDA, PENSANDO NO FUTURO</h3><!-- Exibe a frase de destaque em um título de nível 3. -->
             </div>
-            <h1 class="titulo-inicio">Saúde é um estilo <br>de vida, <span class="texto-destaque">escolha o seu.</span></h1>
-            <h2 class="subtitulo-inicio">Receitas saúdaveis, links de matérias de especialistas, <br>treinos para iniciantes e dicas que vão transformar <br>seus hábitos todos os dias!</h2>
-            <div class="icones-inicio">
-                <div class="icone-inicio">
+            <h1 class="titulo-inicio">Saúde é um estilo <br>de vida, <span class="texto-destaque">escolha o seu.</span></h1><!-- Exibe o título principal da página; br força uma quebra de linha e span permite estilizar apenas parte do texto. -->
+            <h2 class="subtitulo-inicio">Receitas saúdaveis, links de matérias de especialistas, <br>treinos para iniciantes e dicas que vão transformar <br>seus hábitos todos os dias!</h2><!-- Exibe o subtítulo da página e usa br para definir quebras de linha. -->
+            <div class="icones-inicio"><!-- Cria o contêiner que agrupa os três blocos de ícones da página inicial. -->
+                <div class="icone-inicio"><!-- Cria um bloco individual para um dos ícones e seu título. -->
                     <div class="separador-icone">
                         <img src="img/imgtreino.png" alt="Ícone representando treinos">
                     </div>
@@ -53,7 +53,7 @@
                 </div>
             </div>
         </section>
-        <section class="dicas" id="dicas">
+        <section class="dicas" id="secao-dicas">
             <div class="dicas-container">
                 <div class="dicas-conteudo">
                         <div class="opcoes-dicas">
@@ -137,7 +137,7 @@
             </div>
 
         </section>
-        <section class="sobre" id="sobre">
+        <section class="sobre" id="secao-sobre">
             <h1 class="titulo-secao">Saiba mais, <span class="texto-destaque">sobre</span> esse projeto</h1>
             <div class="sobre-conteudo"> 
             <p>Todo mundo começa de algum lugar. Este projeto nasceu justamente da vontade de tornar o início dessa caminhada mais simples, menos intimidador e mais motivador. </p>
@@ -151,6 +151,8 @@
 <p>Nosso maior objetivo não é mostrar o caminho perfeito, mas incentivar você a dar o primeiro passo. Acreditamos que hábitos saudáveis são construídos aos poucos, com constância, paciência e pequenas escolhas feitas todos os dias. </p>
 
 <p>Se uma dica aqui conseguir motivar alguém a caminhar alguns minutos, trocar um alimento ultraprocessado por uma opção mais nutritiva, começar a treinar ou simplesmente acreditar que é possível mudar de vida, então este projeto já terá cumprido sua missão. </p>
+
+<p>Em caso de problemas de saúde, limitação física, alimentação restrita, não recomendamos seguir nossas dicas sem acompanhamento profissional, busque ajuda médica/profissional!</p>
 
 <p>Bem-vindo(a)! Esperamos que este espaço possa inspirar você a construir uma versão mais saudável de si mesmo, um passo de cada vez. </p></div>
         </section>

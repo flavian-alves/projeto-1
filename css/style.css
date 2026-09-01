@@ -160,7 +160,7 @@ main{
 /* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 /* Seleciona a seção inicial. */
-.inicio{
+.secao-inicio{
     /* Define o modelo de exibição do elemento. */
     display: flex;
     /* Define a direção dos elementos filhos quando o contêiner usa flexbox. */
@@ -341,7 +341,7 @@ main{
 }
     
 /* Seleciona a seção de dicas. */
-.dicas{
+.secao-dicas{
     /* Define o modelo de exibição do elemento. */
     display: flex;
     /* Define a direção dos elementos filhos quando o contêiner usa flexbox. */
@@ -370,7 +370,7 @@ main{
 }
 
 /* Seleciona o contêiner geral das dicas. */
-.dicas-container{
+.secao-dicas-container{
     /* Define o modelo de exibição do elemento. */
     display: flex;
     /* Distribui os itens no eixo principal do flexbox. */
@@ -394,7 +394,7 @@ main{
 /* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 /* Seleciona o conteúdo principal da seção de dicas. */
-.dicas-conteudo{
+.secao-dicas-conteudo{
     /* Define o espaço interno entre o conteúdo e a borda. */
     padding: 20px 0;
     /* Define o modelo de exibição do elemento. */
@@ -410,7 +410,7 @@ main{
 }
 
 /* Seleciona o título dentro do conteúdo das dicas. */
-.dicas-conteudo h1{
+.secao-dicas-conteudo h1{
     /* Define o tamanho da fonte. */
     font-size: clamp(1rem, 1.4vw, 1.4rem);
 /* Fecha o bloco de regras CSS aberto anteriormente. */
@@ -601,7 +601,7 @@ main{
 /* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 /* Seleciona o bloco lateral de recomendações. */
-.dicas-recomendacao{
+.secao-dicas-recomendacao{
     /* Define o modelo de exibição do elemento. */
     display: flex;
     /* Distribui os itens no eixo principal do flexbox. */
@@ -635,7 +635,7 @@ main{
 }
 
 /* Seleciona a seção Sobre. */
-.sobre{
+.secao-sobre{
     /* Define o modelo de exibição do elemento. */
     display: flex;
     /* Define a direção dos elementos filhos quando o contêiner usa flexbox. */
@@ -659,19 +659,19 @@ main{
 /* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 /* Seleciona o contêiner dos textos da seção Sobre. */
-.sobre-conteudo{
+.secao-sobre-conteudo{
     /* Define a largura do elemento. */
     width: 40vw;
 /* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 /* Seleciona o título dentro da seção Sobre. */
-.sobre h1{
+.secao-sobre h1{
     /* Define o tamanho da fonte. */
     font-size: clamp(1rem, 1.4vw, 1.4rem);
 /* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 /* Seleciona os parágrafos dentro da seção Sobre. */
-.sobre p{
+.secao-sobre p{
     /* Define o tamanho da fonte. */
     font-size: 16px;
     /* Define a altura de cada linha de texto. */
@@ -826,7 +826,7 @@ footer{
     /* Fecha o bloco de regras CSS aberto anteriormente. */
     }
     /* Seleciona o contêiner geral das dicas. */
-    .dicas-container{
+    .secao-dicas-container{
         /* Define o modelo de exibição do elemento. */
         display: flex;
         /* Define a direção dos elementos filhos quando o contêiner usa flexbox. */
@@ -839,7 +839,7 @@ footer{
     /* Fecha o bloco de regras CSS aberto anteriormente. */
     }
     /* Seleciona o conteúdo principal da seção de dicas. */
-    .dicas-conteudo{
+    .secao-dicas-conteudo{
         /* Define o modelo de exibição do elemento. */
         display: flex;
         /* Distribui os itens no eixo principal do flexbox. */
@@ -907,7 +907,7 @@ footer{
     /* Fecha o bloco de regras CSS aberto anteriormente. */
     }
    /* Seleciona o bloco lateral de recomendações. */
-   .dicas-recomendacao{
+   .secao-dicas-recomendacao{
         /* Define as margens externas do elemento. */
         margin: 0%;
         /* Define o espaço interno entre o conteúdo e a borda. */
@@ -945,7 +945,7 @@ footer{
    /* Fecha o bloco de regras CSS aberto anteriormente. */
    }
    /* Seleciona a seção Sobre. */
-   .sobre{
+   .secao-sobre{
        /* Define uma imagem de fundo. */
        background-image: url(../img/fundoquemsomos2.png);
        /* Define o posicionamento da imagem de fundo. */
@@ -955,7 +955,7 @@ footer{
    /* Fecha o bloco de regras CSS aberto anteriormente. */
    }
    /* Seleciona o contêiner dos textos da seção Sobre. */
-   .sobre-conteudo{
+   .secao-sobre-conteudo{
        /* Define a largura do elemento. */
        width: 100%;
        /* Comentário original/documentação mantida do código. */
@@ -971,8 +971,8 @@ footer{
        border-radius: 0.5vw;
    /* Fecha o bloco de regras CSS aberto anteriormente. */
    }
-   /* Seleciona o elemento correspondente ao seletor .sobre-conteudo p. */
-   .sobre-conteudo p{
+   /* Seleciona o elemento correspondente ao seletor .secao-sobre-conteudo p. */
+   .secao-sobre-conteudo p{
         /* Define a cor do texto. */
         color: white;
        /* Define o tamanho da fonte. */
