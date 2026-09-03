@@ -794,20 +794,22 @@ footer{
 /* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 
+/*Janela flutuante (modal) que aparece ao clicar nas opções*/
 .modal{
-    position: fixed;
-    z-index: 998;
-    top: 0%;
-    left: 0%;
-    width: 100%;
+    position: fixed; /*Tira o elemento do alinhamento das outras sections, deixando ele livre para ficar fixo acompanhando a página*/
+    z-index: 998; /*Deixa a div a frente de todos os outros itens da página*/
+    top: 0%; /*Tira qualquer padding ou margin na página*/
+    left: 0%; /*Idem*/
+    width: 100%; /*Determina que ocupe toda a tela da página*/
     height: 100%;
-    background-color: rgba(0, 20, 0, 0.473);
+    background-color: rgba(0, 20, 0, 0.473); /*Cor do fundo da Div*/
 }
 
 .janela-modal{
-    position: fixed;
+    position: fixed; 
+    border-radius: 15vw;
     background-color: white;
-    width: 50%;
+    width: 50vw;
     z-index: 999;
     top: 50%;
     left: 50%;
