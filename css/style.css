@@ -797,8 +797,8 @@ footer{
 .modal{
     width: 100%;
     z-index: 999;
+     background-color: rgba(0, 20, 0, 0.473);
 }
-
 
 /* Inicia uma regra CSS condicional para diferentes tamanhos de tela. */
 @media (max-width: 1220px){
