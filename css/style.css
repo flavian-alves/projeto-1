@@ -51,7 +51,6 @@ header{
     width: 100%;         /* Faz o elemento ocupar toda a largura (opcional) */
     /* Mantém esta linha como parte da estrutura original do CSS. */
     background: linear-gradient(to bottom, #141d00c5, #00000000); /*Gradiente do Menu no head*/
-    /* Comentário original/documentação mantida do código. */
     /* background: none;    Remove qualquer cor ou imagem de fundo */
     /* Mantém esta linha como parte da estrutura original do CSS. */
     height: 5vw; /*altura do header/menu*/
@@ -275,7 +274,6 @@ main{
     height: 100%;
     /* Define a largura do elemento. */
     width: 100%;
-    /* Comentário original/documentação mantida do código. */
     /*object-fit: contain; DESATIVEI ISSO POIS ESTAVA APERTANDO OS ICONES*/
 /* Fecha o bloco de regras CSS aberto anteriormente. */
 }
@@ -958,12 +956,13 @@ footer{
    .sobre-conteudo{
        /* Define a largura do elemento. */
        width: 100%;
-       /* Comentário original/documentação mantida do código. */
        /*background-color: rgba(240, 255, 240, 0.575);*/
        /* Define a cor de fundo. */
        background-color: rgba(0, 20, 0, 0.473);
-       backdrop-filter: blur(10px);
-       -webkit-backdrop-filter: blur(10px);
+       /*Coloca um Blur no background do texto da Seção Sobre*/
+       backdrop-filter: blur(5px);
+       /*Coloca um Blur no background do texto da Seção Sobre*/
+       -webkit-backdrop-filter: blur(5px);
        /* Define o tamanho da imagem de fundo. */
        background-size: contain;
        /* Define o espaço interno entre o conteúdo e a borda. */
@@ -982,7 +981,6 @@ footer{
        border-radius: 1vw;
 /* Adiciona uma sombra ao texto. */
 text-shadow: 0 0 1px rgb(3, 12, 0);
-       /* Comentário original/documentação mantida do código. */
        /*text-shadow: 0 0 1px rgba(22, 63, 8, 0.548);*/
    /* Fecha o bloco de regras CSS aberto anteriormente. */
    }
@@ -1026,6 +1024,4 @@ text-shadow: 0 0 1px rgb(3, 12, 0);
 }
 
 
-
-/* Comentário original/documentação mantida do código. */
 /*Pressione Ctrl + Shift + H (Windows/Linux) ou Cmd + Shift + H (Mac) para abrir a aba de substituição global.Digite o nome antigo da classe no campo de busca.Digite o novo nome no campo de substituição.Clique no botão de Substituir Tudo (ícone com abas) para aplicar em todos os arquivos.*/
