@@ -59,7 +59,7 @@ header{
     /* Alinha os itens no eixo transversal do flexbox. */
     align-items: center;
     /* Mantém esta linha como parte da estrutura original do CSS. */
-    z-index: 999; /* Garante que o header fique no topo */
+    z-index: 997; /* Garante que o header fique no topo */
     /* Distribui os itens no eixo principal do flexbox. */
     justify-content: space-between;
 /* Fecha o bloco de regras CSS aberto anteriormente. */
@@ -809,27 +809,104 @@ footer{
     position: fixed; 
     border-radius: 15px;
     background-color: white;
-    height: 50%;
-    width: 50%;
+    height: 85vh;
+    overflow-y: auto;
+    width: 50vw;
     z-index: 999;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
 }
 
-.textos-titulo-modal{
-    text-align: start;
-    font-weight: 50;
-}
 
 .titulo-janela-modal{
     display: flex;
-    padding: 20px;
+    padding: 0px 20px 0px 20px;
     justify-content: center;
     align-items: center;
+    margin-bottom: 20px;
 }
 .titulo-janela-modal .card-dica-imagem{
+    margin: 20px 0px 0px 10px;
     border-radius: 15px;
+    width: 80px;
+}
+.textos-titulo-modal h1{
+    margin: 20px 20px 2px 20px;
+    text-align: start;
+    font-size: clamp(1.0rem, 1.6vw, 1.6rem);
+
+}
+.textos-titulo-modal h2{
+    margin: 2px 20px 0px 20px;
+    font-weight: 30px;
+    font-size: clamp(0.6rem, 1.0vw, 1.0rem);
+    color: #6b6e74;
+}
+.botoes-fechar{
+    margin-left: auto;
+}
+.titulo-janela-modal .imagem-botao-fechar{
+    margin-right: 20px;
+    width: 40px;
+
+}
+.opcoes-treino-modal{
+    margin: 10px 40px ;
+    border: 2px solid #dde0e6;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.num-opcao-treino-modal{
+    display: flex;
+    border-radius: 15px;
+    width: 60px;
+    height: 60px;
+    background-color: #74da0018;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    margin: 20px;
+}
+.textos-opcao-treino-modal h1{
+    font-size: clamp(0.6rem, 1.0vw, 1.0rem);
+    text-align: start;
+
+}
+.textos-opcao-treino-modal h2{
+    margin-top: 5px;
+    font-weight: 30px;
+    font-size: clamp(0.5rem, 0.9vw, 0.9rem);
+    color: #6b6e74;
+}
+.opcoes-treino-modal .num-opcao-treino-modal p{
+    font-weight: 700;
+    font-size: 30px;
+    color: #82c302;
+}
+.quant-treino-modal{
+    margin-left: auto;
+    display: flex;
+    border-radius: 15px;
+    width: 135px;
+    height: 40px;
+    background-color: #74da0018;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.quant-treino-modal p{
+    font-weight: 700;
+    font-size: 18px;
+    color: #82c302;
+}
+.seta-opcao-treino-modal{
+    margin: 20px 50px;
+}
+.imagem-seta-direita{
+    width: 15px;
 }
 
 /* Inicia uma regra CSS condicional para diferentes tamanhos de tela. */
@@ -952,7 +1029,34 @@ footer{
         /* Distribui os itens no eixo principal do flexbox. */
         justify-content: center;
    /* Fecha o bloco de regras CSS aberto anteriormente. */
-   }
+
+    }
+    .titulo-janela-modal .imagem-botao-fechar{
+        width: 25px;
+    }
+    .janela-modal{
+        width: 80%;
+    }
+    .titulo-janela-modal .card-dica-imagem{
+        margin: 0;
+        border-radius: 15px;
+        width: 100px;
+        
+    }
+
+    .textos-titulo-modal h1{
+        margin: 0;
+        font-size: clamp(1.2rem, 1.8vw, 1.8rem);
+
+    }
+    .textos-titulo-modal h2{
+        margin: 0;
+        font-weight: 30px;
+        font-size: clamp(0.8rem, 1.2vw, 1.2rem);
+        color: #6b6e74;
+    }
+    
+    
 
    /* Seleciona o conteúdo principal da seção de treinos. */
    .treinos-conteudo{
@@ -1016,15 +1120,15 @@ footer{
        font-size: 15px;
        /* Arredonda os cantos do elemento. */
        border-radius: 1vw;
-/* Adiciona uma sombra ao texto. */
-text-shadow: 0 0 1px rgb(3, 12, 0);
-       /*text-shadow: 0 0 1px rgba(22, 63, 8, 0.548);*/
-   /* Fecha o bloco de regras CSS aberto anteriormente. */
-   }
+    /* Adiciona uma sombra ao texto. */
+    text-shadow: 0 0 1px rgb(3, 12, 0);
+    /*text-shadow: 0 0 1px rgba(22, 63, 8, 0.548);*/
+    /* Fecha o bloco de regras CSS aberto anteriormente. */
+    }
 /* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 /* Inicia uma regra CSS condicional para diferentes tamanhos de tela. */
-@media (max-width: 500px){
+@media (max-width: 600px){
    
     /* Mantém esta linha como parte da estrutura original do CSS. */
     .lista-dicas,
@@ -1055,7 +1159,23 @@ text-shadow: 0 0 1px rgb(3, 12, 0);
         box-sizing: border-box;
     /* Fecha o bloco de regras CSS aberto anteriormente. */
     }
+    .titulo-janela-modal .imagem-botao-fechar{
+        width: 20px;
+    }
+    .textos-titulo-modal h1{
+        margin: 0;
+        font-size: clamp(1.1rem, 1.6vw, 1.6rem);
 
+    }
+    .textos-titulo-modal h2{
+        margin: 0;
+        font-weight: 30px;
+        font-size: clamp(0.6rem, 1.0vw, 1.0rem);
+        color: #6b6e74;
+    }
+    .janela-modal{
+        width: 95%;
+    }
 
 /* Fecha o bloco de regras CSS aberto anteriormente. */
 }
