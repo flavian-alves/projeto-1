@@ -806,13 +806,13 @@ footer{
 }
 
 .janela-modal{
-    position: fixed; 
     border-radius: 15px;
     background-color: white;
     height: 85vh;
+    position: fixed; 
     overflow-y: auto;
-    width: 50vw;
     z-index: 999;
+    width: 56vw;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
@@ -849,7 +849,6 @@ footer{
 .titulo-janela-modal .imagem-botao-fechar{
     margin-right: 20px;
     width: 40px;
-
 }
 .opcoes-treino-modal{
     margin: 10px 40px ;
@@ -870,20 +869,21 @@ footer{
     padding: 20px;
     margin: 20px;
 }
+
 .textos-opcao-treino-modal h1{
-    font-size: clamp(0.6rem, 1.0vw, 1.0rem);
+    font-size: clamp(0.7rem, 0.9vw, 1.0rem);
     text-align: start;
 
 }
 .textos-opcao-treino-modal h2{
     margin-top: 5px;
     font-weight: 30px;
-    font-size: clamp(0.5rem, 0.9vw, 0.9rem);
+    font-size: clamp(0.6rem, 0.8vw, 0.9rem);
     color: #6b6e74;
 }
 .opcoes-treino-modal .num-opcao-treino-modal p{
     font-weight: 700;
-    font-size: 30px;
+    font-size: clamp(0.8rem, 1.3vw, 1.6rem);
     color: #82c302;
 }
 .quant-treino-modal{
@@ -891,7 +891,7 @@ footer{
     display: flex;
     border-radius: 15px;
     width: 135px;
-    height: 40px;
+    height: 45px;
     background-color: #74da0018;
     justify-content: center;
     align-items: center;
@@ -899,7 +899,7 @@ footer{
 }
 .quant-treino-modal p{
     font-weight: 700;
-    font-size: 18px;
+    font-size: clamp(0.7rem, 1.0vw, 1.0rem);
     color: #82c302;
 }
 .seta-opcao-treino-modal{
@@ -908,9 +908,513 @@ footer{
 .imagem-seta-direita{
     width: 15px;
 }
+/* = MODAIS = */
 
+.modal-escolha {
+    position: fixed; 
+    overflow-y: auto;
+    z-index: 999;
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    max-height: none;
+    padding: 0;
+    border: none;
+    background-color: rgba(0, 10, 15, 0.75);
+}
+
+/* Remove a borda padrão do dialog */
+.modal::backdrop { /*determina a cor da página "camada" por trás do modal (possível apenas no Dialog)*/
+    background-color: rgba(0, 20, 0, 0.473); 
+}
+
+/* = JANELA PRINCIPAL = */
+.janela-modal-escolha {
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 780px;
+    max-width: calc(100% - 40px);
+
+    max-height: calc(100vh - 40px); /* Diz a página, use 100vh de altura, mas deixe 40px de distância, 20 em cima e 20 em baixo, como margin faz*/
+
+    overflow-y: auto; /* Diz, caso o conteúdo passar da div, crie uma barra de rolagem no eixo y (vertical)*/
+
+    padding: 28px;
+
+    background-color: #ffffff;
+
+    border-radius: 20px;
+
+    box-sizing: border-box;
+
+    color: #101820;
+}
+
+
+/* = BARRA SUPERIOR = */
+
+.cabecalho-modal {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    width: 100%;
+}
+
+.botao-voltar-modal {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0;
+    border: none;
+    background: none;
+    color: #58a719;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer; /* Muda formato do mouse ao passar pelo botão */
+}
+
+.botao-voltar-modal:hover {
+    color: #3f850e;
+}
+
+.botao-fechar-modal {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background-color: transparent;
+    color: #263238;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+.botao-fechar-modal:hover {
+    background-color: #f0f0f0;
+}
+
+.informacoes-treino {
+    margin-top: 12px;
+}
+
+.numero-treino {
+    display: inline-block;
+    padding: 4px 13px;
+    border-radius: 20px;
+    background-color: #62b51c;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.informacoes-treino h2 {
+    margin: 5px 0 2px;
+    color: #101820;
+    font-size: 27px;
+    line-height: 1.15; /* Espaçamento de altura entre as linhas, a altura da linha será aproximadamente: 20 × 1,15 = 23px */
+}
+
+.informacoes-treino p {
+    margin: 0;
+    color: #37474f;
+    font-size: 15px;
+}
+
+.dados-treino {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    margin-top: 25px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #e4e8e5;
+}
+
+.dado-treino {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.icone-dado {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    color: #62b51c;
+    font-size: 23px;
+}
+
+.dado-treino div {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.dado-treino small {
+    color: #59656b;
+    font-size: 11px;
+}
+
+.dado-treino strong {
+    color: #182127;
+    font-size: 12px;
+}
+
+.titulo-exercicios {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 22px 0 12px;
+    color: #182127;
+    font-size: 17px;
+}
+
+.titulo-exercicios span {
+    color: #62b51c;
+    font-size: 22px;
+}
+
+.lista-exercicios {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.card-exercicio {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 88px;
+    padding: 9px 12px;
+    border: 1px solid #dce3df;
+    border-radius: 12px;
+    background-color: #ffffff;
+    text-align: left;
+    cursor: pointer;
+    box-sizing: border-box;
+    transition: 0.2s; /* Deixa uma mudança de estilo suave, em vez de acontecer instantaneamente */
+}
+
+.card-exercicio:hover {
+    border-color: #75bd3a;
+    background-color: #fbfef9;
+    transform: translateY(-1px); /* move um pixel o botão para cima ao passar o mouse*/
+}
+
+.numero-exercicio {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0; /*não deixa o diminuir o tamanho do objeto*/
+    width: 27px;
+    height: 27px;
+    margin-right: 10px;
+    border-radius: 50%;
+    background-color: #55a815;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.card-exercicio img {
+    flex-shrink: 0;
+    width: 98px;
+    height: 68px;
+    object-fit: cover;
+    border-radius: 7px;
+    margin-right: 17px;
+}
+
+.informacoes-exercicio {
+    flex: 1; /* usa o espaço que sobra na linha */
+    min-width: 0; 
+}
+
+.informacoes-exercicio strong {
+    display: block;
+    color: #1c252b;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.informacoes-exercicio p {
+    margin: 2px 0 7px;
+    color: #59656b;
+    font-size: 12px;
+}
+
+.detalhes-exercicio {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 17px;
+    color: #4d5b61;
+    font-size: 10px;
+}
+
+.seta-exercicio {
+    flex-shrink: 0;
+    margin-left: 10px;
+    color: #55a815;
+    font-size: 30px;
+    line-height: 1;
+}
+
+.dica-treino {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 15px;
+    padding: 12px 16px;
+    border-radius: 12px;
+    background-color: #edf8e7;
+}
+
+.icone-dica {
+    font-size: 25px;
+}
+
+.dica-treino strong {
+    display: block;
+    margin-bottom: 2px;
+    color: #315b20;
+    font-size: 12px;
+}
+
+.dica-treino p {
+    margin: 0;
+    color: #4e5f53;
+    font-size: 10px;
+}
+
+.exercicio-modal {
+    width: 420px;
+    max-width: calc(100% - 30px);
+    padding: 24px;
+    border-radius: 20px;
+}
+
+.exercicio-modal .cabecalho-modal {
+    margin-bottom: 15px;
+}
+
+.contador-exercicios {
+    padding: 5px 10px;
+    border-radius: 20px;
+    background-color: #5bab19;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.titulo-exercicio-modal h2 {
+    margin: 0;
+    color: #172027;
+    font-size: 20px;
+}
+
+
+.titulo-exercicio-modal p {
+    margin: 3px 0 15px;
+    color: #59656b;
+    font-size: 12px;
+}
+
+.imagem-exercicio-modal {
+    display: block;
+    width: 100%;
+    height: 245px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.informacoes-exercicio-modal {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 14px 0;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #e3e8e4;
+}
+
+
+.informacoes-exercicio-modal div {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #405047;
+    font-size: 11px;
+}
+
+
+.informacoes-exercicio-modal span {
+    color: #526069;
+    font-size: 18px;
+}
+
+.como-fazer h3 {
+    margin: 0 0 10px;
+    color: #172027;
+    font-size: 15px;
+}
+
+.passo-exercicio {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.passo-exercicio span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background-color: #dff2d4;
+    color: #4d9d17;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.passo-exercicio p {
+    margin: 1px 0 0;
+    color: #4d5b61;
+    font-size: 11px;
+    line-height: 1.4;
+}
+
+.botao-proximo-exercicio {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    margin-top: 18px;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 25px;
+    background-color: #67bd20;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.botao-proximo-exercicio:hover {
+    background-color: #55a815;
+}
+
+.botao-proximo-exercicio span {
+    font-size: 18px;
+}
+
+/* = RESPONSIVIDADE DOS MODAIS 2 e 3 = */
+
+@media (max-width: 700px) {
+
+    .janela-modal-escolha {
+        max-width: calc(100% - 20px);
+
+        max-height: calc(100vh - 20px);
+
+        padding: 20px;
+
+        border-radius: 16px;
+    }
+
+    .dados-treino {
+        gap: 18px;
+    }
+
+    .card-exercicio img {
+        width: 80px;
+        height: 60px;
+
+        margin-right: 10px;
+    }
+
+    .detalhes-exercicio {
+        gap: 7px;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .janela-modal-escolha {
+        width: calc(100% - 20px);
+
+        padding: 16px;
+    }
+
+    .informacoes-treino h2 {
+        font-size: 22px;
+    }
+
+    .dados-treino {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 10px;
+    }
+
+    .card-exercicio {
+        min-height: 75px;
+
+        padding: 7px;
+    }
+
+    .card-exercicio img {
+        width: 65px;
+        height: 55px;
+    }
+
+    .informacoes-exercicio strong {
+        font-size: 12px;
+    }
+
+    .informacoes-exercicio p {
+        font-size: 10px;
+    }
+
+    .detalhes-exercicio {
+        font-size: 9px;
+    }
+
+    .seta-exercicio {
+        font-size: 24px;
+    }
+
+    .exercicio-modal {
+        width: 100%;
+    }
+
+    .imagem-exercicio-modal {
+        height: 220px;
+    }
+}
+
+/* = RESPONSIVIDADE DO MODAL 1 = */
 /* Inicia uma regra CSS condicional para diferentes tamanhos de tela. */
 @media (max-width: 1220px){
+    
     /* Seleciona o elemento correspondente ao seletor .logosite. */
     .logosite{
         /* Define a propriedade CSS margin-left. */
@@ -1032,7 +1536,7 @@ footer{
 
     }
     .titulo-janela-modal .imagem-botao-fechar{
-        width: 25px;
+        width: 35px;
     }
     .janela-modal{
         width: 80%;
@@ -1043,7 +1547,9 @@ footer{
         width: 100px;
         
     }
-
+    .titulo-janela-modal{
+        margin: 0px;
+    }
     .textos-titulo-modal h1{
         margin: 0;
         font-size: clamp(1.2rem, 1.8vw, 1.8rem);
@@ -1125,6 +1631,12 @@ footer{
     /*text-shadow: 0 0 1px rgba(22, 63, 8, 0.548);*/
     /* Fecha o bloco de regras CSS aberto anteriormente. */
     }
+    .textos-opcao-treino-modal h2{
+        font-size: clamp(0.6rem, 0.8vw, 0.9rem);
+    }
+    .seta-opcao-treino-modal{
+        margin: 2vw 3vw 2vw 2vw;
+    }
 /* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 /* Inicia uma regra CSS condicional para diferentes tamanhos de tela. */
@@ -1160,7 +1672,7 @@ footer{
     /* Fecha o bloco de regras CSS aberto anteriormente. */
     }
     .titulo-janela-modal .imagem-botao-fechar{
-        width: 20px;
+        width: 30px;
     }
     .textos-titulo-modal h1{
         margin: 0;
@@ -1173,10 +1685,30 @@ footer{
         font-size: clamp(0.6rem, 1.0vw, 1.0rem);
         color: #6b6e74;
     }
+    .textos-opcao-treino-modal h1{
+        font-size: clamp(0.7rem, 0.9vw, 0.9rem);
+    }
+    .textos-opcao-treino-modal h2{
+        font-size: clamp(0.6rem, 0.9vw, 0.9rem);
+    }
     .janela-modal{
         width: 95%;
     }
-
+    .quant-treino-modal{
+        margin: 5px;
+        padding: 5px;
+        width: 120px;
+    }
+    .quant-treino-modal p{
+       font-size: clamp(0.7rem, 1.0vw, 1.0rem);
+    }
+    .seta-opcao-treino-modal{
+        margin: 5px 10px 5px 5px;
+    }
+    .titulo-janela-modal{
+        margin: 0px;
+    }
+  
 /* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 
