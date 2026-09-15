@@ -121,7 +121,7 @@ header{
     /* Mantém esta linha como parte da estrutura original do CSS. */
     align-items: center;  /* Alinha os links verticalmente no centro do nav */
     /* Mantém esta linha como parte da estrutura original do CSS. */
-    color: inherit; /* Usa a cor padrão do texto ao redor */
+    color: inherit; /* Usa a cor padrão do texto ao redor (herda do pai)*/
     /* Mantém esta linha como parte da estrutura original do CSS. */
     text-decoration: none; /* Remove o sublinhado */
     /* Define a largura do elemento. */
@@ -133,6 +133,7 @@ header{
 .menu-principal li:hover {
     /* Mantém esta linha como parte da estrutura original do CSS. */
     border-bottom: 2px solid #82c302; /* Espessura, estilo e cor */
+    
     
     
 /* Fecha o bloco de regras CSS aberto anteriormente. */
@@ -548,6 +549,8 @@ main{
     /* Define a borda do elemento. */
     border: 2px solid #005c00;
 /* Fecha o bloco de regras CSS aberto anteriormente. */
+    transform: translateY(-1px);
+
 }
 /* Aplica estilos quando o mouse passa sobre um cartão de treino. */
 .card-treino:hover{
@@ -555,8 +558,11 @@ main{
     box-shadow: 2px 2px 4px #8382824d;
     /* Define a borda do elemento. */
     border: 2px solid #005c00;
-/* Fecha o bloco de regras CSS aberto anteriormente. */
+    /* Fecha o bloco de regras CSS aberto anteriormente. */
+    transform: translateY(-1px);
 }
+
+
 
 /* Seleciona as imagens dos cartões de dicas. */
 .card-dica-imagem {
@@ -630,6 +636,7 @@ main{
     /* Define a borda do elemento. */
     border: 2px solid #005c00;
 /* Fecha o bloco de regras CSS aberto anteriormente. */
+    transform: translateY(-1px);
 }
 
 /* Seleciona a seção Sobre. */
@@ -782,7 +789,6 @@ footer{
     /* Mantém esta linha como parte da estrutura original do CSS. */
     border-bottom: 2px solid #82c302; /* Espessura, estilo e cor */
     
-    
 /* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 
@@ -850,13 +856,45 @@ footer{
     margin-right: 20px;
     width: 40px;
 }
-.opcoes-treino-modal{
+.seleciona-treino-inicio{
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    font: inherit;
+    color: inherit; /* Usa a cor padrão ao redor (herda do pai)*/
+    cursor: pointer;
+    outline: none; /* Opcional (veja nota abaixo) */
+    width: calc(100%); /*determina largura do botao na div*/
+    box-sizing: border-box; /*delimita que o conteudo não passar da borda, já descontando padding e margin*/
+    transition: 0.2s;
+}
+.seleciona-treino{
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    font: inherit;
+    color: inherit; /* Usa a cor padrão ao redor (herda do pai)*/
+    cursor: pointer;
+    outline: none; /* Opcional (veja nota abaixo) */
+    width: calc(100% - 80px); /*determina largura do botao na div*/
+    box-sizing: border-box; /*delimita que o conteudo não passar da borda, já descontando padding e margin*/
+    transition: 0.2s;
     margin: 10px 40px ;
     border: 2px solid #dde0e6;
     border-radius: 15px;
+    
+}
+.opcoes-treino-modal{
     display: flex;
     align-items: center;
     justify-content: center;
+}
+.seleciona-treino:hover{
+    border: 2px solid #75bd3a;
+    background-color: #fbfef9;
+    transform: translateY(-1px);
 }
 .num-opcao-treino-modal{
     display: flex;
@@ -876,6 +914,7 @@ footer{
 
 }
 .textos-opcao-treino-modal h2{
+    text-align: start;
     margin-top: 5px;
     font-weight: 30px;
     font-size: clamp(0.6rem, 0.8vw, 0.9rem);
@@ -908,6 +947,7 @@ footer{
 .imagem-seta-direita{
     width: 15px;
 }
+
 /* = MODAIS = */
 
 .modal-escolha {
@@ -922,7 +962,12 @@ footer{
     border: none;
     background-color: rgba(0, 10, 15, 0.75);
 }
-
+.player-como-fazer{
+    width: 100%;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
 /* Remove a borda padrão do dialog */
 .modal::backdrop { /*determina a cor da página "camada" por trás do modal (possível apenas no Dialog)*/
     background-color: rgba(0, 20, 0, 0.473); 
