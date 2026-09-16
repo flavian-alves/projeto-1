@@ -182,7 +182,7 @@
         </section>
 
         <!-- MODAL 1 -->
-        <dialog class="modal" id="interacao-modal"> <!--sem JS coloca>>>   open  depois da aspas e antes do ">" para exibir o modal--> 
+        <dialog class="modal-escolha" id="modal-treino-iniciantes"> <!--sem JS coloca>>>   open  depois da aspas e antes do ">" para exibir o modal--> 
             <div class="janela-modal">
                 <div class="titulo-janela-modal">
                     <div class="icone-opcao-treino">
@@ -194,7 +194,7 @@
 
                     </div>
                     <div class="botoes-fechar" >
-                        <button class="botao-fechar-modal" data-modal="interacao-modal">×</button>
+                        <button class="botao-fechar-modal" data-modal="modal-treino-iniciantes">×</button>
                     </div>
                 </div>
 
@@ -322,16 +322,16 @@
         </dialog>
 
         <!-- MODAL 2 - LISTA DO TREINO -->
-    <dialog class="modal-escolha" id="modal-lista-treino">
+    <dialog class="modal-escolha" id="modal-lista-treino-dia1">
 
         <div class="janela-modal-escolha lista-treino-modal">
             <!-- Cabeçalho -->
             <div class="cabecalho-modal">
-                <button class="botao-voltar-modal">
+                <button class="botao-voltar-modal" data-modal="botao-voltar-modal">
                     ←
                     <span>Voltar para os treinos</span>
                 </button>
-                <button class="botao-fechar-modal" data-modal="modal-lista-treino">×</button>
+                <button class="botao-fechar-modal" data-modal="modal-lista-treino-dia1">×</button>
             </div>
 
             <!-- Título do treino -->
@@ -372,7 +372,6 @@
                 </div>
             </div>
 
-
             <!-- Título da lista -->
             <h3 class="titulo-exercicios">
                 <span>◉</span>
@@ -388,7 +387,7 @@
                         src="img/agachamento-simples-livre.png"
                         alt="Pessoa realizando agachamento livre"
                     >
-                    <div class="informacoes-exercicio">
+                    <div class="informacoes-exercicio" id="detalhes-treino-agachamento">
                         <strong>Agachamento Livre</strong>
                         <p>
                             Trabalha pernas e glúteos.
@@ -433,13 +432,11 @@
                         alt="Pessoa realizando elevação de quadril"
                     >
                     <div class="informacoes-exercicio">
-
                         <strong>Elevação de Quadril</strong>
 
                         <p>
                             Trabalha glúteos e lombar.
                         </p>
-
                         <div class="detalhes-exercicio">
 
                             <span>↕ 3 séries</span>
@@ -447,24 +444,17 @@
                             <span>◷ Descanso: 45s</span>
 
                         </div>
-
                     </div>
-
                     <span class="seta-exercicio">›</span>
-
                 </button>
 
                 <button class="card-exercicio">
-
                     <span class="numero-exercicio">4</span>
-
                     <img
                         src="img/prancha.png"
                         alt="Pessoa realizando prancha abdominal"
                     >
-
                     <div class="informacoes-exercicio">
-
                         <strong>Prancha Abdominal</strong>
 
                         <p>
@@ -478,19 +468,13 @@
                             <span>◷ Descanso: 45s</span>
 
                         </div>
-
                     </div>
-
                     <span class="seta-exercicio">›</span>
-
                 </button>
-
             </div>
 
             <div class="dica-treino">
-
                 <span class="icone-dica">💡</span>
-
                 <div>
                     <strong>Dica do dia</strong>
 
@@ -499,41 +483,31 @@
                         O importante é a constância!
                     </p>
                 </div>
-
             </div>
-
-        </div>
-
+        </div>       
     </dialog>
 
         <!-- MODAL 3 - DETALHES DO EXERCÍCIO -->
-        <dialog class="modal-escolha" id="modal-exercicio">
-
+        <dialog class="modal-escolha" id="modal-detalhes-exercicio">
+            <!--Pertence a duas classes-->
             <div class="janela-modal exercicio-modal">
-
                 <!-- Cabeçalho -->
                 <div class="cabecalho-modal">
-
-                    <button class="botao-voltar-modal">
+                    <button class="botao-voltar-modal" data-modal="botao-voltar-modal">
                         ←
                         <span>Voltar</span>
                     </button>
-
                     <span class="contador-exercicios">1/4</span>
-
-                    <button class="botao-fechar-modal" data-modal="modal-exercicio">×</button>
-
+                    <button class="botao-fechar-modal" data-modal="modal-detalhes-exercicio">×</button>
                 </div>
 
                 <div class="titulo-exercicio-modal">
-
-                    <h2>Agachamento Livre</h2>
-
-                    <p>
-                        Trabalha pernas e glúteos.
+                    <h2 id="nome-do-treino"></h2>
+                    <p id="musculo-trabalho">
+                       
                     </p>
-
                 </div>
+
                 <div class="player-como-fazer">    
                     <iframe
                     src="https://www.youtube.com/embed/baCXyqhmuN4"
@@ -545,87 +519,58 @@
                 </div>
 
                 <div class="informacoes-exercicio-modal">
-
                     <div>
                         <span>♢</span>
-                        <strong>3 séries</strong>
+                        <strong id="quantidade-de-series"> </strong>
                     </div>
-
                     <div>
                         <span>⟳</span>
-                        <strong>12 repetições</strong>
+                        <strong id="quantidade-de-repeticoes"> </strong>
                     </div>
-
                     <div>
                         <span>◷</span>
-                        <strong>45s</strong>
+                        <strong id="tempo-de-descanso"> </strong>
                     </div>
-
                 </div>
 
                 <div class="como-fazer">
-
                     <h3>Como fazer</h3>
-
-
                     <div class="passo-exercicio">
-
                         <span>1</span>
+                        <p id="primeira-instrucao">
 
-                        <p>
-                            Fique em pé, pés na largura dos ombros.
                         </p>
-
                     </div>
 
-
                     <div class="passo-exercicio">
-
                         <span>2</span>
-
-                        <p>
-                            Mantenha a postura ereta e o abdômen firme.
+                        <p id="segunda-instrucao">
+                            
                         </p>
-
                     </div>
 
-
                     <div class="passo-exercicio">
-
                         <span>3</span>
-
-                        <p>
-                            Flexione os joelhos, empurrando o quadril para trás.
+                        <p id="terceira-instrucao">
+                            
                         </p>
-
                     </div>
-
 
                     <div class="passo-exercicio">
-
                         <span>4</span>
-
-                        <p>
-                            Volte à posição inicial, contraindo os glúteos.
+                        <p id="quarta-instrucao">
+                            
                         </p>
-
                     </div>
-
                 </div>
 
                 <button class="botao-proximo-exercicio">
-
                     Próximo exercício
-
                     <span>→</span>
-
                 </button>
-
             </div>
-
         </dialog>
 
-        
         <section class="contato">
             <nav>
                 <ul class="menu-contato">

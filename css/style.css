@@ -800,17 +800,19 @@ footer{
 /* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 
-/*Janela flutuante (modal) que aparece ao clicar nas opções*/
-.modal{
+.modal-treinos-iniciantes{
     position: fixed; /*Tira o elemento do alinhamento das outras sections, deixando ele livre para ficar fixo acompanhando a página*/
     z-index: 998; /*Deixa a div a frente de todos os outros itens da página*/
     top: 0%; /*Tira qualquer padding ou margin na página*/
     left: 0%; /*Idem*/
     width: 100%; /*Determina que ocupe toda a tela da página*/
-    height: 100%;
-    background-color: rgba(0, 20, 0, 0.473); /*Cor do fundo da Div*/
+    max-width: none;
+    padding: 0;
+    border: none;
+    color: rgba(0, 10, 15, 0.75);
 }
 
+/*Configurações da Janela flutuante (modal) que aparece ao clicar nas opções*/
 .janela-modal{
     border-radius: 15px;
     background-color: white;
@@ -822,6 +824,7 @@ footer{
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
+    color: #101820;
 }
 
 
@@ -968,11 +971,11 @@ footer{
     display: flex;
     justify-content: center;
 }
-/* Remove a borda padrão do dialog */
-.modal::backdrop { /*determina a cor da página "camada" por trás do modal (possível apenas no Dialog)*/
-    background-color: rgba(0, 20, 0, 0.473); 
-}
 
+/* Remove a borda padrão do dialog e coloca um background preto leve*/
+dialog::backdrop {
+    background-color: rgba(0, 20, 0, 0.473);
+}
 /* = JANELA PRINCIPAL = */
 .janela-modal-escolha {
     position: absolute;
@@ -1661,6 +1664,7 @@ footer{
        padding: 20px 20px 0px 20px;
        /* Arredonda os cantos do elemento. */
        border-radius: 0.5vw;
+       
    /* Fecha o bloco de regras CSS aberto anteriormente. */
    }
    /* Seleciona o elemento correspondente ao seletor .sobre-conteudo p. */
