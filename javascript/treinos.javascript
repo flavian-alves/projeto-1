@@ -1,5 +1,5 @@
 //objeto treinos que junta todos os ob
-const treinos = {
+const treinoUmIniciantes = {
 
     agachamento: {
         nome: "Agachamento Livre",
@@ -59,6 +59,12 @@ const treinos = {
             "Contraia o abdômen e mantenha a posição.",
             "Respire normalmente e encerre o exercício ao completar o tempo."
         ]
-    }
-
+    },
 }
+
+const ordemExerciciosTreinoUm = [
+    "agachamento",
+    "flexao",
+    "quadril",
+    "prancha"
+];
