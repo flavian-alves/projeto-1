@@ -7,7 +7,7 @@
     <title>Viva Saudável</title>  <!-- Define o título exibido na aba do navegador. -->
     <meta name="author" content="Flavian Alves"><!-- Informa nos metadados quem é o autor da página. -->
     <link rel="stylesheet" href="css/style.css"><!-- Conecta este HTML ao arquivo CSS responsável pela aparência da página. -->
-    <script src="javascript/treinos.javascript"></script>
+    <script src="javascript/treinosEmCasaDiaUm.javascript"></script>
     <script src="javascript/script.javascript"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"><!-- Pede ao navegador para antecipar a conexão com o servidor do Google Fonts. -->
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><!-- Prepara uma conexão antecipada com o servidor que fornece os arquivos das fontes. -->
@@ -65,25 +65,18 @@
 
                             </div>
                             <div class="lista-dicas">
-                                <button class="seleciona-treino-inicio">
+                                <button class="seleciona-treino-inicio" data-tipo-treino="Em Casa">
                                     <div class="card-dica">
-                                        <img class="card-dica-imagem" src="img/imgtreininiciantes.png" alt="Ilustração de treino para iniciantes">
-                                        <h2 class="card-titulo">Iniciantes</h2>
+                                        <img class="card-dica-imagem" src="img/imgtreinemcasa.png" alt="Ilustração de treino em casa">
+                                        <h2 class="card-titulo">Treine em Casa</h2>
                                         <h3 class="card-descricao">Comece Aqui</h3>
                                     </div>    
                                 </button>
-                                <button class="seleciona-treino-inicio">
-                                    <div class="card-dica">
-                                        <img class="card-dica-imagem" src="img/imgtreinemcasa.png" alt="Ilustração de treino em casa">
-                                        <h2 class="card-titulo">Em Casa</h2>
-                                        <h3 class="card-descricao">Treinos Práticos</h3>
-                                    </div>
-                                </button>
-                                <button class="seleciona-treino-inicio">
+                                <button class="seleciona-treino-inicio" data-tipo-treino="Musculação">
                                     <div class="card-dica">
                                         <img class="card-dica-imagem" src="img/imgtreinos.png" alt="Ilustração de musculação">
-                                        <h2 class="card-titulo">Musulação</h2>
-                                        <h3 class="card-descricao">Ganhe Froça</h3>
+                                        <h2 class="card-titulo">Musculação</h2>
+                                        <h3 class="card-descricao">Ganhe Força</h3>
                                     </div>
                                 </button>
                                 <button class="seleciona-treino-inicio">
@@ -91,6 +84,13 @@
                                         <img class="card-dica-imagem" src="img/imgaliment.png" alt="Ilustração sobre alimentação">
                                         <h2 class="card-titulo">Alimentação</h2>
                                         <h3 class="card-descricao">Receitas Fit</h3>
+                                    </div>
+                                </button>
+                                                                <button class="seleciona-treino-inicio">
+                                    <div class="card-dica">
+                                        <img class="card-dica-imagem" src="img/imgtreininiciantes.png" alt="Ilustração de treino para iniciantes">
+                                        <h2 class="card-titulo">Sobre</h2>
+                                        <h3 class="card-descricao">Entenda o Projeto!</h3>
                                     </div>
                                 </button>
                         </div>
@@ -112,13 +112,13 @@
                                 <!-- <button>Ver todos</button> -->
                             </div>
                             <div class="lista-treinos">
-                                    <button class="seleciona-treino-inicio">
-                                <div class="card-treino">
-                                    <img class="card-treino-imagem" src="img/treinodia1.png" alt="Ilustração do treino do dia 1">
-                                        <h2 class="card-titulo">Iniciante</h2>
-                                        <h3 class="card-descricao">Dia 1</h3>
-                                </div> 
-                            </button>   
+                                <button class="seleciona-treino-inicio">
+                                    <div class="card-treino">
+                                        <img class="card-treino-imagem" src="img/treinodia1.png" alt="Ilustração do treino do dia 1">
+                                            <h2 class="card-titulo">Iniciante</h2>
+                                            <h3 class="card-descricao">Dia 1</h3>
+                                    </div> 
+                                </button>   
                                 
                            <button class="seleciona-treino-inicio"> 
                                 <div class="card-treino">
@@ -190,9 +190,8 @@
                         <img class="card-dica-imagem" src="img/imgtreininiciantes.png" alt="Ilustração de treino para iniciantes">
                     </div>
                     <div class="textos-titulo-modal">
-                        <h1 class="estilo-titulos1">Treinos para <span class="texto-destaque"> Iniciantes</span></h1>
+                        <h1 class="estilo-titulos1" id="titulo-tipo-treino">Treinos para <span class="texto-destaque">Iniciantes</span></h1>
                         <h2 class="estilo-titulos2">Escolha um treino e comece sua mais nova e saudável jornada!</h2>
-
                     </div>
                     <div class="botoes-fechar" >
                         <button class="botao-fechar-modal" data-modal="modal-treino-iniciantes">×</button>
@@ -498,7 +497,7 @@
                         ←
                         <span>Voltar</span>
                     </button>
-                    <span class="contador-exercicios">1/4</span>
+                    <span class="contador-exercicios" id="contador-pagina-exercicio"></span>
                     <button class="botao-fechar-modal" data-modal="modal-detalhes-exercicio">×</button>
                 </div>
 
@@ -511,11 +510,11 @@
 
                 <div class="player-como-fazer">    
                     <iframe
-                    src="https://www.youtube.com/embed/baCXyqhmuN4"
-                    width="560"
-                    height="315"
-                    frameborder="0"
-                    allowfullscreen>
+                        id="video-exercicio"
+                        width="560"
+                        height="315"
+                        frameborder="0"
+                        allowfullscreen>
                     </iframe>
                 </div>
 
@@ -568,6 +567,10 @@
                 <button class="botao-proximo-exercicio" >
                     <p id="proximo"></p>
                     <span>→</span>
+                </button>
+                <button class="botao-exercicio-anterior">
+                    <span>←</span>
+                    <p>Exercício Anterior</p>
                 </button>
             </div>
         </dialog>

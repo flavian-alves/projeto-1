@@ -1248,7 +1248,7 @@ dialog::backdrop {
 }
 
 .exercicio-modal {
-    width: 420px;
+    width: 600px;
     max-width: calc(100% - 30px);
     padding: 24px;
     border-radius: 20px;
@@ -1346,7 +1346,7 @@ dialog::backdrop {
     line-height: 1.4;
 }
 
-.botao-proximo-exercicio {
+.botao-proximo-exercicio, .botao-exercicio-anterior {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -1366,10 +1366,31 @@ dialog::backdrop {
 
 .botao-proximo-exercicio:hover {
     background-color: #55a815;
+    box-shadow: 0.5px 0.5px 1px #1c252b8a;
+}
+
+.botao-exercicio-anterior:hover {
+    box-shadow: 0.5px 0.5px 1px #1c252b8a;
+}
+
+.botao-exercicio-anterior {
+    background-color: white;
+    color: #82c302;
+    border: 2px solid #82c302;
 }
 
 .botao-proximo-exercicio span {
     font-size: 18px;
+}
+
+.botao-proximo-exercicio:active,
+.botao-exercicio-anterior:active {
+    transform: translateY(1.5px);
+    box-shadow: none;
+}
+
+.tipo-treino {
+    color: #6b6e74;
 }
 
 /* = RESPONSIVIDADE DOS MODAIS 2 e 3 = */
@@ -1685,6 +1706,10 @@ dialog::backdrop {
     }
     .seta-opcao-treino-modal{
         margin: 2vw 3vw 2vw 2vw;
+    }
+    .exercicio-modal {
+        width: 420px;
+        max-width: calc(100% - 30px);
     }
 /* Fecha o bloco de regras CSS aberto anteriormente. */
 }

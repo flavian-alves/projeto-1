@@ -9,7 +9,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const botaoIniciantes = document.querySelector(".seleciona-treino-inicio");
     
     // Procura no HTML o modal que possui o ID "modal-treino-iniciantes", que é a que será aberta ao clicar na const botaoIniciantes.
-    const modalIniciantes = document.getElementById("modal-treino-iniciantes");
+    const modalTreinoEmCasa = document.getElementById("modal-treino-iniciantes");
     
     // Procura no HTML o botão que abre o modal de com a Opcoes de treino no dia 1 de treino, transofma ele em botão que vai abrir a seleção clicada.
     const opcaoTreinoUm = document.getElementById("opcao1-treino-modal");
@@ -33,30 +33,36 @@ document.addEventListener("DOMContentLoaded", function () {
     //const botoesProximoTreino = document.querySelectorAll("botao-proximo-treino");
 
     // Procura no HTML o botão que avança para a proxima instrução de treino
-    const botaoProximoExercicio = document.querySelectorAll(".botao-proximo-exercicio");
+    const botaoProximoExercicio = document.querySelector(".botao-proximo-exercicio");
+
+    const botaoExercicioAnterior = document.querySelector(".botao-exercicio-anterior");   
+
+    const tituloTipoTreino = document.getElementById("titulo-tipo-treino");
+
+    const botoesTipoTreino = document.querySelectorAll(".seleciona-treino-inicio");
 
     // Cria objeto com todos os exercicios do treinoUM 
     const exerciciosDosCardsTreinoUm = {
-    "card-exercicio1": {
-        chave: "agachamento",
-        dados: treinoUmIniciantes.agachamento
-    },
+        "card-exercicio1": {
+            chave: "agachamento",
+            dados: treinoUmEmCasa.agachamento
+        },
 
-    "card-exercicio2": {
-        chave: "flexao",
-        dados: treinoUmIniciantes.flexao
-    },
+        "card-exercicio2": {
+            chave: "flexao",
+            dados: treinoUmEmCasa.flexao
+        },
 
-    "card-exercicio3": {
-        chave: "quadril",
-        dados: treinoUmIniciantes.quadril
-    },
+        "card-exercicio3": {
+            chave: "quadril",
+            dados: treinoUmEmCasa.quadril
+        },
 
-    "card-exercicio4": {
-        chave: "prancha",
-        dados: treinoUmIniciantes.prancha
-    }
-};
+        "card-exercicio4": {
+            chave: "prancha",
+            dados: treinoUmEmCasa.prancha
+        }
+    };
     
     // 2. VARIÁVEIS DE CONTROLE
     
@@ -103,59 +109,66 @@ document.addEventListener("DOMContentLoaded", function () {
         document.getElementById("terceira-instrucao").textContent = exercicio.dados.passos[2];
         document.getElementById("quarta-instrucao").textContent = exercicio.dados.passos[3];
 
-        // Descobre a posição do exercício na sequência
 
-        const indiceExercicio =
-            ordemExerciciosTreinoUm.indexOf(exercicio.chave);
+        const numeroAtual = Number(exercicioAtual.replace("card-exercicio", ""));
 
-        const ultimoIndice =
-            ordemExerciciosTreinoUm.length - 1;
+         const videoExercicio = document.getElementById("video-exercicio");
 
-
-        // Decide o texto do botão
-
-        if (indiceExercicio === ultimoIndice) {
-
-            document.getElementById("proximo").textContent =
-                "Próximo Treino";
-
+        if (exercicio.dados.video) {
+            videoExercicio.src = `https://www.youtube.com/embed/${exercicio.dados.video}`;
         } else {
+            videoExercicio.src = "";
+        }
 
-            document.getElementById("proximo").textContent =
-                "Próximo Exercício";
+        document.getElementById("contador-pagina-exercicio").textContent = `${numeroAtual}/4`;
+
+        if (numeroAtual === 4) {
+            document.getElementById("proximo").textContent = "Próximo Treino";
+        } else {
+            document.getElementById("proximo").textContent = "Próximo Exercício";
+        }
+
+        if (numeroAtual === 1) {
+            botaoExercicioAnterior.style.display = "none";
+        } else {
+            botaoExercicioAnterior.style.display = "flex";
         }
     }
 
-    botaoProximoExercicio.addEventListener("click", function () {
+    botaoProximoExercicio.addEventListener("click", function(){
 
-    const indiceAtual = ordemExerciciosTreinoUm.indexOf(exercicioAtual.chave);
+        const numeroAtual = Number(exercicioAtual.replace("card-exercicio", ""));
+        const proximoNumero = numeroAtual + 1;
+        const proximaChave = `card-exercicio${proximoNumero}`;
+        const proximoExercicio = exerciciosDosCardsTreinoUm[proximaChave];
 
-    const proximoIndice = indiceAtual + 1;
+        if (proximoExercicio) {
+            exercicioAtual = proximaChave;
+            mostrarExercicio(proximoExercicio);
+        }
+    });
 
-    if (proximoIndice < ordemExerciciosTreinoUm.length) {
+    botaoExercicioAnterior.addEventListener("click", function(){
 
-        const proximaChave = ordemExerciciosTreinoUm[proximoIndice];
+        const numeroAtual = Number(exercicioAtual.replace("card-exercicio", ""));
 
-        const proximoExercicio = exerciciosDosCardsTreinoUm[
-            "card-exercicio" + (proximoIndice + 1)
-        ];
+        const numeroAnterior = numeroAtual - 1;
 
-        exercicioAtual = proximoExercicio;
+        const chaveAnterior =`card-exercicio${numeroAnterior}`;
 
-        mostrarExercicio(exercicioAtual);
+        const exercicioAnterior =
+            exerciciosDosCardsTreinoUm[chaveAnterior];
 
-    } else {
 
-        console.log("Chegamos ao último exercício.");
+        if (exercicioAnterior) {
 
-    }
+            exercicioAtual = chaveAnterior;
 
-});
+            mostrarExercicio(exercicioAnterior);
 
-    //function proximoTreino (proximoModal){
-        
-      //  proximoModal.showModal();
-    //}
+        }
+
+    });
 
     // 4. O QUE OS BOTOES DEVEM FAZER
 
@@ -188,29 +201,42 @@ document.addEventListener("DOMContentLoaded", function () {
     })
     
     //Abre o modal Detalhes do Exercicio
-    botoesDetalhesDoExercicio.forEach (function(botaoDaVez){
-        botaoDaVez.addEventListener ("click", function(){
-        
-            // 1. Descobre qual card foi clicado
-        const exercicioEscolhido = botaoDaVez.dataset.exercicio;
+    botoesDetalhesDoExercicio.forEach(function(botaoDaVez){
 
-        // 2. Descobre qual objeto de exercício corresponde ao card
-         const exercicio = exerciciosDosCardsTreinoUm[exercicioEscolhido];
-         
-         // 3. Preenche o modal com as informações desse exercício
-         document.getElementById("nome-do-treino").textContent = exercicio.nome;
+        botaoDaVez.addEventListener("click", function(){
 
-         // Guarda o exercício que acabou de ser aberto
-        exercicioAtual = exercicio;
+            const exercicioEscolhido = botaoDaVez.dataset.exercicio;
 
-        mostrarExercicio(exercicio);
+            const exercicio = exerciciosDosCardsTreinoUm[exercicioEscolhido];
 
-        historico.push(modalTreinoUm);
-        fechaModal(modalTreinoUm);
-        abreModal(modalDetalhesDoExercicio);
+            exercicioAtual = exercicioEscolhido;
+
+            mostrarExercicio(exercicio);
+
+            historico.push(modalTreinoUm);
+
+            fechaModal(modalTreinoUm);
+
+            abreModal(modalDetalhesDoExercicio);
+
         });
 
     });
+
+    botoesTipoTreino.forEach(function(botao) {
+
+        botao.addEventListener("click", function() {
+
+            const tipoTreino = botao.dataset.tipoTreino;
+
+            tituloTipoTreino.innerHTML = `Treinos para <span class="texto-destaque">Iniciantes</span> <span class="tipo-treino">- ${tipoTreino}</span>`;
+
+            abreModal(modalTreinoEmCasa);
+
+        });
+
+    });
+
 
     //Abre o modal Iniciantes
     // Verifica se o botão de Iniciantes foi encontrado.
@@ -220,15 +246,15 @@ document.addEventListener("DOMContentLoaded", function () {
         botaoIniciantes.addEventListener("click", function () {
             
             // Abre o elemento <dialog> modal Iniciantes na tela.
-            abreModal(modalIniciantes);
+            abreModal(modalTreinoEmCasa);
         });
     }
     
     //Abre o modal TreinoUM
     if (opcaoTreinoUm) {
         opcaoTreinoUm.addEventListener("click", function(){
-            historico.push(modalIniciantes);
-            fechaModal(modalIniciantes);
+            historico.push(modalTreinoEmCasa);
+            fechaModal(modalTreinoEmCasa);
             abreModal(modalTreinoUm);
         })
     }

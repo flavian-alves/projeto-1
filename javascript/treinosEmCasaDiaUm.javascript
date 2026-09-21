@@ -1,5 +1,5 @@
 //objeto treinos que junta todos os ob
-const treinoUmIniciantes = {
+const treinoUmEmCasa = {
 
     agachamento: {
         nome: "Agachamento Livre",
@@ -7,6 +7,8 @@ const treinoUmIniciantes = {
         series: "3 séries",
         repeticoes: "12 repetições",
         descanso: "45s",
+
+         video: "baCXyqhmuN4",
 
         passos: [
             "Fique em pé, pés na largura dos ombros.",
