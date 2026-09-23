@@ -7,7 +7,8 @@
     <title>Viva Saudável</title>  <!-- Define o título exibido na aba do navegador. -->
     <meta name="author" content="Flavian Alves"><!-- Informa nos metadados quem é o autor da página. -->
     <link rel="stylesheet" href="css/style.css"><!-- Conecta este HTML ao arquivo CSS responsável pela aparência da página. -->
-    <script src="javascript/treinosEmCasaDiaUm.javascript"></script>
+    <script src="javascript/treinosEmCasa.javascript"></script>
+    <script src="javascript/treinosMusculacao.javascript"></script>
     <script src="javascript/script.javascript"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"><!-- Pede ao navegador para antecipar a conexão com o servidor do Google Fonts. -->
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><!-- Prepara uma conexão antecipada com o servidor que fornece os arquivos das fontes. -->
@@ -65,14 +66,14 @@
 
                             </div>
                             <div class="lista-dicas">
-                                <button class="seleciona-treino-inicio" data-tipo-treino="Em Casa">
+                                <button class="seleciona-treino-inicio seleciona-tipo-treino" data-tipo-treino="Em Casa">
                                     <div class="card-dica">
                                         <img class="card-dica-imagem" src="img/imgtreinemcasa.png" alt="Ilustração de treino em casa">
                                         <h2 class="card-titulo">Treine em Casa</h2>
                                         <h3 class="card-descricao">Comece Aqui</h3>
                                     </div>    
                                 </button>
-                                <button class="seleciona-treino-inicio" data-tipo-treino="Musculação">
+                                <button class="seleciona-treino-inicio seleciona-tipo-treino" data-tipo-treino="Musculação">
                                     <div class="card-dica">
                                         <img class="card-dica-imagem" src="img/imgtreinos.png" alt="Ilustração de musculação">
                                         <h2 class="card-titulo">Musculação</h2>
@@ -199,7 +200,7 @@
                 </div>
 
                 <button class="seleciona-treino">
-                    <div class="opcoes-treino-modal" id="opcao1-treino-modal">
+                    <div class="opcoes-treino-modal" id="opcao1-treino-modal" data-treino="treinoUmEmCasa">
                         <div class="num-opcao-treino-modal">
                             <p>01</p>
                         </div>
@@ -216,7 +217,7 @@
                     </div>
                 </button>
                 <button class="seleciona-treino"> 
-                    <div class="opcoes-treino-modal" id="opcao2-treino-modal">
+                    <div class="opcoes-treino-modal" id="opcao2-treino-modal" data-treino="treinoDoisEmCasa">
                         <div class="num-opcao-treino-modal">
                             <p>02</p>
                         </div>
@@ -234,7 +235,7 @@
                 </button>
                 <button class="seleciona-treino"> 
 
-                    <div class="opcoes-treino-modal" id="opcao3-treino-modal">
+                    <div class="opcoes-treino-modal" id="opcao3-treino-modal" data-treino="treinoTresEmCasa">
                         <div class="num-opcao-treino-modal">
                             <p>03</p>
                         </div>
@@ -251,7 +252,7 @@
                     </div>
                 </button>
                 <button class="seleciona-treino"> 
-                    <div class="opcoes-treino-modal" id="opcao4-treino-modal">
+                    <div class="opcoes-treino-modal" id="opcao4-treino-modal" data-treino="treinoQuatroEmCasa">
                         <div class="num-opcao-treino-modal">
                             <p>04</p>
                         </div>
@@ -268,7 +269,7 @@
                     </div>
                 </button>
                 <button class="seleciona-treino"> 
-                    <div class="opcoes-treino-modal" id="opcao5-treino-modal">
+                    <div class="opcoes-treino-modal" id="opcao5-treino-modal" data-treino="treinoCincoEmCasa">
                         <div class="num-opcao-treino-modal">
                             <p>05</p>
                         </div>
@@ -285,7 +286,7 @@
                     </div>
                 </button>                    
                 <button class="seleciona-treino"> 
-                    <div class="opcoes-treino-modal" id="opcao6-treino-modal">
+                    <div class="opcoes-treino-modal" id="opcao6-treino-modal" data-treino="treinoSeisEmCasa">
                         <div class="num-opcao-treino-modal">
                             <p>06</p>
                         </div>
@@ -302,7 +303,7 @@
                     </div>
                 </button>
                 <button class="seleciona-treino"> 
-                    <div class="opcoes-treino-modal" id="opcao7-treino-modal">
+                    <div class="opcoes-treino-modal" id="opcao7-treino-modal" data-treino="treinoSeteEmCasa">
                         <div class="num-opcao-treino-modal">
                             <p>07</p>
                         </div>
@@ -336,11 +337,9 @@
 
             <!-- Título do treino -->
             <div class="informacoes-treino">
-                <span class="numero-treino">Treino 1</span>
-                <h2>Condicionamento Básico</h2>
-                <p>
-                    Introdução ao treino e adaptação do corpo.
-                </p>
+                <span class="numero-treino" id="numero-treino"></span>
+                <h2 id="titulo-treino"></h2>
+                <p id="descricao-treino"></p>
             </div>
 
             <!-- Informações -->
@@ -378,100 +377,7 @@
                 Os 4 treinos deste dia
             </h3>
 
-            <div class="lista-exercicios">
-
-                <!-- Exercício 1 -->
-                <button class="card-exercicio" data-exercicio="card-exercicio1">
-                    <span class="numero-exercicio">1</span>
-                    <img
-                        src="img/agachamento-simples-livre.png"
-                        alt="Pessoa realizando agachamento livre"
-                    >
-                    <div class="informacoes-exercicio" id="detalhes-treino-agachamento">
-                        <strong>Agachamento Livre</strong>
-                        <p>
-                            Trabalha pernas e glúteos.
-                        </p>
-                        <div class="detalhes-exercicio">
-
-                            <span>↕ 3 séries</span>
-                            <span>⟳ 12 repetições</span>
-                            <span>◷ Descanso: 45s</span>
-                        </div>
-                    </div>
-
-                    <span class="seta-exercicio">›</span>
-                </button>
-
-                <button class="card-exercicio" data-exercicio="card-exercicio2">
-
-                    <span class="numero-exercicio">2</span>
-
-                    <img
-                        src="img/flexao.png"
-                        alt="Pessoa realizando flexão de braços"
-                    >
-                    <div class="informacoes-exercicio">
-                        <strong>Flexão de Braços</strong>
-                        <p>
-                            Trabalha peito, ombros e tríceps.
-                        </p>
-                        <div class="detalhes-exercicio">
-                            <span>↕ 3 séries</span>
-                            <span>⟳ 10 repetições</span>
-                            <span>◷ Descanso: 45s</span>
-                        </div>
-                    </div>
-                    <span class="seta-exercicio">›</span>
-                </button>
-
-                <button class="card-exercicio" data-exercicio="card-exercicio3">
-                    <span class="numero-exercicio">3</span>
-                    <img
-                        src="img/elevacao-livre.png"
-                        alt="Pessoa realizando elevação de quadril"
-                    >
-                    <div class="informacoes-exercicio">
-                        <strong>Elevação de Quadril</strong>
-
-                        <p>
-                            Trabalha glúteos e lombar.
-                        </p>
-                        <div class="detalhes-exercicio">
-
-                            <span>↕ 3 séries</span>
-                            <span>⟳ 15 repetições</span>
-                            <span>◷ Descanso: 45s</span>
-
-                        </div>
-                    </div>
-                    <span class="seta-exercicio">›</span>
-                </button>
-
-                <button class="card-exercicio" data-exercicio="card-exercicio4">
-                    <span class="numero-exercicio">4</span>
-                    <img
-                        src="img/prancha.png"
-                        alt="Pessoa realizando prancha abdominal"
-                    >
-                    <div class="informacoes-exercicio">
-                        <strong>Prancha Abdominal</strong>
-
-                        <p>
-                            Fortalece o core (abdômen).
-                        </p>
-
-                        <div class="detalhes-exercicio">
-
-                            <span>↕ 3 séries</span>
-                            <span>⟳ 20 a 30 segundos</span>
-                            <span>◷ Descanso: 45s</span>
-
-                        </div>
-                    </div>
-                    <span class="seta-exercicio">›</span>
-                </button>
-            </div>
+            <div class="lista-exercicios"></div>
 
             <div class="dica-treino">
                 <span class="icone-dica">💡</span>
@@ -502,6 +408,7 @@
                 </div>
 
                 <div class="titulo-exercicio-modal">
+                    <p id="treino-atual"></p>
                     <h2 id="nome-do-treino"></h2>
                     <p id="musculo-trabalhado">
                        
