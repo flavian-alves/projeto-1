@@ -1094,6 +1094,18 @@ dialog::backdrop {
     gap: 10px;
 }
 
+.dado-treino img{
+    width: 30px;
+}
+
+.dado-treino .peso{
+    width: 40px;
+}
+
+.seta-volta{
+    width: 15px;
+}
+
 .icone-dado {
     display: flex;
     align-items: center;

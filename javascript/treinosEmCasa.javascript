@@ -293,7 +293,7 @@ const treinoQuatroEmCasa = {
         series: "2 séries",
         repeticoes: "Durante 1min",
         descanso: "30s",
-
+        video: "x5BJkTs_6ek",
         passos: [
             "Fique em pé com os braços relaxados.",
             "Comece a caminhar sem sair do lugar, levantando uma perna de cada vez.",
@@ -308,12 +308,12 @@ const treinoQuatroEmCasa = {
         series: "2 séries",
         repeticoes: "Durante 30s",
         descanso: "30s",
-
+        video: "_aRYTbRYB94",
         passos: [
             "Fique em pé com os pés juntos.",
             "Dê um pequeno passo para frente e depois volte à posição inicial.",
             "Agora dê um pequeno passo para trás e retorne.",
-            "Continue alternando os movimentos em um ritmo confortável."
+            "Continue alternando os movimentos em um ritmo confortável. Quando mais avançado faça igual o vídeo."
         ]
     },
 
@@ -323,12 +323,12 @@ const treinoQuatroEmCasa = {
         series: "2 séries",
         repeticoes: "10 para cada lado",
         descanso: "30s",
-
+        video: "rzUpQEg65q4",
         passos: [
             "Fique em pé com os braços ao lado do corpo.",
-            "Leve a mão direita até o ombro esquerdo.",
+            "Leve a mão direita até o ombro esquerdo. Exercício simples.",
             "Volte a mão para a posição inicial e faça o movimento com a outra mão.",
-            "Continue alternando os lados lentamente."
+            "Continue alternando os lados lentamente. O vídeo tem outras opções de treinos."
         ]
     },
 
@@ -338,7 +338,7 @@ const treinoQuatroEmCasa = {
         series: "2 séries",
         repeticoes: "Durante 30s",
         descanso: "30s",
-
+        video: "Jk7ZUAllDg8",
         passos: [
             "Fique em pé com o corpo ereto.",
             "Levante o joelho direito lentamente.",
@@ -353,7 +353,7 @@ const treinoQuatroEmCasa = {
         series: "1 série",
         repeticoes: "Durante 2min",
         descanso: "1min",
-
+        video: "FT0fyIr8aJc",
         passos: [
             "Comece caminhando devagar pelo espaço disponível.",
             "Aumente um pouco o ritmo, movimentando os braços.",
@@ -383,7 +383,7 @@ const treinoCincoEmCasa = {
         series: "2 séries",
         repeticoes: "10 repetições",
         descanso: "45s",
-
+        video: "zuwI9yflt0U",
         passos: [
             "Fique em frente a uma cadeira firme.",
             "Flexione os joelhos e sente-se lentamente.",
@@ -398,7 +398,7 @@ const treinoCincoEmCasa = {
         series: "2 séries",
         repeticoes: "10 repetições",
         descanso: "30s",
-
+        video: "4Wn5ugI7VU8",
         passos: [
             "Fique em pé próximo a uma parede ou cadeira.",
             "Use o apoio se precisar de equilíbrio.",
@@ -413,7 +413,7 @@ const treinoCincoEmCasa = {
         series: "2 séries",
         repeticoes: "10 repetições",
         descanso: "30s",
-
+        video: "0Sa_Rfrog8k",
         passos: [
             "Fique em pé com os braços ao lado do corpo.",
             "Levante os dois braços lentamente até a altura dos ombros.",
@@ -428,7 +428,7 @@ const treinoCincoEmCasa = {
         series: "2 séries",
         repeticoes: "10 repetições",
         descanso: "30s",
-
+        video: "SYBOCWSN_uE",
         passos: [
             "Fique em pé com os braços ao lado do corpo.",
             "Abra os braços lentamente para os lados.",
@@ -443,7 +443,7 @@ const treinoCincoEmCasa = {
         series: "2 séries",
         repeticoes: "Durante 30s",
         descanso: "30s",
-
+        video: "Jk7ZUAllDg8",
         passos: [
             "Fique em pé com os braços relaxados.",
             "Levante uma perna de cada vez, como se estivesse caminhando sem sair do lugar.",
