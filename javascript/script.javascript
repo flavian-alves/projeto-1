@@ -41,6 +41,35 @@ document.addEventListener("DOMContentLoaded", function () {
 
     const quantidadeExerciciosTreinoUm = ordemExerciciosTreinoUmEmCasa.length;
 
+    const botaoMenuHamburguer = document.querySelector(".botao-menu-hamburguer");
+
+    const menuNavegacao = document.querySelector(".menu-principal");
+
+    const linksMenu = document.querySelectorAll(".menu-principal a");
+
+    window.addEventListener("scroll", function() {
+
+        menuNavegacao.classList.remove("menu-aberto");
+
+    });
+
+    botaoMenuHamburguer.addEventListener("click", function () {
+
+        menuNavegacao.classList.toggle("menu-aberto");
+
+    });
+
+
+    linksMenu.forEach(function (link) {
+
+    link.addEventListener("click", function () {
+
+        menuNavegacao.classList.remove("menu-aberto");
+
+    });
+
+});
+
     const treinosEmCasa = {
         treinoUmEmCasa: {
             dados: treinoUmEmCasa,
@@ -107,10 +136,10 @@ document.addEventListener("DOMContentLoaded", function () {
     
     // Guarda qual exercício está sendo exibido atualmente
     let exercicioAtual = null;
-    
     let treinoAtual = null;
-
     let nomeTreinoAtual = null;
+    let indiceTreinoAtual = null;
+    let fimDosTreinos = false;
     
     // 3. FUNÇÕES
     
@@ -137,6 +166,8 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     function mostrarExercicio(exercicio) {
+
+        fimDosTreinos = false;
 
         const informacaoTreino = informacoesTreinos[nomeTreinoAtual];
 
@@ -180,9 +211,18 @@ document.addEventListener("DOMContentLoaded", function () {
         } else {
             botaoExercicioAnterior.style.display = "flex";
         }
+        
     }
 
     botaoProximoExercicio.addEventListener("click", function() {
+
+        // Se já estamos mostrando "Fim dos Treinos",
+        // o próximo clique fecha o modal
+        if (fimDosTreinos) {
+            modalDetalhesDoExercicio.close();
+            fimDosTreinos = false;
+            return;
+        }
 
         const numeroAtual = Number(
             exercicioAtual.replace("card-exercicio", "")
@@ -242,8 +282,10 @@ document.addEventListener("DOMContentLoaded", function () {
         }
 
         // Se chegou aqui, terminou o último treino
-
         document.getElementById("proximo").textContent = "Fim dos Treinos";
+
+        fimDosTreinos = true;
+
     });
 
     botaoExercicioAnterior.addEventListener("click", function() {

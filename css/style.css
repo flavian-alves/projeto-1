@@ -25,12 +25,15 @@ h2{
     font-weight: 400;
 /* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+
 /* Seleciona todos os títulos de nível 3. */
 h3{
+
     /* Define o peso/espessura da fonte. */
     font-weight: 200;
 /* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+
 /* Seleciona o corpo da página. */
 body{
     
@@ -64,6 +67,7 @@ header{
     justify-content: space-between;
 /* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+
 /* Seleciona o logotipo do site. */
 .logo-site{
     /* Define a propriedade CSS margin-left. */
@@ -78,6 +82,7 @@ header{
     filter: drop-shadow(0 0 3px black); /*sombreamento no logo*/
 /* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+
 /* Seleciona a lista do menu principal. */
 .menu-principal{
     /* Define a altura do elemento. */
@@ -99,6 +104,7 @@ header{
     
 /* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+
 /* Seleciona cada item da lista do menu principal. */
 .menu-principal li{
     /* Define a altura do elemento. */
@@ -114,6 +120,7 @@ header{
     
 /* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+
 /* Seleciona os links dentro dos itens do menu principal. */
 .menu-principal li a{
     /* Mantém esta linha como parte da estrutura original do CSS. */
@@ -129,6 +136,7 @@ header{
     
 /* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+
 /* Aplica estilos quando o mouse passa sobre um item do menu principal. */
 .menu-principal li:hover {
     /* Mantém esta linha como parte da estrutura original do CSS. */
@@ -159,6 +167,7 @@ main{
     
 /* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+
 /* Seleciona a seção inicial. */
 .inicio{
     /* Define o modelo de exibição do elemento. */
@@ -190,12 +199,14 @@ main{
     text-shadow: 1px 1px 3px #000000;
 /* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+
 /* Aplica estilos ao título quando o mouse passa sobre ele. */
 .titulo-inicio:hover{
     /* Adiciona uma sombra ao texto. */
     text-shadow: 1px 1px 6px #005c00;
 /* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+
 /* Seleciona os trechos destacados em verde. */
 .texto-destaque{
     /* Define a família de fonte usada no texto. */
@@ -667,6 +678,11 @@ main{
 .sobre-conteudo{
     /* Define a largura do elemento. */
     width: 40vw;
+    background-color: rgba(0, 20, 0, 0.473);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    padding: 20px;
+    border-radius: 20px;
 /* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 /* Seleciona o título dentro da seção Sobre. */
@@ -687,10 +703,9 @@ main{
     text-indent: 30px;
     /* Define a propriedade CSS margin-bottom. */
     margin-bottom: 20px;
-    /* Adiciona uma sombra ao texto. */
-    text-shadow: 1px 1px 2px #83c30271;
     /* Define o peso/espessura da fonte. */
     font-weight: 450;
+    color: white;
 /* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 /* Seleciona a seção do menu de contato. */
@@ -1405,6 +1420,10 @@ dialog::backdrop {
     color: #6b6e74;
 }
 
+.botao-menu-hamburguer {
+    display: none;
+}
+
 /* = RESPONSIVIDADE DOS MODAIS 2 e 3 = */
 
 @media (max-width: 700px) {
@@ -1495,6 +1514,74 @@ dialog::backdrop {
 /* = RESPONSIVIDADE DO MODAL 1 = */
 /* Inicia uma regra CSS condicional para diferentes tamanhos de tela. */
 @media (max-width: 1220px){
+    header{
+        height: auto;
+    }
+    .menu-principal {
+        display: none;
+        gap: 30px;
+    }
+
+    /* Mostra o botão hamburger */
+    .botao-menu-hamburguer {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 5px;
+        width: 45px;
+        height: 45px;
+
+        border: none;
+        border-radius: 10px;
+        background: linear-gradient(to bottom, #000000c5, #0000005d);
+        backdrop-filter: blur(5px);
+        -webkit-backdrop-filter: blur(5px);
+        color: #83c30280;
+
+        font-size: 26px;
+        cursor: pointer;
+    }
+
+     .menu-principal.menu-aberto {
+        display: flex;
+        
+        flex-direction: column;
+
+        position: absolute;
+        top: 70px;
+        right: 20px;
+
+        width: 220px;
+        height: auto;
+
+        padding: 30px;
+
+        background-color: #ffffff;
+
+        border: 1px solid #82c302;
+        border-radius: 12px;
+
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    }
+
+    .menu-principal.menu-aberto a {
+        padding: 14px;
+
+        color: #82c302;
+        text-decoration: none;
+
+        border-radius: 8px;
+    }
+
+    .menu-principal li:hover{
+        border-bottom: none;
+
+    }
+
+    .menu-principal.menu-aberto a:hover {
+        background-color: #83c302c7;
+        color: #000409;
+    }
     
     /* Seleciona o elemento correspondente ao seletor .logosite. */
     .logosite{
@@ -1504,6 +1591,7 @@ dialog::backdrop {
         padding-left: 20px;
     /* Fecha o bloco de regras CSS aberto anteriormente. */
     }
+
     /* Seleciona o bloco visual de destaque da seção inicial. */
     .destaque-inicio{
         /* Define a propriedade CSS margin-top. */
@@ -1515,6 +1603,7 @@ dialog::backdrop {
 
     /* Fecha o bloco de regras CSS aberto anteriormente. */
     }
+
     /* Seleciona o texto de destaque da seção inicial. */
     .texto-destaque-inicio{
         /* Define o tamanho da fonte. */
@@ -1522,6 +1611,7 @@ dialog::backdrop {
     
     /* Fecha o bloco de regras CSS aberto anteriormente. */
     }
+
     /* Seleciona o contêiner geral das dicas. */
     .dicas-container{
         /* Define o modelo de exibição do elemento. */
@@ -1535,6 +1625,7 @@ dialog::backdrop {
 
     /* Fecha o bloco de regras CSS aberto anteriormente. */
     }
+
     /* Seleciona o conteúdo principal da seção de dicas. */
     .dicas-conteudo{
         /* Define o modelo de exibição do elemento. */
@@ -1558,7 +1649,6 @@ dialog::backdrop {
         align-items: center; /* opcional */
     /* Fecha o bloco de regras CSS aberto anteriormente. */
     }
-
 
    /* Seleciona as imagens dos cartões de dicas. */
    .card-dica-imagem{
@@ -1603,6 +1693,7 @@ dialog::backdrop {
 
     /* Fecha o bloco de regras CSS aberto anteriormente. */
     }
+
    /* Seleciona o bloco lateral de recomendações. */
    .dicas-recomendacao{
         /* Define as margens externas do elemento. */
@@ -1619,31 +1710,34 @@ dialog::backdrop {
     .titulo-janela-modal .imagem-botao-fechar{
         width: 35px;
     }
+
     .janela-modal{
         width: 80%;
     }
+
     .titulo-janela-modal .card-dica-imagem{
         margin: 0;
         border-radius: 15px;
         width: 100px;
         
     }
+
     .titulo-janela-modal{
         margin: 0px;
     }
+
     .textos-titulo-modal h1{
         margin: 0;
         font-size: clamp(1.2rem, 1.8vw, 1.8rem);
 
     }
+
     .textos-titulo-modal h2{
         margin: 0;
         font-weight: 30px;
         font-size: clamp(0.8rem, 1.2vw, 1.2rem);
         color: #6b6e74;
     }
-    
-    
 
    /* Seleciona o conteúdo principal da seção de treinos. */
    .treinos-conteudo{
@@ -1656,6 +1750,7 @@ dialog::backdrop {
    
    /* Fecha o bloco de regras CSS aberto anteriormente. */
    }
+
    /* Seleciona a lista de cartões de treinos. */
    .lista-treinos{
         /* Define o modelo de exibição do elemento. */
@@ -1670,6 +1765,7 @@ dialog::backdrop {
         max-width: 95%;
    /* Fecha o bloco de regras CSS aberto anteriormente. */
    }
+
    /* Seleciona a seção Sobre. */
    .sobre{
        /* Define uma imagem de fundo. */
@@ -1680,6 +1776,7 @@ dialog::backdrop {
        gap: 20px;
    /* Fecha o bloco de regras CSS aberto anteriormente. */
    }
+
    /* Seleciona o contêiner dos textos da seção Sobre. */
    .sobre-conteudo{
        /* Define a largura do elemento. */
@@ -1700,6 +1797,7 @@ dialog::backdrop {
        
    /* Fecha o bloco de regras CSS aberto anteriormente. */
    }
+
    /* Seleciona o elemento correspondente ao seletor .sobre-conteudo p. */
    .sobre-conteudo p{
         /* Define a cor do texto. */
@@ -1713,18 +1811,23 @@ dialog::backdrop {
     /*text-shadow: 0 0 1px rgba(22, 63, 8, 0.548);*/
     /* Fecha o bloco de regras CSS aberto anteriormente. */
     }
+
     .textos-opcao-treino-modal h2{
         font-size: clamp(0.6rem, 0.8vw, 0.9rem);
     }
+
     .seta-opcao-treino-modal{
         margin: 2vw 3vw 2vw 2vw;
     }
+
     .exercicio-modal {
         width: 420px;
         max-width: calc(100% - 30px);
     }
+
 /* Fecha o bloco de regras CSS aberto anteriormente. */
 }
+
 /* Inicia uma regra CSS condicional para diferentes tamanhos de tela. */
 @media (max-width: 600px){
    
@@ -1757,42 +1860,58 @@ dialog::backdrop {
         box-sizing: border-box;
     /* Fecha o bloco de regras CSS aberto anteriormente. */
     }
+
     .titulo-janela-modal .imagem-botao-fechar{
         width: 30px;
     }
+
     .textos-titulo-modal h1{
         margin: 0;
         font-size: clamp(1.1rem, 1.6vw, 1.6rem);
 
     }
+
     .textos-titulo-modal h2{
         margin: 0;
         font-weight: 30px;
         font-size: clamp(0.6rem, 1.0vw, 1.0rem);
         color: #6b6e74;
     }
+
     .textos-opcao-treino-modal h1{
         font-size: clamp(0.7rem, 0.9vw, 0.9rem);
     }
+
     .textos-opcao-treino-modal h2{
         font-size: clamp(0.6rem, 0.9vw, 0.9rem);
     }
+
     .janela-modal{
         width: 95%;
     }
+
     .quant-treino-modal{
         margin: 5px;
         padding: 5px;
         width: 120px;
     }
+
     .quant-treino-modal p{
        font-size: clamp(0.7rem, 1.0vw, 1.0rem);
     }
+
     .seta-opcao-treino-modal{
         margin: 5px 10px 5px 5px;
     }
+
     .titulo-janela-modal{
         margin: 0px;
+    }
+
+    .botao-menu-hamburguer{
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
     }
   
 /* Fecha o bloco de regras CSS aberto anteriormente. */

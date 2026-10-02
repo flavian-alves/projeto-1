@@ -90,6 +90,7 @@ const treinoDoisEmCasa = {
     caminhadaLeve: {
         nome: "Caminhada Leve",
         descricao: "Trabalha Pernas.",
+        imagem: "img/caminhada.jpeg",
         series: "1",
         repeticoes: "1",
         descanso: "Caminhe no seu ritmo",
@@ -107,10 +108,11 @@ const treinoDoisEmCasa = {
     elevacaoDeCalcanhares: {
         nome: "Elevação de Calcanhares",
         descricao: "Trabalha Panturrilhas.",
+        imagem: "img/levanta-calcanhar.jpeg",
         series: "2 séries",
         repeticoes: "10 repetições",
         descanso: "30s",
-        video: "baCXyqhmuN4",
+        video: "qYVo2f2ZKRU",
         passos: [
             "Fique em pé, mantendo os pés afastados na largura dos ombros.",
             "Segure em um banco ou apoio firme se precisar de equilíbrio.",
@@ -122,6 +124,7 @@ const treinoDoisEmCasa = {
     sentarLevantarBanco: {
         nome: "Sentar e Levantar do Banco",
         descricao: "Trabalha Pernas e glúteos.",
+        imagem: "img/senta.jpeg",
         series: "2 séries",
         repeticoes: "8 repetições",
         descanso: "45s",
@@ -137,6 +140,7 @@ const treinoDoisEmCasa = {
     elevacaoDosBracos: {
         nome: "Elevação dos Braços",
         descricao: "Trabalha Ombros e Braços.",
+        imagem: "img/bracos-abertos-pro-lado.jpeg",
         series: "2 séries",
         repeticoes: "30 repetições",
         descanso: "30s",
@@ -152,6 +156,7 @@ const treinoDoisEmCasa = {
     marchaParada: {
         nome: "Marcha Parada",
         descricao: "Trabalha Pernas e Abdômen",
+        imagem: "img/corrida-marcha-no-lugar.jpeg",
         series: "2 séries",
         repeticoes: "20 passos",
         descanso: "30s",
@@ -182,6 +187,7 @@ const treinoTresEmCasa = {
     marchaComBracos: {
         nome: "Marcha com braços",
         descricao: "Trabalha Pernas e braços.",
+        imagem: "img/corrida-marcha-no-lugar.jpeg",
         series: "2 séries",
         repeticoes: "Durante 30s",
         descanso: "30s",
@@ -199,6 +205,7 @@ const treinoTresEmCasa = {
     passosParaLados: {
         nome: "Passos para os lados",
         descricao: "Trabalha Pernas e glúteos.",
+        imagem: "img/passa-pro-lado.jpeg",
         series: "2 séries",
         repeticoes: "Durante 30s",
         descanso: "30s",
@@ -214,6 +221,7 @@ const treinoTresEmCasa = {
     tocaNoJoelho: {
         nome: "Toca no Joelho",
         descricao: "Trabalha Pernas e abdômen",
+        imagem: "img/toca-joelho.jpeg",
         series: "2 séries",
         repeticoes: "10 para cada lado",
         descanso: "30s",
@@ -229,6 +237,7 @@ const treinoTresEmCasa = {
     caminhadaImaginaria: {
         nome: "Caminhada Imaginária",
         descricao: "Trabalha Corpo inteiro.",
+        imagem: "img/caminha-sem-sair-lugar.jpeg",
         series: "2 séries",
         repeticoes: "Durante 30s",
         descanso: "30s",
@@ -244,6 +253,7 @@ const treinoTresEmCasa = {
     dancaLivre: {
         nome: "Dança Livre",
         descricao: "Trabalha Corpo inteiro",
+        imagem: "img/danca.jpeg",
         series: "1 série",
         repeticoes: "Durante 2min",
         descanso: "1min",
@@ -259,6 +269,7 @@ const treinoTresEmCasa = {
     alongamentoLeve: {
         nome: "Alongamento Leve",
         descricao: "Trabalha Corpo inteiro",
+        imagem: "img/alongamento-2.jpeg",
         series: "1 série",
         repeticoes: "3 movimentos",
         descanso: "-",
@@ -290,6 +301,7 @@ const treinoQuatroEmCasa = {
     caminhadaNoLugar: {
         nome: "Caminhada no Lugar",
         descricao: "Trabalha Pernas e aumenta o ritmo cardíaco.",
+        imagem: "img/caminha-sem-sair-lugar.jpeg",
         series: "2 séries",
         repeticoes: "Durante 1min",
         descanso: "30s",
@@ -305,6 +317,7 @@ const treinoQuatroEmCasa = {
     passosFrenteTras: {
         nome: "Passos para Frente e Trás",
         descricao: "Trabalha Pernas e glúteos.",
+        imagem: "img/avanco.jpeg",
         series: "2 séries",
         repeticoes: "Durante 30s",
         descanso: "30s",
@@ -320,7 +333,8 @@ const treinoQuatroEmCasa = {
     toqueOmbros: {
         nome: "Toque nos Ombros",
         descricao: "Trabalha Braços e ombros.",
-        series: "2 séries",
+        imagem: "img/toca-ombro.jpeg",
+        series: "2 séries", 
         repeticoes: "10 para cada lado",
         descanso: "30s",
         video: "rzUpQEg65q4",
@@ -335,6 +349,7 @@ const treinoQuatroEmCasa = {
     marchaJoelhos: {
         nome: "Marcha com Joelhos",
         descricao: "Trabalha Pernas e abdômen.",
+        imagem: "img/marcha.jpeg",
         series: "2 séries",
         repeticoes: "Durante 30s",
         descanso: "30s",
@@ -350,6 +365,7 @@ const treinoQuatroEmCasa = {
     caminhadaRapida: {
         nome: "Caminhada Rápida",
         descricao: "Trabalha Corpo inteiro e aumenta o ritmo cardíaco.",
+        imagem: "img/caminhada.jpeg",
         series: "1 série",
         repeticoes: "Durante 2min",
         descanso: "1min",
@@ -380,6 +396,7 @@ const treinoCincoEmCasa = {
     sentarLevantar: {
         nome: "Sentar e Levantar",
         descricao: "Trabalha Pernas e glúteos.",
+        imagem: "img/senta.jpeg",
         series: "2 séries",
         repeticoes: "10 repetições",
         descanso: "45s",
@@ -395,6 +412,7 @@ const treinoCincoEmCasa = {
     elevacaoDeCalcanhares: {
         nome: "Elevação de Calcanhares",
         descricao: "Trabalha Panturrilhas.",
+        imagem: "img/levanta-calcanhar.jpeg",
         series: "2 séries",
         repeticoes: "10 repetições",
         descanso: "30s",
@@ -410,6 +428,7 @@ const treinoCincoEmCasa = {
     elevacaoDosBracos: {
         nome: "Elevação dos Braços",
         descricao: "Trabalha Ombros e braços.",
+        imagem: "img/alonga-braco-cima.jpeg",
         series: "2 séries",
         repeticoes: "10 repetições",
         descanso: "30s",
@@ -425,6 +444,7 @@ const treinoCincoEmCasa = {
     aberturaDosBracos: {
         nome: "Abertura dos Braços",
         descricao: "Trabalha Ombros e braços.",
+        imagem: "img/bracos-abertos-pro-lado.jpeg",
         series: "2 séries",
         repeticoes: "10 repetições",
         descanso: "30s",
@@ -440,6 +460,7 @@ const treinoCincoEmCasa = {
     marchaParada: {
         nome: "Marcha Parada",
         descricao: "Trabalha Pernas e abdômen.",
+        imagem: "img/corrida-marcha-no-lugar.jpeg",
         series: "2 séries",
         repeticoes: "Durante 30s",
         descanso: "30s",
