@@ -1,10 +1,13 @@
-//objeto treinos que junta todos os ob
+// Guarda todos os exercícios e informações do primeiro treino.
 const treinoUmEmCasa = {
 
+    // Nome que será mostrado para esse treino.
     titulo: "Condicionamento Básico",
 
+    // Explica rapidamente o objetivo desse treino.
     descricao: "Introdução ao treino e adaptação do corpo.",
 
+    // Informações do exercício de agachamento.
     agachamento: {
         nome: "Agachamento Livre",
         descricao: "Trabalha pernas e glúteos.",
@@ -13,8 +16,10 @@ const treinoUmEmCasa = {
         repeticoes: "12 repetições",
         descanso: "45s",
 
+        // ID do vídeo que será usado no YouTube.
         video: "baCXyqhmuN4",
 
+        // Passo a passo de como fazer o exercício.
         passos: [
             "Fique em pé, pés na largura dos ombros.",
             "Mantenha a postura ereta e o abdômen firme.",
@@ -23,6 +28,7 @@ const treinoUmEmCasa = {
         ]
        },
 
+    // Informações do exercício de flexão.
     flexao: {
 
         
@@ -33,6 +39,8 @@ const treinoUmEmCasa = {
         repeticoes: "10 repetições",
         descanso: "45s",
         video: "WBqNcUM23cg",
+
+        // Passo a passo de como fazer o exercício.
         passos: [
             "Apoie as mãos no chão, um pouco mais afastadas que os ombros.",
             "Mantenha o corpo alinhado, com o abdômen firme.",
@@ -41,6 +49,7 @@ const treinoUmEmCasa = {
         ]
     },
 
+    // Informações do exercício de elevação de quadril.
     quadril: {
         nome: "Elevação de Quadril",
         descricao: "Trabalha principalmente glúteos e músculos da região posterior do corpo.",
@@ -49,6 +58,8 @@ const treinoUmEmCasa = {
         repeticoes: "15 repetições",
         descanso: "45s",
         video: "Q85EzsgleaE",
+
+        // Passo a passo de como fazer o exercício.
         passos: [
             "Deite-se de costas, com os joelhos dobrados e os pés apoiados no chão.",
             "Mantenha os braços ao lado do corpo e o abdômen firme.",
@@ -57,6 +68,7 @@ const treinoUmEmCasa = {
         ]
     },
 
+    // Informações do exercício de prancha.
     prancha: {
         nome: "Prancha Abdominal",
         descricao: "Trabalha principalmente o core, incluindo os músculos do abdômen.",
@@ -65,6 +77,8 @@ const treinoUmEmCasa = {
         repeticoes: "20 a 30 segundos",
         descanso: "45s",
         video: "ohxyKQzZ2xM",
+
+        // Passo a passo de como fazer o exercício.
         passos: [
             "Apoie os antebraços e as pontas dos pés no chão.",
             "Mantenha o corpo alinhado, evitando deixar o quadril cair ou subir demais.",
@@ -74,6 +88,8 @@ const treinoUmEmCasa = {
     },
 }
 
+
+// Define a ordem em que os exercícios do primeiro treino aparecerão.
 const ordemExerciciosTreinoUmEmCasa = [
     "agachamento",
     "flexao",
@@ -81,12 +97,17 @@ const ordemExerciciosTreinoUmEmCasa = [
     "prancha"
 ];
 
+
+// Guarda todos os exercícios e informações do segundo treino.
 const treinoDoisEmCasa = {
 
+    // Nome que será mostrado para esse treino.
     titulo: "Movimentos Fundamentais",
 
+    // Explica rapidamente o objetivo desse treino.
     descricao: "Exercícios leves para desenvolver mobilidade e coordenação.",
 
+    // Informações da caminhada leve.
     caminhadaLeve: {
         nome: "Caminhada Leve",
         descricao: "Trabalha Pernas.",
@@ -97,6 +118,7 @@ const treinoDoisEmCasa = {
         
         video: "baCXyqhmuN4",
         
+        // Passo a passo do exercício.
         passos: [
             "Comece caminhando devagar em um local seguro e confortável.",
             "Mantenha o corpo ereto e os braços relaxados.",
@@ -105,6 +127,7 @@ const treinoDoisEmCasa = {
         ]
     },
     
+    // Informações da elevação de calcanhares.
     elevacaoDeCalcanhares: {
         nome: "Elevação de Calcanhares",
         descricao: "Trabalha Panturrilhas.",
@@ -113,6 +136,8 @@ const treinoDoisEmCasa = {
         repeticoes: "10 repetições",
         descanso: "30s",
         video: "qYVo2f2ZKRU",
+
+        // Passo a passo do exercício.
         passos: [
             "Fique em pé, mantendo os pés afastados na largura dos ombros.",
             "Segure em um banco ou apoio firme se precisar de equilíbrio.",
@@ -121,6 +146,7 @@ const treinoDoisEmCasa = {
         ]
     },
     
+    // Informações do exercício de sentar e levantar.
     sentarLevantarBanco: {
         nome: "Sentar e Levantar do Banco",
         descricao: "Trabalha Pernas e glúteos.",
@@ -129,6 +155,8 @@ const treinoDoisEmCasa = {
         repeticoes: "8 repetições",
         descanso: "45s",
         video: "zuwI9yflt0U",
+
+        // Passo a passo do exercício.
         passos: [
             "Fique de frente para um banco firme.",
             "Sente-se lentamente, controlando o movimento.",
@@ -137,6 +165,7 @@ const treinoDoisEmCasa = {
         ]
     },
     
+    // Informações da elevação dos braços.
     elevacaoDosBracos: {
         nome: "Elevação dos Braços",
         descricao: "Trabalha Ombros e Braços.",
@@ -145,6 +174,8 @@ const treinoDoisEmCasa = {
         repeticoes: "30 repetições",
         descanso: "30s",
         video: "ifRQpM27ens",
+
+        // Passo a passo do exercício.
         passos: [
             "Fique em pé com os braços ao lado do corpo.",
             "Levante os dois braços lentamente até a altura dos ombros.",
@@ -153,6 +184,7 @@ const treinoDoisEmCasa = {
         ]
     },
     
+    // Informações da marcha parada.
     marchaParada: {
         nome: "Marcha Parada",
         descricao: "Trabalha Pernas e Abdômen",
@@ -161,6 +193,8 @@ const treinoDoisEmCasa = {
         repeticoes: "20 passos",
         descanso: "30s",
         video: "Jk7ZUAllDg8",
+
+        // Passo a passo do exercício.
         passos: [
             "Fique em pé com os braços relaxados.",
             "Levante uma perna de cada vez, como se estivesse caminhando sem sair do lugar.",
@@ -170,6 +204,8 @@ const treinoDoisEmCasa = {
     },
 }
 
+
+// Define a ordem em que os exercícios do segundo treino aparecerão.
 const ordemExerciciosTreinoDoisEmCasa = [
     "caminhadaLeve",
     "elevacaoDeCalcanhares",
@@ -178,12 +214,17 @@ const ordemExerciciosTreinoDoisEmCasa = [
     "marchaParada"
 ];
 
+
+// Guarda todos os exercícios e informações do terceiro treino.
 const treinoTresEmCasa = {
 
+    // Nome que será mostrado para esse treino.
     titulo: "Força Inicial",
 
+    // Explica rapidamente o objetivo desse treino.
     descricao: "Exercícios básicos para começar a desenvolver força e resistência.",
 
+    // Informações da marcha com braços.
     marchaComBracos: {
         nome: "Marcha com braços",
         descricao: "Trabalha Pernas e braços.",
@@ -194,6 +235,7 @@ const treinoTresEmCasa = {
         
         video: "baCXyqhmuN4",
         
+        // Passo a passo do exercício.
         passos: [
             "Fique em pé e comece a marchar sem sair do lugar.",
             "Levante uma perna de cada vez, de maneira confortável.",
@@ -202,6 +244,7 @@ const treinoTresEmCasa = {
         ]
     },
 
+    // Informações dos passos para os lados.
     passosParaLados: {
         nome: "Passos para os lados",
         descricao: "Trabalha Pernas e glúteos.",
@@ -210,6 +253,8 @@ const treinoTresEmCasa = {
         repeticoes: "Durante 30s",
         descanso: "30s",
         video: "4srn_TqmwfI",
+
+        // Passo a passo do exercício.
         passos: [
             "Fique em pé com os pés juntos.",
             "Dê um passo para a direita e depois aproxime o outro pé.",
@@ -218,6 +263,7 @@ const treinoTresEmCasa = {
         ]
     },
 
+    // Informações do exercício de tocar no joelho.
     tocaNoJoelho: {
         nome: "Toca no Joelho",
         descricao: "Trabalha Pernas e abdômen",
@@ -226,6 +272,8 @@ const treinoTresEmCasa = {
         repeticoes: "10 para cada lado",
         descanso: "30s",
         video: "mE3TQNukFZ0",
+
+        // Passo a passo do exercício.
         passos: [
             "Fique em pé com os braços ao lado do corpo.",
             "Levante o joelho direito lentamente.",
@@ -234,6 +282,7 @@ const treinoTresEmCasa = {
         ]
     },
 
+    // Informações da caminhada imaginária.
     caminhadaImaginaria: {
         nome: "Caminhada Imaginária",
         descricao: "Trabalha Corpo inteiro.",
@@ -242,6 +291,8 @@ const treinoTresEmCasa = {
         repeticoes: "Durante 30s",
         descanso: "30s",
         video: "x5BJkTs_6ek",
+
+        // Passo a passo do exercício.
         passos: [
         "Fique em pé e imagine que está caminhando por uma rua.",
             "Dê pequenos passos para frente e para trás.",
@@ -250,6 +301,7 @@ const treinoTresEmCasa = {
         ]
     },
 
+    // Informações da dança livre.
     dancaLivre: {
         nome: "Dança Livre",
         descricao: "Trabalha Corpo inteiro",
@@ -258,6 +310,8 @@ const treinoTresEmCasa = {
         repeticoes: "Durante 2min",
         descanso: "1min",
         video: "S6U0l5g0l0A",
+
+        // Passo a passo do exercício.
         passos: [
             "Fique em pé com os braços relaxados.",
             "Levante uma perna de cada vez, como se estivesse caminhando sem sair do lugar.",
@@ -266,6 +320,7 @@ const treinoTresEmCasa = {
         ]
     },
 
+    // Informações do alongamento leve.
     alongamentoLeve: {
         nome: "Alongamento Leve",
         descricao: "Trabalha Corpo inteiro",
@@ -274,6 +329,8 @@ const treinoTresEmCasa = {
         repeticoes: "3 movimentos",
         descanso: "-",
         video: "N3_qm87PsYo",
+
+        // Passo a passo do exercício.
         passos: [
             "Fique em pé com os braços relaxados.",
             "Levante uma perna de cada vez, como se estivesse caminhando sem sair do lugar.",
@@ -283,6 +340,8 @@ const treinoTresEmCasa = {
     },
 }
 
+
+// Define a ordem em que os exercícios do terceiro treino aparecerão.
 const ordemExerciciosTreinoTresEmCasa = [
     "marchaComBracos",
     "passosParaLados",
@@ -292,12 +351,17 @@ const ordemExerciciosTreinoTresEmCasa = [
     "alongamentoLeve"
 ];
 
+
+// Guarda todos os exercícios e informações do quarto treino.
 const treinoQuatroEmCasa = {
 
+    // Nome que será mostrado para esse treino.
     titulo: "Mobilidade e Equilíbrio",
 
+    // Explica rapidamente o objetivo desse treino.
     descricao: "Movimentos simples para melhorar a mobilidade, o equilíbrio e o controle corporal.",
 
+    // Informações da caminhada no lugar.
     caminhadaNoLugar: {
         nome: "Caminhada no Lugar",
         descricao: "Trabalha Pernas e aumenta o ritmo cardíaco.",
@@ -306,6 +370,8 @@ const treinoQuatroEmCasa = {
         repeticoes: "Durante 1min",
         descanso: "30s",
         video: "x5BJkTs_6ek",
+
+        // Passo a passo do exercício.
         passos: [
             "Fique em pé com os braços relaxados.",
             "Comece a caminhar sem sair do lugar, levantando uma perna de cada vez.",
@@ -314,6 +380,7 @@ const treinoQuatroEmCasa = {
         ]
     },
 
+    // Informações dos passos para frente e trás.
     passosFrenteTras: {
         nome: "Passos para Frente e Trás",
         descricao: "Trabalha Pernas e glúteos.",
@@ -322,6 +389,8 @@ const treinoQuatroEmCasa = {
         repeticoes: "Durante 30s",
         descanso: "30s",
         video: "_aRYTbRYB94",
+
+        // Passo a passo do exercício.
         passos: [
             "Fique em pé com os pés juntos.",
             "Dê um pequeno passo para frente e depois volte à posição inicial.",
@@ -330,6 +399,7 @@ const treinoQuatroEmCasa = {
         ]
     },
 
+    // Informações do exercício de tocar nos ombros.
     toqueOmbros: {
         nome: "Toque nos Ombros",
         descricao: "Trabalha Braços e ombros.",
@@ -338,6 +408,8 @@ const treinoQuatroEmCasa = {
         repeticoes: "10 para cada lado",
         descanso: "30s",
         video: "rzUpQEg65q4",
+
+        // Passo a passo do exercício.
         passos: [
             "Fique em pé com os braços ao lado do corpo.",
             "Leve a mão direita até o ombro esquerdo. Exercício simples.",
@@ -346,6 +418,7 @@ const treinoQuatroEmCasa = {
         ]
     },
 
+    // Informações da marcha com joelhos.
     marchaJoelhos: {
         nome: "Marcha com Joelhos",
         descricao: "Trabalha Pernas e abdômen.",
@@ -354,6 +427,8 @@ const treinoQuatroEmCasa = {
         repeticoes: "Durante 30s",
         descanso: "30s",
         video: "Jk7ZUAllDg8",
+
+        // Passo a passo do exercício.
         passos: [
             "Fique em pé com o corpo ereto.",
             "Levante o joelho direito lentamente.",
@@ -362,6 +437,7 @@ const treinoQuatroEmCasa = {
         ]
     },
 
+    // Informações da caminhada rápida.
     caminhadaRapida: {
         nome: "Caminhada Rápida",
         descricao: "Trabalha Corpo inteiro e aumenta o ritmo cardíaco.",
@@ -370,6 +446,8 @@ const treinoQuatroEmCasa = {
         repeticoes: "Durante 2min",
         descanso: "1min",
         video: "FT0fyIr8aJc",
+
+        // Passo a passo do exercício.
         passos: [
             "Comece caminhando devagar pelo espaço disponível.",
             "Aumente um pouco o ritmo, movimentando os braços.",
@@ -379,6 +457,8 @@ const treinoQuatroEmCasa = {
     },
 }
 
+
+// Define a ordem em que os exercícios do quarto treino aparecerão.
 const ordemExerciciosTreinoQuatroEmCasa = [
     "caminhadaNoLugar",
     "passosFrenteTras",
@@ -387,12 +467,17 @@ const ordemExerciciosTreinoQuatroEmCasa = [
     "caminhadaRapida"
 ];
 
+
+// Guarda todos os exercícios e informações do quinto treino.
 const treinoCincoEmCasa = {
 
+    // Nome que será mostrado para esse treino.
     titulo: "Corpo Inteiro",
 
+    // Explica rapidamente o objetivo desse treino.
     descricao: "Exercícios que trabalham diferentes grupos musculares em uma única sessão.",
 
+    // Informações do exercício de sentar e levantar.
     sentarLevantar: {
         nome: "Sentar e Levantar",
         descricao: "Trabalha Pernas e glúteos.",
@@ -401,6 +486,8 @@ const treinoCincoEmCasa = {
         repeticoes: "10 repetições",
         descanso: "45s",
         video: "zuwI9yflt0U",
+
+        // Passo a passo do exercício.
         passos: [
             "Fique em frente a uma cadeira firme.",
             "Flexione os joelhos e sente-se lentamente.",
@@ -409,6 +496,7 @@ const treinoCincoEmCasa = {
         ]
     },
 
+    // Informações da elevação de calcanhares.
     elevacaoDeCalcanhares: {
         nome: "Elevação de Calcanhares",
         descricao: "Trabalha Panturrilhas.",
@@ -417,6 +505,8 @@ const treinoCincoEmCasa = {
         repeticoes: "10 repetições",
         descanso: "30s",
         video: "4Wn5ugI7VU8",
+
+        // Passo a passo do exercício.
         passos: [
             "Fique em pé próximo a uma parede ou cadeira.",
             "Use o apoio se precisar de equilíbrio.",
@@ -425,6 +515,7 @@ const treinoCincoEmCasa = {
         ]
     },
 
+    // Informações da elevação dos braços.
     elevacaoDosBracos: {
         nome: "Elevação dos Braços",
         descricao: "Trabalha Ombros e braços.",
@@ -433,6 +524,8 @@ const treinoCincoEmCasa = {
         repeticoes: "10 repetições",
         descanso: "30s",
         video: "0Sa_Rfrog8k",
+
+        // Passo a passo do exercício.
         passos: [
             "Fique em pé com os braços ao lado do corpo.",
             "Levante os dois braços lentamente até a altura dos ombros.",
@@ -441,6 +534,7 @@ const treinoCincoEmCasa = {
         ]
     },
 
+    // Informações da abertura dos braços.
     aberturaDosBracos: {
         nome: "Abertura dos Braços",
         descricao: "Trabalha Ombros e braços.",
@@ -449,6 +543,8 @@ const treinoCincoEmCasa = {
         repeticoes: "10 repetições",
         descanso: "30s",
         video: "SYBOCWSN_uE",
+
+        // Passo a passo do exercício.
         passos: [
             "Fique em pé com os braços ao lado do corpo.",
             "Abra os braços lentamente para os lados.",
@@ -457,6 +553,7 @@ const treinoCincoEmCasa = {
         ]
     },
 
+    // Informações da marcha parada.
     marchaParada: {
         nome: "Marcha Parada",
         descricao: "Trabalha Pernas e abdômen.",
@@ -465,6 +562,8 @@ const treinoCincoEmCasa = {
         repeticoes: "Durante 30s",
         descanso: "30s",
         video: "Jk7ZUAllDg8",
+
+        // Passo a passo do exercício.
         passos: [
             "Fique em pé com os braços relaxados.",
             "Levante uma perna de cada vez, como se estivesse caminhando sem sair do lugar.",
@@ -473,6 +572,9 @@ const treinoCincoEmCasa = {
         ]
     },
 }
+
+
+// Define a ordem em que os exercícios do quinto treino aparecerão.
 const ordemExerciciosTreinoCincoEmCasa = [
     "sentarLevantar",
     "elevacaoDeCalcanhares",

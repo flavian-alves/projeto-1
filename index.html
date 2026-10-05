@@ -7,8 +7,11 @@
     <title>Viva Saudável</title>  <!-- Define o título exibido na aba do navegador. -->
     <meta name="author" content="Flavian Alves"><!-- Informa nos metadados quem é o autor da página. -->
     <link rel="stylesheet" href="css/style.css"><!-- Conecta este HTML ao arquivo CSS responsável pela aparência da página. -->
+    <!-- Carrega os dados e funções dos treinos em casa. -->
     <script src="javascript/treinosEmCasa.javascript"></script>
+    <!-- Carrega os dados e funções dos treinos de musculação. -->
     <script src="javascript/treinosMusculacao.javascript"></script>
+    <!-- Carrega o JavaScript principal que controla as interações da página. -->
     <script src="javascript/script.javascript"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"><!-- Pede ao navegador para antecipar a conexão com o servidor do Google Fonts. -->
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><!-- Prepara uma conexão antecipada com o servidor que fornece os arquivos das fontes. -->
@@ -18,6 +21,7 @@
     
     <header><!-- Inicia o cabeçalho principal do site. -->
         <img class="logo-site" src="img/LogoVidaSaudável.png" alt="Viva Saudável"><!-- Exibe o logotipo do site, aplica a classe de estilo e fornece um texto alternativo para acessibilidade. -->
+        <!-- Agrupa elementos que fazem parte da mesma área. -->
         <div>
 
             <nav><!-- Inicia uma área de navegação/menu do site, com links do site. -->
@@ -28,6 +32,7 @@
                     <li><a href="#secao-sobre">Sobre</a></li><!-- Cria o link do menu inferior para a seção Sobre. -->
                 </ul>
             </nav>
+            <!-- Botão que aparece em telas menores para abrir o menu. -->
             <button class="botao-menu-hamburguer" aria-label="Abrir menu">
                 ☰
             </button>
@@ -45,122 +50,199 @@
             <div class="icones-inicio"><!-- Cria o contêiner que agrupa os três blocos de ícones da página inicial. -->
                 <div class="icone-inicio"><!-- Cria um bloco individual para um dos ícones e seu título. -->
                     <div class="separador-icone"><!-- Cria o contêiner do ícone, que também recebe a linha separadora pelo CSS. -->
+                        <!-- Mostra uma imagem usada nesta parte da página. -->
                         <img src="img/imgtreino.png" alt="Ícone representando treinos">
                     </div>
+                    <!-- Mostra um título ou subtítulo desta parte. -->
                     <h2>Treinos</h2>
                 </div>
+                <!-- Agrupa os elementos da área "icone-inicio". -->
                 <div class="icone-inicio">
+                    <!-- Agrupa os elementos da área "separador-icone". -->
                     <div class="separador-icone">
+                        <!-- Mostra uma imagem usada nesta parte da página. -->
                         <img src="img/imglinksreceitas.png" alt="Ícone representando dicas">
                     </div>
+                    <!-- Mostra um título ou subtítulo desta parte. -->
                     <h2>Dicas</h2>                    
                 </div>
+                <!-- Agrupa os elementos da área "icone-inicio". -->
                 <div class="icone-inicio">
+                    <!-- Agrupa os elementos da área "separador-icone". -->
                     <div class="separador-icone">
+                        <!-- Mostra uma imagem usada nesta parte da página. -->
                         <img src="img/imgreceitas.png" alt="Ícone representando receitas">
                     </div>
+                    <!-- Mostra um título ou subtítulo desta parte. -->
                     <h2>Receitas</h2>
                 </div>
             </div>
         </section>
+        <!-- Começa a seção onde ficam as opções de dicas e atividades. -->
         <section class="dicas" id="secao-dicas">
+            <!-- Agrupa os elementos da área "dicas-container". -->
             <div class="dicas-container">
+                <!-- Agrupa os elementos da área "dicas-conteudo". -->
                 <div class="dicas-conteudo">
+                        <!-- Agrupa os elementos da área "opcoes-dicas". -->
                         <div class="opcoes-dicas">
+                            <!-- Agrupa os elementos da área "titulo-secao". -->
                             <div class="titulo-secao">
+                                <!-- Mostra o título principal desta parte da página. -->
                                 <h1>Encontre as dicas que <span      class="texto-destaque" >você precisa</span></h1>
                                 <!-- <button>Pesquisa</button> -->
 
                             </div>
+                            <!-- Agrupa todos os cartões de dicas. -->
                             <div class="lista-dicas">
+                                <!-- Botão que permite escolher este treino. -->
                                 <button class="seleciona-treino-inicio seleciona-tipo-treino" data-tipo-treino="Em Casa">
+                                    <!-- Cartão visual que apresenta uma das opções do site. -->
                                     <div class="card-dica">
+                                        <!-- Cartão visual que apresenta uma das opções do site. -->
                                         <img class="card-dica-imagem" src="img/imgtreinemcasa.png" alt="Ilustração de treino em casa">
+                                        <!-- Mostra um título ou subtítulo desta parte. -->
                                         <h2 class="card-titulo">Treine em Casa</h2>
+                                        <!-- Mostra um título menor ou uma informação de destaque. -->
                                         <h3 class="card-descricao">Comece Aqui</h3>
                                     </div>    
                                 </button>
+                                <!-- Botão que permite escolher este treino. -->
                                 <button class="seleciona-treino-inicio seleciona-tipo-treino" data-tipo-treino="Musculação">
+                                    <!-- Cartão visual que apresenta uma das opções do site. -->
                                     <div class="card-dica">
+                                        <!-- Cartão visual que apresenta uma das opções do site. -->
                                         <img class="card-dica-imagem" src="img/imgtreinos.png" alt="Ilustração de musculação">
+                                        <!-- Mostra um título ou subtítulo desta parte. -->
                                         <h2 class="card-titulo">Musculação</h2>
+                                        <!-- Mostra um título menor ou uma informação de destaque. -->
                                         <h3 class="card-descricao">Ganhe Força</h3>
                                     </div>
                                 </button>
+                                <!-- Botão que permite escolher este treino. -->
                                 <button class="seleciona-treino-inicio">
+                                    <!-- Cartão visual que apresenta uma das opções do site. -->
                                     <div class="card-dica">
+                                        <!-- Cartão visual que apresenta uma das opções do site. -->
                                         <img class="card-dica-imagem" src="img/imgaliment.png" alt="Ilustração sobre alimentação">
+                                        <!-- Mostra um título ou subtítulo desta parte. -->
                                         <h2 class="card-titulo">Alimentação</h2>
+                                        <!-- Mostra um título menor ou uma informação de destaque. -->
                                         <h3 class="card-descricao">Receitas Fit</h3>
                                     </div>
                                 </button>
-                                                                <button class="seleciona-treino-inicio">
+                                <!-- Adiciona este elemento à página. -->
+                                <button class="botao-sobre">
+                                    <!-- Cartão visual que apresenta uma das opções do site. -->
                                     <div class="card-dica">
+                                        <!-- Cartão visual que apresenta uma das opções do site. -->
                                         <img class="card-dica-imagem" src="img/imgtreininiciantes.png" alt="Ilustração de treino para iniciantes">
+                                        <!-- Mostra um título ou subtítulo desta parte. -->
                                         <h2 class="card-titulo">Sobre</h2>
+                                        <!-- Mostra um título menor ou uma informação de destaque. -->
                                         <h3 class="card-descricao">Entenda o Projeto!</h3>
                                     </div>
                                 </button>
+                               
                         </div>
                     </div>
                 </div>
+                <!-- Área lateral que mostra uma recomendação visual. -->
                 <aside class="dicas-recomendacao">
+                    <!-- Mostra uma imagem usada nesta parte da página. -->
                     <img class="imagem-recomendacao" src="img/recomendacoes2.png" alt="Ilustração de recomendações">
 
                 </aside>
             </div>
 
         </section>
+        <!-- Começa a seção com os treinos disponíveis. -->
         <section class="treinos">
+            <!-- Agrupa os elementos da área "treinos-container". -->
             <div class="treinos-container">
+                <!-- Agrupa os elementos da área "treinos-conteudo". -->
                 <div class="treinos-conteudo">
+                        <!-- Agrupa os elementos da área "opcoes-treinos". -->
                         <div class="opcoes-treinos">
+                            <!-- Agrupa os elementos da área "titulo-secao". -->
                             <div class="titulo-secao">
+                                <!-- Mostra o título principal desta parte da página. -->
                                 <h1>Selecione o treino de musculação que <span      class="texto-destaque" >você precisa</span></h1>
                                 <!-- <button>Ver todos</button> -->
                             </div>
+                            <!-- Agrupa todos os cartões de treino. -->
                             <div class="lista-treinos">
+                                <!-- Botão que permite escolher este treino. -->
                                 <button class="seleciona-treino-inicio">
+                                    <!-- Cartão visual que apresenta um treino específico. -->
                                     <div class="card-treino">
+                                        <!-- Cartão visual que apresenta um treino específico. -->
                                         <img class="card-treino-imagem" src="img/treinodia1.png" alt="Ilustração do treino do dia 1">
+                                            <!-- Mostra um título ou subtítulo desta parte. -->
                                             <h2 class="card-titulo">Iniciante</h2>
+                                            <!-- Mostra um título menor ou uma informação de destaque. -->
                                             <h3 class="card-descricao">Dia 1</h3>
                                     </div> 
                                 </button>   
                                 
+                           <!-- Botão que permite escolher este treino. -->
                            <button class="seleciona-treino-inicio"> 
+                                <!-- Cartão visual que apresenta um treino específico. -->
                                 <div class="card-treino">
+                                    <!-- Cartão visual que apresenta um treino específico. -->
                                     <img class="card-treino-imagem" src="img/treinodia2.png" alt="Ilustração do treino do dia 2">
+                                    <!-- Mostra um título ou subtítulo desta parte. -->
                                     <h2 class="card-titulo">Iniciante</h2>
+                                    <!-- Mostra um título menor ou uma informação de destaque. -->
                                     <h3 class="card-descricao">Dia 2</h3>
                                 </div>
                             </button>
 
+                            <!-- Botão que permite escolher este treino. -->
                             <button class="seleciona-treino-inicio">    
+                                <!-- Cartão visual que apresenta um treino específico. -->
                                 <div class="card-treino">
+                                    <!-- Cartão visual que apresenta um treino específico. -->
                                     <img class="card-treino-imagem" src="img/treinodia3.png" alt="Ilustração do treino do dia 3">
+                                    <!-- Mostra um título ou subtítulo desta parte. -->
                                     <h2 class="card-titulo">Inciante</h2>
+                                    <!-- Mostra um título menor ou uma informação de destaque. -->
                                     <h3 class="card-descricao">Dia 3</h3>
                                 </div>
                             </button>
+                            <!-- Botão que permite escolher este treino. -->
                             <button class="seleciona-treino-inicio">
+                                <!-- Cartão visual que apresenta um treino específico. -->
                                 <div class="card-treino">
+                                    <!-- Cartão visual que apresenta um treino específico. -->
                                     <img class="card-treino-imagem" src="img/treinodia4.png" alt="Ilustração do treino do dia 4">
+                                    <!-- Mostra um título ou subtítulo desta parte. -->
                                     <h2 class="card-titulo">Inciante</h2>
+                                    <!-- Mostra um título menor ou uma informação de destaque. -->
                                     <h3 class="card-descricao">Dia 4</h3>
                                 </div>
                             </button>
+                            <!-- Botão que permite escolher este treino. -->
                             <button class="seleciona-treino-inicio">
+                                <!-- Cartão visual que apresenta um treino específico. -->
                                 <div class="card-treino">
+                                    <!-- Cartão visual que apresenta um treino específico. -->
                                     <img class="card-treino-imagem" src="img/treinodia5.png" alt="Ilustração do treino do dia 5">
+                                    <!-- Mostra um título ou subtítulo desta parte. -->
                                     <h2 class="card-titulo">Inciante</h2>
+                                    <!-- Mostra um título menor ou uma informação de destaque. -->
                                     <h3 class="card-descricao">Dia 5</h3>
                                 </div>
                             </button>
+                            <!-- Botão que permite escolher este treino. -->
                             <button class="seleciona-treino-inicio">
+                                <!-- Cartão visual que apresenta um treino específico. -->
                                 <div class="card-treino">
+                                    <!-- Cartão visual que apresenta um treino específico. -->
                                     <img class="card-treino-imagem" src="img/treinoemcasa.png" alt="Ilustração de treino em casa">
+                                    <!-- Mostra um título ou subtítulo desta parte. -->
                                     <h2 class="card-titulo">Iniciante</h2>
+                                    <!-- Mostra um título menor ou uma informação de destaque. -->
                                     <h3 class="card-descricao">Treino em Casa</h3>
                                 </div>
                             </button>
@@ -170,158 +252,255 @@
             </div>
 
         </section>
+        <!-- Começa a seção que explica o projeto. -->
         <section class="sobre" id="secao-sobre">
+            <!-- Mostra o título principal desta parte da página. -->
             <h1 class="titulo-secao">Saiba mais, <span class="texto-destaque">sobre</span> esse projeto</h1>
+            <!-- Agrupa os textos que explicam o projeto. -->
             <div class="sobre-conteudo"> 
+                <!-- Mostra um trecho de texto. -->
                 <p>Todo mundo começa de algum lugar. Este projeto nasceu justamente da vontade de tornar o início dessa caminhada mais simples, menos intimidador e mais motivador. </p>
 
+                <!-- Mostra um trecho de texto. -->
                 <p>Sabemos como pode ser difícil dar os primeiros passos em direção a uma vida mais saudável. São tantas informações, opiniões diferentes e métodos milagrosos que, muitas vezes, quem está começando acaba desistindo antes mesmo de criar um hábito. Foi pensando nisso que este espaço foi criado. </p>
 
+                <!-- Mostra um trecho de texto. -->
                 <p>Aqui você encontrará treinos para iniciantes, dicas de alimentação, sugestões para melhorar a rotina, curiosidades e pequenas mudanças que podem fazer diferença no dia a dia. Todo o conteúdo foi reunido por pessoas comuns, apaixonadas por aprender mais sobre saúde, bem-estar e qualidade de vida, que pesquisam constantemente e compartilham aquilo que funcionou em suas próprias experiências. </p>
 
+                <!-- Mostra um trecho de texto. -->
                 <p>É importante destacar que este projeto não é elaborado por profissionais da área da saúde, nutrição ou educação física. As informações disponibilizadas têm caráter informativo e refletem experiências, pesquisas e hábitos que contribuíram para melhorar nossa rotina. Sempre que possível, recomendamos buscar orientação de profissionais qualificados para necessidades específicas, condições de saúde ou objetivos individuais. </p>
 
+                <!-- Mostra um trecho de texto. -->
                 <p>Nosso maior objetivo não é mostrar o caminho perfeito, mas incentivar você a dar o primeiro passo. Acreditamos que hábitos saudáveis são construídos aos poucos, com constância, paciência e pequenas escolhas feitas todos os dias. </p>
 
+                <!-- Mostra um trecho de texto. -->
                 <p>Se uma dica aqui conseguir motivar alguém a caminhar alguns minutos, trocar um alimento ultraprocessado por uma opção mais nutritiva, começar a treinar ou simplesmente acreditar que é possível mudar de vida, então este projeto já terá cumprido sua missão. </p>
 
+                <!-- Mostra um trecho de texto. -->
                 <p>Em caso de problemas de saúde, limitação física, alimentação restrita, não recomendamos seguir nossas dicas sem acompanhamento profissional, busque ajuda médica/profissional!</p>
 
+                <!-- Mostra um trecho de texto. -->
                 <p>Bem-vindo(a)! Esperamos que este espaço possa inspirar você a construir uma versão mais saudável de si mesmo, um passo de cada vez. </p></div>
         </section>
 
         <!-- MODAL 1 -->
         <dialog class="modal-escolha" id="modal-treino-iniciantes"> <!--sem JS coloca>>>   open  depois da aspas e antes do ">" para exibir o modal--> 
+            <!-- Agrupa os elementos da área "janela-modal". -->
             <div class="janela-modal">
+                <!-- Agrupa os elementos da área "titulo-janela-modal". -->
                 <div class="titulo-janela-modal">
+                    <!-- Agrupa os elementos da área "icone-opcao-treino". -->
                     <div class="icone-opcao-treino">
+                        <!-- Cartão visual que apresenta uma das opções do site. -->
                         <img class="card-dica-imagem" src="img/imgtreininiciantes.png" alt="Ilustração de treino para iniciantes">
                     </div>
+                    <!-- Agrupa os elementos da área "textos-titulo-modal". -->
                     <div class="textos-titulo-modal">
+                        <!-- Mostra o título principal desta parte da página. -->
                         <h1 class="estilo-titulos1" id="titulo-tipo-treino">Treinos para <span class="texto-destaque">Iniciantes</span></h1>
+                        <!-- Mostra um título ou subtítulo desta parte. -->
                         <h2 class="estilo-titulos2">Escolha um treino e comece sua mais nova e saudável jornada!</h2>
                     </div>
+                    <!-- Agrupa os elementos da área "botoes-fechar". -->
                     <div class="botoes-fechar" >
+                        <!-- Botão usado para fechar o modal atual. -->
                         <button class="botao-fechar-modal" data-modal="modal-treino-iniciantes">×</button>
                     </div>
                 </div>
 
+                <!-- Botão que permite escolher este treino. -->
                 <button class="seleciona-treino">
+                    <!-- Agrupa os elementos da área "opcoes-treino-modal". -->
                     <div class="opcoes-treino-modal" id="opcao1-treino-modal" data-treino="treinoUmEmCasa">
+                        <!-- Agrupa os elementos da área "num-opcao-treino-modal". -->
                         <div class="num-opcao-treino-modal">
+                            <!-- Mostra um trecho de texto. -->
                             <p>01</p>
                         </div>
+                        <!-- Agrupa os elementos da área "textos-opcao-treino-modal". -->
                         <div class="textos-opcao-treino-modal">
+                            <!-- Mostra o título principal desta parte da página. -->
                             <h1>1º Dia - Treino leve para você começar, sem se machucar.</h1>
+                            <!-- Mostra um título ou subtítulo desta parte. -->
                             <h2>Um importante passo nessa nova jornada!</h2>
                         </div>
+                        <!-- Agrupa os elementos da área "quant-treino-modal". -->
                         <div class="quant-treino-modal">
+                            <!-- Mostra um trecho de texto. -->
                             <p>4 Treinos</p>
                         </div>
+                        <!-- Agrupa os elementos da área "seta-opcao-treino-modal". -->
                         <div class="seta-opcao-treino-modal">
+                            <!-- Mostra uma imagem usada nesta parte da página. -->
                             <img class="imagem-seta-direita" src="img/seta-direita.png" alt="">
                         </div>
                     </div>
                 </button>
+                <!-- Botão que permite escolher este treino. -->
                 <button class="seleciona-treino"> 
+                    <!-- Agrupa os elementos da área "opcoes-treino-modal". -->
                     <div class="opcoes-treino-modal" id="opcao2-treino-modal" data-treino="treinoDoisEmCasa">
+                        <!-- Agrupa os elementos da área "num-opcao-treino-modal". -->
                         <div class="num-opcao-treino-modal">
+                            <!-- Mostra um trecho de texto. -->
                             <p>02</p>
                         </div>
+                        <!-- Agrupa os elementos da área "textos-opcao-treino-modal". -->
                         <div class="textos-opcao-treino-modal">
+                            <!-- Mostra o título principal desta parte da página. -->
                             <h1>2º Dia - Exercícios ao ar livre, para revitalizar.</h1>
+                            <!-- Mostra um título ou subtítulo desta parte. -->
                             <h2>Agora você já é uma nova pessoa!</h2>
                         </div>
+                        <!-- Agrupa os elementos da área "quant-treino-modal". -->
                         <div class="quant-treino-modal">
+                            <!-- Mostra um trecho de texto. -->
                             <p>4 Treinos</p>
                         </div>
+                        <!-- Agrupa os elementos da área "seta-opcao-treino-modal". -->
                         <div class="seta-opcao-treino-modal">
+                            <!-- Mostra uma imagem usada nesta parte da página. -->
                             <img class="imagem-seta-direita" src="img/seta-direita.png" alt="">
                         </div>
                     </div>
                 </button>
+                <!-- Botão que permite escolher este treino. -->
                 <button class="seleciona-treino"> 
 
+                    <!-- Agrupa os elementos da área "opcoes-treino-modal". -->
                     <div class="opcoes-treino-modal" id="opcao3-treino-modal" data-treino="treinoTresEmCasa">
+                        <!-- Agrupa os elementos da área "num-opcao-treino-modal". -->
                         <div class="num-opcao-treino-modal">
+                            <!-- Mostra um trecho de texto. -->
                             <p>03</p>
                         </div>
+                        <!-- Agrupa os elementos da área "textos-opcao-treino-modal". -->
                         <div class="textos-opcao-treino-modal">
+                            <!-- Mostra o título principal desta parte da página. -->
                             <h1>3º Dia - Dia de queimar mais calorias.</h1>
+                            <!-- Mostra um título ou subtítulo desta parte. -->
                             <h2>Vamos, é só o começo, não se deixe desmotivar!</h2>
                         </div>
+                        <!-- Agrupa os elementos da área "quant-treino-modal". -->
                         <div class="quant-treino-modal">
+                            <!-- Mostra um trecho de texto. -->
                             <p>4 Treinos</p>
                         </div>
+                        <!-- Agrupa os elementos da área "seta-opcao-treino-modal". -->
                         <div class="seta-opcao-treino-modal">
+                            <!-- Mostra uma imagem usada nesta parte da página. -->
                             <img class="imagem-seta-direita" src="img/seta-direita.png" alt="">
                         </div>
                     </div>
                 </button>
+                <!-- Botão que permite escolher este treino. -->
                 <button class="seleciona-treino"> 
+                    <!-- Agrupa os elementos da área "opcoes-treino-modal". -->
                     <div class="opcoes-treino-modal" id="opcao4-treino-modal" data-treino="treinoQuatroEmCasa">
+                        <!-- Agrupa os elementos da área "num-opcao-treino-modal". -->
                         <div class="num-opcao-treino-modal">
+                            <!-- Mostra um trecho de texto. -->
                             <p>04</p>
                         </div>
+                        <!-- Agrupa os elementos da área "textos-opcao-treino-modal". -->
                         <div class="textos-opcao-treino-modal">
+                            <!-- Mostra o título principal desta parte da página. -->
                             <h1>4º Dia - Um pouco de cardio faz muito bem.</h1>
+                            <!-- Mostra um título ou subtítulo desta parte. -->
                             <h2>Se você chegou até esse treino é por que não vai desistir!</h2>
                         </div>
+                        <!-- Agrupa os elementos da área "quant-treino-modal". -->
                         <div class="quant-treino-modal">
+                            <!-- Mostra um trecho de texto. -->
                             <p>4 Treinos</p>
                         </div>
+                        <!-- Agrupa os elementos da área "seta-opcao-treino-modal". -->
                         <div class="seta-opcao-treino-modal">
+                            <!-- Mostra uma imagem usada nesta parte da página. -->
                             <img class="imagem-seta-direita" src="img/seta-direita.png" alt="">
                         </div>
                     </div>
                 </button>
+                <!-- Botão que permite escolher este treino. -->
                 <button class="seleciona-treino"> 
+                    <!-- Agrupa os elementos da área "opcoes-treino-modal". -->
                     <div class="opcoes-treino-modal" id="opcao5-treino-modal" data-treino="treinoCincoEmCasa">
+                        <!-- Agrupa os elementos da área "num-opcao-treino-modal". -->
                         <div class="num-opcao-treino-modal">
+                            <!-- Mostra um trecho de texto. -->
                             <p>05</p>
                         </div>
+                        <!-- Agrupa os elementos da área "textos-opcao-treino-modal". -->
                         <div class="textos-opcao-treino-modal">
+                            <!-- Mostra o título principal desta parte da página. -->
                             <h1>5º Dia - Vamos de mais exercícios para fortalecer.</h1>
+                            <!-- Mostra um título ou subtítulo desta parte. -->
                             <h2>Esse é o último treino da semana, parabéns, você já é um(a) atleta!</h2>
                         </div>
+                        <!-- Agrupa os elementos da área "quant-treino-modal". -->
                         <div class="quant-treino-modal">
+                            <!-- Mostra um trecho de texto. -->
                             <p>4 Treinos</p>
                         </div>
+                        <!-- Agrupa os elementos da área "seta-opcao-treino-modal". -->
                         <div class="seta-opcao-treino-modal">
+                            <!-- Mostra uma imagem usada nesta parte da página. -->
                             <img class="imagem-seta-direita" src="img/seta-direita.png" alt="">
                         </div>
                     </div>
                 </button>                    
+                <!-- Botão que permite escolher este treino. -->
                 <button class="seleciona-treino"> 
+                    <!-- Agrupa os elementos da área "opcoes-treino-modal". -->
                     <div class="opcoes-treino-modal" id="opcao6-treino-modal" data-treino="treinoSeisEmCasa">
+                        <!-- Agrupa os elementos da área "num-opcao-treino-modal". -->
                         <div class="num-opcao-treino-modal">
+                            <!-- Mostra um trecho de texto. -->
                             <p>06</p>
                         </div>
+                        <!-- Agrupa os elementos da área "textos-opcao-treino-modal". -->
                         <div class="textos-opcao-treino-modal">
+                            <!-- Mostra o título principal desta parte da página. -->
                             <h1>6º Dia - Caminhada Leve de 30 minutos.</h1>
+                            <!-- Mostra um título ou subtítulo desta parte. -->
                             <h2>A caminhada é o segredo para não perder o ritmo!</h2>
                         </div>
+                        <!-- Agrupa os elementos da área "quant-treino-modal". -->
                         <div class="quant-treino-modal">
+                            <!-- Mostra um trecho de texto. -->
                             <p>Extra</p>
                         </div>
+                        <!-- Agrupa os elementos da área "seta-opcao-treino-modal". -->
                         <div class="seta-opcao-treino-modal">
+                            <!-- Mostra uma imagem usada nesta parte da página. -->
                             <img class="imagem-seta-direita" src="img/seta-direita.png" alt="">
                         </div>
                     </div>
                 </button>
+                <!-- Botão que permite escolher este treino. -->
                 <button class="seleciona-treino"> 
+                    <!-- Agrupa os elementos da área "opcoes-treino-modal". -->
                     <div class="opcoes-treino-modal" id="opcao7-treino-modal" data-treino="treinoSeteEmCasa">
+                        <!-- Agrupa os elementos da área "num-opcao-treino-modal". -->
                         <div class="num-opcao-treino-modal">
+                            <!-- Mostra um trecho de texto. -->
                             <p>07</p>
                         </div>
+                        <!-- Agrupa os elementos da área "textos-opcao-treino-modal". -->
                         <div class="textos-opcao-treino-modal">
+                            <!-- Mostra o título principal desta parte da página. -->
                             <h1>7º Dia - 30 min de caminhada para encerrar uma semana intensa.</h1>
+                            <!-- Mostra um título ou subtítulo desta parte. -->
                             <h2>Parabéns! Agroa descanse, nos vemos amanhã!</h2>
                         </div>
+                        <!-- Agrupa os elementos da área "quant-treino-modal". -->
                         <div class="quant-treino-modal">
+                            <!-- Mostra um trecho de texto. -->
                             <p>Extra</p>
                         </div>
+                        <!-- Agrupa os elementos da área "seta-opcao-treino-modal". -->
                         <div class="seta-opcao-treino-modal">
+                            <!-- Mostra uma imagem usada nesta parte da página. -->
                             <img class="imagem-seta-direita" src="img/seta-direita.png" alt="">
                         </div>
                     </div>
@@ -330,67 +509,102 @@
         </dialog>
 
         <!-- MODAL 2 - LISTA DO TREINO -->
+    <!-- Abre o segundo modal, que mostra os exercícios do treino escolhido. -->
     <dialog class="modal-escolha" id="modal-lista-treino-dia1">
 
+        <!-- Agrupa os elementos da área "janela-modal-escolha lista-treino-modal". -->
         <div class="janela-modal-escolha lista-treino-modal">
             <!-- Cabeçalho -->
+            <!-- Agrupa os elementos da área "cabecalho-modal". -->
             <div class="cabecalho-modal">
+                <!-- Botão usado para voltar para a tela anterior. -->
                 <button class="botao-voltar-modal" data-modal="botao-voltar-modal">
+                    <!-- Mostra uma imagem usada nesta parte da página. -->
                     <img src="img/seta-volta.png" alt="" class="seta-volta">
+                    <!-- Destaca ou organiza um pequeno trecho de conteúdo. -->
                     <span>Voltar para os treinos</span>
                 </button>
+                <!-- Botão usado para fechar o modal atual. -->
                 <button class="botao-fechar-modal" data-modal="modal-lista-treino-dia1">×</button>
             </div>
 
             <!-- Título do treino -->
+            <!-- Agrupa os elementos da área "informacoes-treino". -->
             <div class="informacoes-treino">
+                <!-- Destaca ou organiza um pequeno trecho de conteúdo. -->
                 <span class="numero-treino" id="numero-treino"></span>
+                <!-- Mostra um título ou subtítulo desta parte. -->
                 <h2 id="titulo-treino"></h2>
+                <!-- Mostra um trecho de texto. -->
                 <p id="descricao-treino"></p>
             </div>
 
             <!-- Informações -->
+            <!-- Agrupa as informações rápidas do treino. -->
             <div class="dados-treino">
+                <!-- Mostra uma informação do treino, como nível, duração ou equipamento. -->
                 <div class="dado-treino">
+                    <!-- Destaca ou organiza um pequeno trecho de conteúdo. -->
                     <span class="icone-dado"><img src="img/nivel.png" alt=""></span>
+                    <!-- Agrupa elementos que fazem parte da mesma área. -->
                     <div>
+                        <!-- Adiciona este elemento à página. -->
                         <small>Nível</small>
+                        <!-- Adiciona este elemento à página. -->
                         <strong>Iniciante</strong>
                     </div>
                 </div>
 
 
+                <!-- Mostra uma informação do treino, como nível, duração ou equipamento. -->
                 <div class="dado-treino">
+                    <!-- Destaca ou organiza um pequeno trecho de conteúdo. -->
                     <span class="icone-dado"><img src="img/relogio.png" alt=""></span>
+                    <!-- Agrupa elementos que fazem parte da mesma área. -->
                     <div>
+                        <!-- Adiciona este elemento à página. -->
                         <small>Duração estimada</small>
+                        <!-- Adiciona este elemento à página. -->
                         <strong>40 minutos</strong>
                     </div>
                 </div>
 
 
+                <!-- Mostra uma informação do treino, como nível, duração ou equipamento. -->
                 <div class="dado-treino">
+                    <!-- Destaca ou organiza um pequeno trecho de conteúdo. -->
                     <span class="icone-dado"><img src="img/peso.png" alt="" class="peso"></span>
+                    <!-- Agrupa elementos que fazem parte da mesma área. -->
                     <div>
+                        <!-- Adiciona este elemento à página. -->
                         <small>Equipamentos</small>
+                        <!-- Adiciona este elemento à página. -->
                         <strong>Apenas o corpo</strong>
                     </div>
                 </div>
             </div>
 
             <!-- Título da lista -->
+            <!-- Mostra um título menor ou uma informação de destaque. -->
             <h3 class="titulo-exercicios">
+                <!-- Destaca ou organiza um pequeno trecho de conteúdo. -->
                 <span>◉</span>
                 Os 4 treinos deste dia
             </h3>
 
+            <!-- Área onde o JavaScript coloca a lista de exercícios. -->
             <div class="lista-exercicios"></div>
 
+            <!-- Mostra uma dica rápida para o treino. -->
             <div class="dica-treino">
+                <!-- Destaca ou organiza um pequeno trecho de conteúdo. -->
                 <span class="icone-dica">💡</span>
+                <!-- Agrupa elementos que fazem parte da mesma área. -->
                 <div>
+                    <!-- Adiciona este elemento à página. -->
                     <strong>Dica do dia</strong>
 
+                    <!-- Mostra um trecho de texto. -->
                     <p>
                         Mantenha a postura correta e respeite seu ritmo.
                         O importante é a constância!
@@ -401,27 +615,40 @@
     </dialog>
 
         <!-- MODAL 3 - DETALHES DO EXERCÍCIO - Detalhes do Exercicio -->
+        <!-- Abre o terceiro modal, com os detalhes do exercício escolhido. -->
         <dialog class="modal-escolha" id="modal-detalhes-exercicio">
             <!--Pertence a duas classes-->
+            <!-- Agrupa os elementos da área "janela-modal exercicio-modal". -->
             <div class="janela-modal exercicio-modal">
                 <!-- Cabeçalho -->
+                <!-- Agrupa os elementos da área "cabecalho-modal". -->
                 <div class="cabecalho-modal">
+                    <!-- Botão usado para voltar para a tela anterior. -->
                     <button class="botao-voltar-modal" data-modal="botao-voltar-modal">
+                        <!-- Mostra uma imagem usada nesta parte da página. -->
                         <img src="img/seta-volta.png" alt="" class="seta-volta">
+                        <!-- Destaca ou organiza um pequeno trecho de conteúdo. -->
                         <span>Voltar</span>
                     </button>
+                    <!-- Destaca ou organiza um pequeno trecho de conteúdo. -->
                     <span class="contador-exercicios" id="contador-pagina-exercicio"></span>
+                    <!-- Botão usado para fechar o modal atual. -->
                     <button class="botao-fechar-modal" data-modal="modal-detalhes-exercicio">×</button>
                 </div>
 
+                <!-- Agrupa os elementos da área "titulo-exercicio-modal". -->
                 <div class="titulo-exercicio-modal">
+                    <!-- Mostra um trecho de texto. -->
                     <p id="treino-atual"></p>
+                    <!-- Mostra um título ou subtítulo desta parte. -->
                     <h2 id="nome-do-treino"></h2>
+                    <!-- Mostra um trecho de texto. -->
                     <p id="musculo-trabalhado">
                        
                     </p>
                 </div>
 
+                <!-- Área onde o vídeo de demonstração do exercício aparece. -->
                 <div class="player-como-fazer">    
                     <iframe
                         id="video-exercicio"
@@ -432,76 +659,115 @@
                     </iframe>
                 </div>
 
+                <!-- Agrupa as informações principais do exercício. -->
                 <div class="informacoes-exercicio-modal">
+                    <!-- Agrupa elementos que fazem parte da mesma área. -->
                     <div>
+                        <!-- Destaca ou organiza um pequeno trecho de conteúdo. -->
                         <span>↕</span>
+                        <!-- Adiciona este elemento à página. -->
                         <strong id="quantidade-de-series"> </strong>
                     </div>
+                    <!-- Agrupa elementos que fazem parte da mesma área. -->
                     <div>
+                        <!-- Destaca ou organiza um pequeno trecho de conteúdo. -->
                         <span>⟳</span>
+                        <!-- Adiciona este elemento à página. -->
                         <strong id="quantidade-de-repeticoes"> </strong>
                     </div>
+                    <!-- Agrupa elementos que fazem parte da mesma área. -->
                     <div>
+                        <!-- Destaca ou organiza um pequeno trecho de conteúdo. -->
                         <span>◷</span>
+                        <!-- Adiciona este elemento à página. -->
                         <strong id="tempo-de-descanso"> </strong>
                     </div>
                 </div>
 
+                <!-- Agrupa os passos que explicam como fazer o exercício. -->
                 <div class="como-fazer">
+                    <!-- Mostra um título menor ou uma informação de destaque. -->
                     <h3>Como fazer</h3>
+                    <!-- Um dos passos da explicação do exercício. -->
                     <div class="passo-exercicio">
+                        <!-- Destaca ou organiza um pequeno trecho de conteúdo. -->
                         <span>1</span>
+                        <!-- Mostra um trecho de texto. -->
                         <p id="primeira-instrucao">
 
                         </p>
                     </div>
 
+                    <!-- Um dos passos da explicação do exercício. -->
                     <div class="passo-exercicio">
+                        <!-- Destaca ou organiza um pequeno trecho de conteúdo. -->
                         <span>2</span>
+                        <!-- Mostra um trecho de texto. -->
                         <p id="segunda-instrucao">
                             
                         </p>
                     </div>
 
+                    <!-- Um dos passos da explicação do exercício. -->
                     <div class="passo-exercicio">
+                        <!-- Destaca ou organiza um pequeno trecho de conteúdo. -->
                         <span>3</span>
+                        <!-- Mostra um trecho de texto. -->
                         <p id="terceira-instrucao">
                             
                         </p>
                     </div>
 
+                    <!-- Um dos passos da explicação do exercício. -->
                     <div class="passo-exercicio">
+                        <!-- Destaca ou organiza um pequeno trecho de conteúdo. -->
                         <span>4</span>
+                        <!-- Mostra um trecho de texto. -->
                         <p id="quarta-instrucao">
                             
                         </p>
                     </div>
                 </div>
 
+                <!-- Botão para avançar para o próximo exercício. -->
                 <button class="botao-proximo-exercicio" >
+                    <!-- Mostra um trecho de texto. -->
                     <p id="proximo"></p>
+                    <!-- Destaca ou organiza um pequeno trecho de conteúdo. -->
                     <span>→</span>
                 </button>
+                <!-- Botão para voltar ao exercício anterior. -->
                 <button class="botao-exercicio-anterior">
+                    <!-- Destaca ou organiza um pequeno trecho de conteúdo. -->
                     <span>←</span>
+                    <!-- Mostra um trecho de texto. -->
                     <p>Exercício Anterior</p>
                 </button>
             </div>
         </dialog>
 
+        <!-- Começa o menu de links que fica no final da página. -->
         <section class="contato">
+            <!-- Cria uma área de navegação com links. -->
             <nav>
+                <!-- Cria a lista que organiza os links do menu. -->
                 <ul class="menu-contato">
+                    <!-- Representa um item do menu. -->
                     <li><a href="#secao-inicio">Início</a></li>
+                    <!-- Representa um item do menu. -->
                     <li><a href="#secao-dicas">Dicas</a></li>
+                    <!-- Representa um item do menu. -->
                     <li><a href="#secao-dicas">Receitas Fit</a></li>
+                    <!-- Representa um item do menu. -->
                     <li><a href="#secao-sobre">Sobre</a></li>
                 </ul>
             </nav>
         </section>
     </main>
+    <!-- Começa o rodapé da página. -->
     <footer>
         
+            <!-- Mostra um trecho de texto. -->
             <p>&copy; 2026 Vida Saudável - Flavian Alves. Todos os direitos reservados. É proibida a reprodução total ou parcial deste conteúdo sem autorização.</p>
         
     </footer>

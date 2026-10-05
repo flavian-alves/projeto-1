@@ -678,11 +678,16 @@ main{
 .sobre-conteudo{
     /* Define a largura do elemento. */
     width: 40vw;
+    /* Define a cor de fundo. */
     background-color: rgba(0, 20, 0, 0.473);
+    /* Aplica um efeito de desfoque no que está atrás do elemento. */
     backdrop-filter: blur(5px);
+    /* Faz o mesmo efeito de desfoque em navegadores que usam este prefixo. */
     -webkit-backdrop-filter: blur(5px);
+    /* Define o espaço entre o conteúdo e a borda. */
     padding: 20px;
-    border-radius: 20px;
+    /* Arredonda os cantos do elemento. */
+    border-radius: 20pxseleciona-treino-inicio;
 /* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 /* Seleciona o título dentro da seção Sobre. */
@@ -705,6 +710,7 @@ main{
     margin-bottom: 20px;
     /* Define o peso/espessura da fonte. */
     font-weight: 450;
+    /* Define a cor do texto. */
     color: white;
 /* Fecha o bloco de regras CSS aberto anteriormente. */
 }
@@ -815,206 +821,364 @@ footer{
 /* Fecha o bloco de regras CSS aberto anteriormente. */
 }
 
+/* Aplica os estilos abaixo a ".modal-treinos-iniciantes". */
 .modal-treinos-iniciantes{
     position: fixed; /*Tira o elemento do alinhamento das outras sections, deixando ele livre para ficar fixo acompanhando a página*/
     z-index: 998; /*Deixa a div a frente de todos os outros itens da página*/
     top: 0%; /*Tira qualquer padding ou margin na página*/
     left: 0%; /*Idem*/
     width: 100%; /*Determina que ocupe toda a tela da página*/
+    /* Define a maior largura que o elemento pode ter. */
     max-width: none;
+    /* Define o espaço entre o conteúdo e a borda. */
     padding: 0;
+    /* Define a borda do elemento. */
     border: none;
+    /* Define a cor do texto. */
     color: rgba(0, 10, 15, 0.75);
 }
 
 /*Configurações da Janela flutuante (modal) que aparece ao clicar nas opções*/
 .janela-modal{
+    /* Arredonda os cantos do elemento. */
     border-radius: 15px;
+    /* Define a cor de fundo. */
     background-color: white;
+    /* Define a altura do elemento. */
     height: 85vh;
+    /* Define como o elemento fica posicionado na página. */
     position: fixed; 
+    /* Controla o que acontece quando algo passa da altura do elemento. */
     overflow-y: auto;
+    /* Define quem fica na frente quando os elementos se sobrepõem. */
     z-index: 999;
+    /* Define a largura do elemento. */
     width: 56vw;
+    /* Define a distância do topo. */
     top: 50%;
+    /* Define a distância do lado esquerdo. */
     left: 50%;
+    /* Move ou altera visualmente o elemento. */
     transform: translate(-50%, -50%);
+    /* Define a cor do texto. */
     color: #101820;
 }
 
 
+/* Aplica os estilos abaixo a ".titulo-janela-modal". */
 .titulo-janela-modal{
+    /* Define como o elemento vai aparecer e se organizar na página. */
     display: flex;
+    /* Define o espaço entre o conteúdo e a borda. */
     padding: 0px 20px 0px 20px;
+    /* Organiza os itens no sentido principal do Flexbox. */
     justify-content: center;
+    /* Alinha os itens no sentido contrário ao principal do Flexbox. */
     align-items: center;
+    /* Define o espaço abaixo do elemento. */
     margin-bottom: 20px;
 }
+/* Aplica os estilos abaixo a ".titulo-janela-modal .card-dica-imagem". */
 .titulo-janela-modal .card-dica-imagem{
+    /* Define o espaço do lado de fora do elemento. */
     margin: 20px 0px 0px 10px;
+    /* Arredonda os cantos do elemento. */
     border-radius: 15px;
+    /* Define a largura do elemento. */
     width: 80px;
 }
+/* Aplica os estilos abaixo a ".textos-titulo-modal h1". */
 .textos-titulo-modal h1{
+    /* Define o espaço do lado de fora do elemento. */
     margin: 20px 20px 2px 20px;
+    /* Define o alinhamento do texto. */
     text-align: start;
+    /* Define o tamanho do texto. */
     font-size: clamp(1.0rem, 1.6vw, 1.6rem);
 
 }
+/* Aplica os estilos abaixo a ".textos-titulo-modal h2". */
 .textos-titulo-modal h2{
+    /* Define o espaço do lado de fora do elemento. */
     margin: 2px 20px 0px 20px;
+    /* Define se o texto fica mais fino ou mais grosso. */
     font-weight: 30px;
+    /* Define o tamanho do texto. */
     font-size: clamp(0.6rem, 1.0vw, 1.0rem);
+    /* Define a cor do texto. */
     color: #6b6e74;
 }
+/* Aplica os estilos abaixo a ".botoes-fechar". */
 .botoes-fechar{
+    /* Define o espaço do lado esquerdo do elemento. */
     margin-left: auto;
 }
+/* Aplica os estilos abaixo a ".titulo-janela-modal .imagem-botao-fechar". */
 .titulo-janela-modal .imagem-botao-fechar{
+    /* Define o espaço do lado direito do elemento. */
     margin-right: 20px;
+    /* Define a largura do elemento. */
     width: 40px;
 }
+/* Aplica os estilos abaixo a ".seleciona-treino-inicio". */
 .seleciona-treino-inicio{
+    /* Define o fundo do elemento. */
     background: none;
+    /* Define a borda do elemento. */
     border: none;
+    /* Define o espaço entre o conteúdo e a borda. */
     padding: 0;
+    /* Define o espaço do lado de fora do elemento. */
     margin: 0;
+    /* Mantém as configurações de fonte herdadas do elemento anterior. */
     font: inherit;
     color: inherit; /* Usa a cor padrão ao redor (herda do pai)*/
+    /* Muda o formato do mouse quando ele passa por cima. */
     cursor: pointer;
     outline: none; /* Opcional (veja nota abaixo) */
     width: calc(100%); /*determina largura do botao na div*/
     box-sizing: border-box; /*delimita que o conteudo não passar da borda, já descontando padding e margin*/
+    /* Deixa as mudanças de aparência mais suaves. */
     transition: 0.2s;
 }
-.seleciona-treino{
+
+/* Aplica os estilos abaixo a ".botao-sobre". */
+.botao-sobre{
+    /* Define o fundo do elemento. */
     background: none;
+    /* Define a borda do elemento. */
     border: none;
+    /* Define o espaço entre o conteúdo e a borda. */
     padding: 0;
+    /* Define o espaço do lado de fora do elemento. */
     margin: 0;
+    /* Mantém as configurações de fonte herdadas do elemento anterior. */
     font: inherit;
     color: inherit; /* Usa a cor padrão ao redor (herda do pai)*/
+    /* Muda o formato do mouse quando ele passa por cima. */
+    cursor: pointer;
+    outline: none; /* Opcional (veja nota abaixo) */
+    width: calc(100%); /*determina largura do botao na div*/
+    box-sizing: border-box; /*delimita que o conteudo não passar da borda, já descontando padding e margin*/
+    /* Deixa as mudanças de aparência mais suaves. */
+    transition: 0.2s;
+}
+
+/* Aplica os estilos abaixo a ".seleciona-treino". */
+.seleciona-treino{
+    /* Define o fundo do elemento. */
+    background: none;
+    /* Define a borda do elemento. */
+    border: none;
+    /* Define o espaço entre o conteúdo e a borda. */
+    padding: 0;
+    /* Define o espaço do lado de fora do elemento. */
+    margin: 0;
+    /* Mantém as configurações de fonte herdadas do elemento anterior. */
+    font: inherit;
+    color: inherit; /* Usa a cor padrão ao redor (herda do pai)*/
+    /* Muda o formato do mouse quando ele passa por cima. */
     cursor: pointer;
     outline: none; /* Opcional (veja nota abaixo) */
     width: calc(100% - 80px); /*determina largura do botao na div*/
     box-sizing: border-box; /*delimita que o conteudo não passar da borda, já descontando padding e margin*/
+    /* Deixa as mudanças de aparência mais suaves. */
     transition: 0.2s;
+    /* Define o espaço do lado de fora do elemento. */
     margin: 10px 40px ;
+    /* Define a borda do elemento. */
     border: 2px solid #dde0e6;
+    /* Arredonda os cantos do elemento. */
     border-radius: 15px;
     
 }
+/* Aplica os estilos abaixo a ".opcoes-treino-modal". */
 .opcoes-treino-modal{
+    /* Define como o elemento vai aparecer e se organizar na página. */
     display: flex;
+    /* Alinha os itens no sentido contrário ao principal do Flexbox. */
     align-items: center;
+    /* Organiza os itens no sentido principal do Flexbox. */
     justify-content: center;
 }
+/* Aplica os estilos abaixo a ".seleciona-treino:hover". */
 .seleciona-treino:hover{
+    /* Define a borda do elemento. */
     border: 2px solid #75bd3a;
+    /* Define a cor de fundo. */
     background-color: #fbfef9;
+    /* Move ou altera visualmente o elemento. */
     transform: translateY(-1px);
 }
+/* Aplica os estilos abaixo a ".num-opcao-treino-modal". */
 .num-opcao-treino-modal{
+    /* Define como o elemento vai aparecer e se organizar na página. */
     display: flex;
+    /* Arredonda os cantos do elemento. */
     border-radius: 15px;
+    /* Define a largura do elemento. */
     width: 60px;
+    /* Define a altura do elemento. */
     height: 60px;
+    /* Define a cor de fundo. */
     background-color: #74da0018;
+    /* Organiza os itens no sentido principal do Flexbox. */
     justify-content: center;
+    /* Alinha os itens no sentido contrário ao principal do Flexbox. */
     align-items: center;
+    /* Define o espaço entre o conteúdo e a borda. */
     padding: 20px;
+    /* Define o espaço do lado de fora do elemento. */
     margin: 20px;
 }
 
+/* Aplica os estilos abaixo a ".textos-opcao-treino-modal h1". */
 .textos-opcao-treino-modal h1{
+    /* Define o tamanho do texto. */
     font-size: clamp(0.7rem, 0.9vw, 1.0rem);
+    /* Define o alinhamento do texto. */
     text-align: start;
 
 }
+/* Aplica os estilos abaixo a ".textos-opcao-treino-modal h2". */
 .textos-opcao-treino-modal h2{
+    /* Define o alinhamento do texto. */
     text-align: start;
+    /* Define o espaço acima do elemento. */
     margin-top: 5px;
+    /* Define se o texto fica mais fino ou mais grosso. */
     font-weight: 30px;
+    /* Define o tamanho do texto. */
     font-size: clamp(0.6rem, 0.8vw, 0.9rem);
+    /* Define a cor do texto. */
     color: #6b6e74;
 }
+/* Aplica os estilos abaixo a ".opcoes-treino-modal .num-opcao-treino-modal p". */
 .opcoes-treino-modal .num-opcao-treino-modal p{
+    /* Define se o texto fica mais fino ou mais grosso. */
     font-weight: 700;
+    /* Define o tamanho do texto. */
     font-size: clamp(0.8rem, 1.3vw, 1.6rem);
+    /* Define a cor do texto. */
     color: #82c302;
 }
+/* Aplica os estilos abaixo a ".quant-treino-modal". */
 .quant-treino-modal{
+    /* Define o espaço do lado esquerdo do elemento. */
     margin-left: auto;
+    /* Define como o elemento vai aparecer e se organizar na página. */
     display: flex;
+    /* Arredonda os cantos do elemento. */
     border-radius: 15px;
+    /* Define a largura do elemento. */
     width: 135px;
+    /* Define a altura do elemento. */
     height: 45px;
+    /* Define a cor de fundo. */
     background-color: #74da0018;
+    /* Organiza os itens no sentido principal do Flexbox. */
     justify-content: center;
+    /* Alinha os itens no sentido contrário ao principal do Flexbox. */
     align-items: center;
+    /* Define o espaço entre o conteúdo e a borda. */
     padding: 20px;
 }
+/* Aplica os estilos abaixo a ".quant-treino-modal p". */
 .quant-treino-modal p{
+    /* Define se o texto fica mais fino ou mais grosso. */
     font-weight: 700;
+    /* Define o tamanho do texto. */
     font-size: clamp(0.7rem, 1.0vw, 1.0rem);
+    /* Define a cor do texto. */
     color: #82c302;
 }
+/* Aplica os estilos abaixo a ".seta-opcao-treino-modal". */
 .seta-opcao-treino-modal{
+    /* Define o espaço do lado de fora do elemento. */
     margin: 20px 50px;
 }
+/* Aplica os estilos abaixo a ".imagem-seta-direita". */
 .imagem-seta-direita{
+    /* Define a largura do elemento. */
     width: 15px;
 }
 
 /* = MODAIS = */
 
 .modal-escolha {
+    /* Define como o elemento fica posicionado na página. */
     position: fixed; 
+    /* Controla o que acontece quando algo passa da altura do elemento. */
     overflow-y: auto;
+    /* Define quem fica na frente quando os elementos se sobrepõem. */
     z-index: 999;
+    /* Define a largura do elemento. */
     width: 100%;
+    /* Define a maior largura que o elemento pode ter. */
     max-width: none;
+    /* Define a altura do elemento. */
     height: 100%;
+    /* Define a maior altura que o elemento pode ter. */
     max-height: none;
+    /* Define o espaço entre o conteúdo e a borda. */
     padding: 0;
+    /* Define a borda do elemento. */
     border: none;
+    /* Define a cor de fundo. */
     background-color: rgba(0, 10, 15, 0.75);
 }
+/* Aplica os estilos abaixo a ".player-como-fazer". */
 .player-como-fazer{
+    /* Define a largura do elemento. */
     width: 100%;
+    /* Alinha os itens no sentido contrário ao principal do Flexbox. */
     align-items: center;
+    /* Define como o elemento vai aparecer e se organizar na página. */
     display: flex;
+    /* Organiza os itens no sentido principal do Flexbox. */
     justify-content: center;
 }
 
 /* Remove a borda padrão do dialog e coloca um background preto leve*/
 dialog::backdrop {
+    /* Define a cor de fundo. */
     background-color: rgba(0, 20, 0, 0.473);
 }
 /* = JANELA PRINCIPAL = */
 .janela-modal-escolha {
+    /* Define como o elemento fica posicionado na página. */
     position: absolute;
 
+    /* Define a distância do topo. */
     top: 50%;
+    /* Define a distância do lado esquerdo. */
     left: 50%;
 
+    /* Move ou altera visualmente o elemento. */
     transform: translate(-50%, -50%);
 
+    /* Define a largura do elemento. */
     width: 780px;
+    /* Define a maior largura que o elemento pode ter. */
     max-width: calc(100% - 40px);
 
     max-height: calc(100vh - 40px); /* Diz a página, use 100vh de altura, mas deixe 40px de distância, 20 em cima e 20 em baixo, como margin faz*/
 
     overflow-y: auto; /* Diz, caso o conteúdo passar da div, crie uma barra de rolagem no eixo y (vertical)*/
 
+    /* Define o espaço entre o conteúdo e a borda. */
     padding: 28px;
 
+    /* Define a cor de fundo. */
     background-color: #ffffff;
 
+    /* Arredonda os cantos do elemento. */
     border-radius: 20px;
 
+    /* Faz o tamanho incluir o conteúdo, o espaço interno e a borda. */
     box-sizing: border-box;
 
+    /* Define a cor do texto. */
     color: #101820;
 }
 
@@ -1022,491 +1186,925 @@ dialog::backdrop {
 /* = BARRA SUPERIOR = */
 
 .cabecalho-modal {
+    /* Define como o elemento vai aparecer e se organizar na página. */
     display: flex;
 
+    /* Alinha os itens no sentido contrário ao principal do Flexbox. */
     align-items: center;
 
+    /* Organiza os itens no sentido principal do Flexbox. */
     justify-content: space-between;
 
+    /* Define a largura do elemento. */
     width: 100%;
 }
 
+/* Aplica os estilos abaixo a ".botao-voltar-modal". */
 .botao-voltar-modal {
+    /* Define como o elemento vai aparecer e se organizar na página. */
     display: flex;
+    /* Alinha os itens no sentido contrário ao principal do Flexbox. */
     align-items: center;
+    /* Define o espaço entre os itens. */
     gap: 8px;
+    /* Define o espaço entre o conteúdo e a borda. */
     padding: 0;
+    /* Define a borda do elemento. */
     border: none;
+    /* Define o fundo do elemento. */
     background: none;
+    /* Define a cor do texto. */
     color: #58a719;
+    /* Define o tamanho do texto. */
     font-size: 13px;
+    /* Define se o texto fica mais fino ou mais grosso. */
     font-weight: 600;
     cursor: pointer; /* Muda formato do mouse ao passar pelo botão */
 }
 
+/* Aplica os estilos abaixo a ".botao-voltar-modal:hover". */
 .botao-voltar-modal:hover {
+    /* Define a cor do texto. */
     color: #3f850e;
 }
 
+/* Aplica os estilos abaixo a ".botao-fechar-modal". */
 .botao-fechar-modal {
+    /* Define como o elemento vai aparecer e se organizar na página. */
     display: flex;
+    /* Alinha os itens no sentido contrário ao principal do Flexbox. */
     align-items: center;
+    /* Organiza os itens no sentido principal do Flexbox. */
     justify-content: center;
+    /* Define a largura do elemento. */
     width: 34px;
+    /* Define a altura do elemento. */
     height: 34px;
+    /* Define o espaço entre o conteúdo e a borda. */
     padding: 0;
+    /* Define a borda do elemento. */
     border: none;
+    /* Arredonda os cantos do elemento. */
     border-radius: 50%;
+    /* Define a cor de fundo. */
     background-color: transparent;
+    /* Define a cor do texto. */
     color: #263238;
+    /* Define o tamanho do texto. */
     font-size: 26px;
+    /* Muda o formato do mouse quando ele passa por cima. */
     cursor: pointer;
 }
 
+/* Aplica os estilos abaixo a ".botao-fechar-modal:hover". */
 .botao-fechar-modal:hover {
+    /* Define a cor de fundo. */
     background-color: #f0f0f0;
 }
 
+/* Aplica os estilos abaixo a ".informacoes-treino". */
 .informacoes-treino {
+    /* Define o espaço acima do elemento. */
     margin-top: 12px;
 }
 
+/* Aplica os estilos abaixo a ".numero-treino". */
 .numero-treino {
+    /* Define como o elemento vai aparecer e se organizar na página. */
     display: inline-block;
+    /* Define o espaço entre o conteúdo e a borda. */
     padding: 4px 13px;
+    /* Arredonda os cantos do elemento. */
     border-radius: 20px;
+    /* Define a cor de fundo. */
     background-color: #62b51c;
+    /* Define a cor do texto. */
     color: #ffffff;
+    /* Define o tamanho do texto. */
     font-size: 13px;
+    /* Define se o texto fica mais fino ou mais grosso. */
     font-weight: 700;
 }
 
+/* Aplica os estilos abaixo a ".informacoes-treino h2". */
 .informacoes-treino h2 {
+    /* Define o espaço do lado de fora do elemento. */
     margin: 5px 0 2px;
+    /* Define a cor do texto. */
     color: #101820;
+    /* Define o tamanho do texto. */
     font-size: 27px;
     line-height: 1.15; /* Espaçamento de altura entre as linhas, a altura da linha será aproximadamente: 20 × 1,15 = 23px */
 }
 
+/* Aplica os estilos abaixo a ".informacoes-treino p". */
 .informacoes-treino p {
+    /* Define o espaço do lado de fora do elemento. */
     margin: 0;
+    /* Define a cor do texto. */
     color: #37474f;
+    /* Define o tamanho do texto. */
     font-size: 15px;
 }
 
+/* Aplica os estilos abaixo a ".dados-treino". */
 .dados-treino {
+    /* Define como o elemento vai aparecer e se organizar na página. */
     display: flex;
+    /* Alinha os itens no sentido contrário ao principal do Flexbox. */
     align-items: center;
+    /* Define o espaço entre os itens. */
     gap: 45px;
+    /* Define o espaço acima do elemento. */
     margin-top: 25px;
+    /* Define a propriedade "padding-bottom". */
     padding-bottom: 22px;
+    /* Define a borda de baixo. */
     border-bottom: 1px solid #e4e8e5;
 }
 
+/* Aplica os estilos abaixo a ".dado-treino". */
 .dado-treino {
+    /* Define como o elemento vai aparecer e se organizar na página. */
     display: flex;
+    /* Alinha os itens no sentido contrário ao principal do Flexbox. */
     align-items: center;
+    /* Define o espaço entre os itens. */
     gap: 10px;
 }
 
+/* Aplica os estilos abaixo a ".dado-treino img". */
 .dado-treino img{
+    /* Define a largura do elemento. */
     width: 30px;
 }
 
+/* Aplica os estilos abaixo a ".dado-treino .peso". */
 .dado-treino .peso{
+    /* Define a largura do elemento. */
     width: 40px;
 }
 
+/* Aplica os estilos abaixo a ".seta-volta". */
 .seta-volta{
+    /* Define a largura do elemento. */
     width: 15px;
 }
 
+/* Aplica os estilos abaixo a ".icone-dado". */
 .icone-dado {
+    /* Define como o elemento vai aparecer e se organizar na página. */
     display: flex;
+    /* Alinha os itens no sentido contrário ao principal do Flexbox. */
     align-items: center;
+    /* Organiza os itens no sentido principal do Flexbox. */
     justify-content: center;
+    /* Define a largura do elemento. */
     width: 30px;
+    /* Define a altura do elemento. */
     height: 30px;
+    /* Define a cor do texto. */
     color: #62b51c;
+    /* Define o tamanho do texto. */
     font-size: 23px;
 }
 
+/* Aplica os estilos abaixo a ".dado-treino div". */
 .dado-treino div {
+    /* Define como o elemento vai aparecer e se organizar na página. */
     display: flex;
+    /* Define se os itens ficam em linha ou em coluna. */
     flex-direction: column;
+    /* Define o espaço entre os itens. */
     gap: 2px;
 }
 
+/* Aplica os estilos abaixo a ".dado-treino small". */
 .dado-treino small {
+    /* Define a cor do texto. */
     color: #59656b;
+    /* Define o tamanho do texto. */
     font-size: 11px;
 }
 
+/* Aplica os estilos abaixo a ".dado-treino strong". */
 .dado-treino strong {
+    /* Define a cor do texto. */
     color: #182127;
+    /* Define o tamanho do texto. */
     font-size: 12px;
 }
 
+/* Aplica os estilos abaixo a ".titulo-exercicios". */
 .titulo-exercicios {
+    /* Define como o elemento vai aparecer e se organizar na página. */
     display: flex;
+    /* Alinha os itens no sentido contrário ao principal do Flexbox. */
     align-items: center;
+    /* Define o espaço entre os itens. */
     gap: 10px;
+    /* Define o espaço do lado de fora do elemento. */
     margin: 22px 0 12px;
+    /* Define a cor do texto. */
     color: #182127;
+    /* Define o tamanho do texto. */
     font-size: 17px;
 }
 
+/* Aplica os estilos abaixo a ".titulo-exercicios span". */
 .titulo-exercicios span {
+    /* Define a cor do texto. */
     color: #62b51c;
+    /* Define o tamanho do texto. */
     font-size: 22px;
 }
 
+/* Aplica os estilos abaixo a ".lista-exercicios". */
 .lista-exercicios {
+    /* Define como o elemento vai aparecer e se organizar na página. */
     display: flex;
+    /* Define se os itens ficam em linha ou em coluna. */
     flex-direction: column;
+    /* Define o espaço entre os itens. */
     gap: 8px;
 }
 
+/* Aplica os estilos abaixo a ".card-exercicio". */
 .card-exercicio {
+    /* Define como o elemento vai aparecer e se organizar na página. */
     display: flex;
+    /* Alinha os itens no sentido contrário ao principal do Flexbox. */
     align-items: center;
+    /* Define a largura do elemento. */
     width: 100%;
+    /* Define a menor altura que o elemento pode ter. */
     min-height: 88px;
+    /* Define o espaço entre o conteúdo e a borda. */
     padding: 9px 12px;
+    /* Define a borda do elemento. */
     border: 1px solid #dce3df;
+    /* Arredonda os cantos do elemento. */
     border-radius: 12px;
+    /* Define a cor de fundo. */
     background-color: #ffffff;
+    /* Define o alinhamento do texto. */
     text-align: left;
+    /* Muda o formato do mouse quando ele passa por cima. */
     cursor: pointer;
+    /* Faz o tamanho incluir o conteúdo, o espaço interno e a borda. */
     box-sizing: border-box;
     transition: 0.2s; /* Deixa uma mudança de estilo suave, em vez de acontecer instantaneamente */
 }
 
+/* Aplica os estilos abaixo a ".card-exercicio:hover". */
 .card-exercicio:hover {
+    /* Define a propriedade "border-color". */
     border-color: #75bd3a;
+    /* Define a cor de fundo. */
     background-color: #fbfef9;
     transform: translateY(-1px); /* move um pixel o botão para cima ao passar o mouse*/
 }
 
+/* Aplica os estilos abaixo a ".numero-exercicio". */
 .numero-exercicio {
+    /* Define como o elemento vai aparecer e se organizar na página. */
     display: flex;
+    /* Alinha os itens no sentido contrário ao principal do Flexbox. */
     align-items: center;
+    /* Organiza os itens no sentido principal do Flexbox. */
     justify-content: center;
     flex-shrink: 0; /*não deixa o diminuir o tamanho do objeto*/
+    /* Define a largura do elemento. */
     width: 27px;
+    /* Define a altura do elemento. */
     height: 27px;
+    /* Define o espaço do lado direito do elemento. */
     margin-right: 10px;
+    /* Arredonda os cantos do elemento. */
     border-radius: 50%;
+    /* Define a cor de fundo. */
     background-color: #55a815;
+    /* Define a cor do texto. */
     color: #ffffff;
+    /* Define o tamanho do texto. */
     font-size: 13px;
+    /* Define se o texto fica mais fino ou mais grosso. */
     font-weight: 700;
 }
 
+/* Aplica os estilos abaixo a ".card-exercicio img". */
 .card-exercicio img {
+    /* Define se o item pode diminuir quando falta espaço. */
     flex-shrink: 0;
+    /* Define a largura do elemento. */
     width: 98px;
+    /* Define a altura do elemento. */
     height: 68px;
+    /* Define como a imagem se encaixa dentro do espaço reservado para ela. */
     object-fit: cover;
+    /* Arredonda os cantos do elemento. */
     border-radius: 7px;
+    /* Define o espaço do lado direito do elemento. */
     margin-right: 17px;
 }
 
+/* Aplica os estilos abaixo a ".informacoes-exercicio". */
 .informacoes-exercicio {
     flex: 1; /* usa o espaço que sobra na linha */
+    /* Define a menor largura que o elemento pode ter. */
     min-width: 0; 
 }
 
+/* Aplica os estilos abaixo a ".informacoes-exercicio strong". */
 .informacoes-exercicio strong {
+    /* Define como o elemento vai aparecer e se organizar na página. */
     display: block;
+    /* Define a cor do texto. */
     color: #1c252b;
+    /* Define o tamanho do texto. */
     font-size: 14px;
+    /* Define se o texto fica mais fino ou mais grosso. */
     font-weight: 700;
 }
 
+/* Aplica os estilos abaixo a ".informacoes-exercicio p". */
 .informacoes-exercicio p {
+    /* Define o espaço do lado de fora do elemento. */
     margin: 2px 0 7px;
+    /* Define a cor do texto. */
     color: #59656b;
+    /* Define o tamanho do texto. */
     font-size: 12px;
 }
 
+/* Aplica os estilos abaixo a ".detalhes-exercicio". */
 .detalhes-exercicio {
+    /* Define como o elemento vai aparecer e se organizar na página. */
     display: flex;
+    /* Alinha os itens no sentido contrário ao principal do Flexbox. */
     align-items: center;
+    /* Permite que os itens passem para outra linha quando necessário. */
     flex-wrap: wrap;
+    /* Define o espaço entre os itens. */
     gap: 17px;
+    /* Define a cor do texto. */
     color: #4d5b61;
+    /* Define o tamanho do texto. */
     font-size: 10px;
 }
 
+/* Aplica os estilos abaixo a ".seta-exercicio". */
 .seta-exercicio {
+    /* Define se o item pode diminuir quando falta espaço. */
     flex-shrink: 0;
+    /* Define o espaço do lado esquerdo do elemento. */
     margin-left: 10px;
+    /* Define a cor do texto. */
     color: #55a815;
+    /* Define o tamanho do texto. */
     font-size: 30px;
+    /* Define o espaço entre as linhas do texto. */
     line-height: 1;
 }
 
+/* Aplica os estilos abaixo a ".dica-treino". */
 .dica-treino {
+    /* Define como o elemento vai aparecer e se organizar na página. */
     display: flex;
+    /* Alinha os itens no sentido contrário ao principal do Flexbox. */
     align-items: center;
+    /* Define o espaço entre os itens. */
     gap: 12px;
+    /* Define o espaço acima do elemento. */
     margin-top: 15px;
+    /* Define o espaço entre o conteúdo e a borda. */
     padding: 12px 16px;
+    /* Arredonda os cantos do elemento. */
     border-radius: 12px;
+    /* Define a cor de fundo. */
     background-color: #edf8e7;
 }
 
+/* Aplica os estilos abaixo a ".icone-dica". */
 .icone-dica {
+    /* Define o tamanho do texto. */
     font-size: 25px;
 }
 
+/* Aplica os estilos abaixo a ".dica-treino strong". */
 .dica-treino strong {
+    /* Define como o elemento vai aparecer e se organizar na página. */
     display: block;
+    /* Define o espaço abaixo do elemento. */
     margin-bottom: 2px;
+    /* Define a cor do texto. */
     color: #315b20;
+    /* Define o tamanho do texto. */
     font-size: 12px;
 }
 
+/* Aplica os estilos abaixo a ".dica-treino p". */
 .dica-treino p {
+    /* Define o espaço do lado de fora do elemento. */
     margin: 0;
+    /* Define a cor do texto. */
     color: #4e5f53;
+    /* Define o tamanho do texto. */
     font-size: 10px;
 }
 
+/* Aplica os estilos abaixo a ".exercicio-modal". */
 .exercicio-modal {
+    /* Define a largura do elemento. */
     width: 600px;
+    /* Define a maior largura que o elemento pode ter. */
     max-width: calc(100% - 30px);
+    /* Define o espaço entre o conteúdo e a borda. */
     padding: 24px;
+    /* Arredonda os cantos do elemento. */
     border-radius: 20px;
 }
 
+/* Aplica os estilos abaixo a ".exercicio-modal .cabecalho-modal". */
 .exercicio-modal .cabecalho-modal {
+    /* Define o espaço abaixo do elemento. */
     margin-bottom: 15px;
 }
 
+/* Aplica os estilos abaixo a ".contador-exercicios". */
 .contador-exercicios {
+    /* Define o espaço entre o conteúdo e a borda. */
     padding: 5px 10px;
+    /* Arredonda os cantos do elemento. */
     border-radius: 20px;
+    /* Define a cor de fundo. */
     background-color: #5bab19;
+    /* Define a cor do texto. */
     color: #ffffff;
+    /* Define o tamanho do texto. */
     font-size: 11px;
+    /* Define se o texto fica mais fino ou mais grosso. */
     font-weight: 700;
 }
 
+/* Aplica os estilos abaixo a ".titulo-exercicio-modal h2". */
 .titulo-exercicio-modal h2 {
+    /* Define o espaço do lado de fora do elemento. */
     margin: 0;
+    /* Define a cor do texto. */
     color: #172027;
+    /* Define o tamanho do texto. */
     font-size: 20px;
 }
 
 
+/* Aplica os estilos abaixo a ".titulo-exercicio-modal p". */
 .titulo-exercicio-modal p {
+    /* Define o espaço do lado de fora do elemento. */
     margin: 3px 0 15px;
+    /* Define a cor do texto. */
     color: #59656b;
+    /* Define o tamanho do texto. */
     font-size: 12px;
 }
 
+/* Aplica os estilos abaixo a ".imagem-exercicio-modal". */
 .imagem-exercicio-modal {
+    /* Define como o elemento vai aparecer e se organizar na página. */
     display: block;
+    /* Define a largura do elemento. */
     width: 100%;
+    /* Define a altura do elemento. */
     height: 245px;
+    /* Define como a imagem se encaixa dentro do espaço reservado para ela. */
     object-fit: cover;
+    /* Arredonda os cantos do elemento. */
     border-radius: 12px;
 }
 
+/* Aplica os estilos abaixo a ".informacoes-exercicio-modal". */
 .informacoes-exercicio-modal {
+    /* Define como o elemento vai aparecer e se organizar na página. */
     display: flex;
+    /* Alinha os itens no sentido contrário ao principal do Flexbox. */
     align-items: center;
+    /* Organiza os itens no sentido principal do Flexbox. */
     justify-content: space-between;
+    /* Define o espaço do lado de fora do elemento. */
     margin: 14px 0;
+    /* Define a propriedade "padding-bottom". */
     padding-bottom: 14px;
+    /* Define a borda de baixo. */
     border-bottom: 1px solid #e3e8e4;
 }
 
 
+/* Aplica os estilos abaixo a ".informacoes-exercicio-modal div". */
 .informacoes-exercicio-modal div {
+    /* Define como o elemento vai aparecer e se organizar na página. */
     display: flex;
+    /* Alinha os itens no sentido contrário ao principal do Flexbox. */
     align-items: center;
+    /* Define o espaço entre os itens. */
     gap: 7px;
+    /* Define a cor do texto. */
     color: #405047;
+    /* Define o tamanho do texto. */
     font-size: 11px;
 }
 
 
+/* Aplica os estilos abaixo a ".informacoes-exercicio-modal span". */
 .informacoes-exercicio-modal span {
+    /* Define a cor do texto. */
     color: #526069;
+    /* Define o tamanho do texto. */
     font-size: 18px;
 }
 
+/* Aplica os estilos abaixo a ".como-fazer h3". */
 .como-fazer h3 {
+    /* Define o espaço do lado de fora do elemento. */
     margin: 0 0 10px;
+    /* Define a cor do texto. */
     color: #172027;
+    /* Define o tamanho do texto. */
     font-size: 15px;
 }
 
+/* Aplica os estilos abaixo a ".passo-exercicio". */
 .passo-exercicio {
+    /* Define como o elemento vai aparecer e se organizar na página. */
     display: flex;
+    /* Alinha os itens no sentido contrário ao principal do Flexbox. */
     align-items: flex-start;
+    /* Define o espaço entre os itens. */
     gap: 10px;
+    /* Define o espaço abaixo do elemento. */
     margin-bottom: 8px;
 }
 
+/* Aplica os estilos abaixo a ".passo-exercicio span". */
 .passo-exercicio span {
+    /* Define como o elemento vai aparecer e se organizar na página. */
     display: flex;
+    /* Alinha os itens no sentido contrário ao principal do Flexbox. */
     align-items: center;
+    /* Organiza os itens no sentido principal do Flexbox. */
     justify-content: center;
+    /* Define se o item pode diminuir quando falta espaço. */
     flex-shrink: 0;
+    /* Define a largura do elemento. */
     width: 18px;
+    /* Define a altura do elemento. */
     height: 18px;
+    /* Arredonda os cantos do elemento. */
     border-radius: 50%;
+    /* Define a cor de fundo. */
     background-color: #dff2d4;
+    /* Define a cor do texto. */
     color: #4d9d17;
+    /* Define o tamanho do texto. */
     font-size: 10px;
+    /* Define se o texto fica mais fino ou mais grosso. */
     font-weight: 700;
 }
 
+/* Aplica os estilos abaixo a ".passo-exercicio p". */
 .passo-exercicio p {
+    /* Define o espaço do lado de fora do elemento. */
     margin: 1px 0 0;
+    /* Define a cor do texto. */
     color: #4d5b61;
+    /* Define o tamanho do texto. */
     font-size: 11px;
+    /* Define o espaço entre as linhas do texto. */
     line-height: 1.4;
 }
 
+/* Aplica os estilos abaixo a ".botao-proximo-exercicio, .botao-exercicio-anterior". */
 .botao-proximo-exercicio, .botao-exercicio-anterior {
+    /* Define como o elemento vai aparecer e se organizar na página. */
     display: flex;
+    /* Alinha os itens no sentido contrário ao principal do Flexbox. */
     align-items: center;
+    /* Organiza os itens no sentido principal do Flexbox. */
     justify-content: center;
+    /* Define o espaço entre os itens. */
     gap: 10px;
+    /* Define a largura do elemento. */
     width: 100%;
+    /* Define o espaço acima do elemento. */
     margin-top: 18px;
+    /* Define o espaço entre o conteúdo e a borda. */
     padding: 12px 18px;
+    /* Define a borda do elemento. */
     border: none;
+    /* Arredonda os cantos do elemento. */
     border-radius: 25px;
+    /* Define a cor de fundo. */
     background-color: #67bd20;
+    /* Define a cor do texto. */
     color: #ffffff;
+    /* Define o tamanho do texto. */
     font-size: 12px;
+    /* Define se o texto fica mais fino ou mais grosso. */
     font-weight: 700;
+    /* Muda o formato do mouse quando ele passa por cima. */
     cursor: pointer;
+    /* Deixa as mudanças de aparência mais suaves. */
     transition: 0.2s;
 }
 
+/* Aplica os estilos abaixo a ".botao-proximo-exercicio:hover". */
 .botao-proximo-exercicio:hover {
+    /* Define a cor de fundo. */
     background-color: #55a815;
+    /* Coloca uma sombra ao redor do elemento. */
     box-shadow: 0.5px 0.5px 1px #1c252b8a;
 }
 
+/* Aplica os estilos abaixo a ".botao-exercicio-anterior:hover". */
 .botao-exercicio-anterior:hover {
+    /* Coloca uma sombra ao redor do elemento. */
     box-shadow: 0.5px 0.5px 1px #1c252b8a;
 }
 
+/* Aplica os estilos abaixo a ".botao-exercicio-anterior". */
 .botao-exercicio-anterior {
+    /* Define a cor de fundo. */
     background-color: white;
+    /* Define a cor do texto. */
     color: #82c302;
+    /* Define a borda do elemento. */
     border: 2px solid #82c302;
 }
 
+/* Aplica os estilos abaixo a ".botao-proximo-exercicio span". */
 .botao-proximo-exercicio span {
+    /* Define o tamanho do texto. */
     font-size: 18px;
 }
 
 .botao-proximo-exercicio:active,
+/* Aplica os estilos abaixo a ".botao-exercicio-anterior:active". */
 .botao-exercicio-anterior:active {
+    /* Move ou altera visualmente o elemento. */
     transform: translateY(1.5px);
+    /* Coloca uma sombra ao redor do elemento. */
     box-shadow: none;
 }
 
+/* Aplica os estilos abaixo a ".tipo-treino". */
 .tipo-treino {
+    /* Define a cor do texto. */
     color: #6b6e74;
 }
 
+/* Aplica os estilos abaixo a ".botao-menu-hamburguer". */
 .botao-menu-hamburguer {
+    /* Define como o elemento vai aparecer e se organizar na página. */
     display: none;
 }
 
 /* = RESPONSIVIDADE DOS MODAIS 2 e 3 = */
 
+/* Adapta os estilos quando a tela fica deste tamanho ou menor. */
 @media (max-width: 700px) {
 
+/* Aplica os estilos abaixo a ".janela-modal-escolha". */
     .janela-modal-escolha {
+        /* Define a maior largura que o elemento pode ter. */
         max-width: calc(100% - 20px);
 
+        /* Define a maior altura que o elemento pode ter. */
         max-height: calc(100vh - 20px);
 
+        /* Define o espaço entre o conteúdo e a borda. */
         padding: 20px;
 
+        /* Arredonda os cantos do elemento. */
         border-radius: 16px;
     }
 
+/* Aplica os estilos abaixo a ".dados-treino". */
     .dados-treino {
+        /* Define o espaço entre os itens. */
         gap: 18px;
     }
 
+/* Aplica os estilos abaixo a ".card-exercicio img". */
     .card-exercicio img {
+        /* Define a largura do elemento. */
         width: 80px;
+        /* Define a altura do elemento. */
         height: 60px;
 
+        /* Define o espaço do lado direito do elemento. */
         margin-right: 10px;
     }
 
+/* Aplica os estilos abaixo a ".detalhes-exercicio". */
     .detalhes-exercicio {
+        /* Define o espaço entre os itens. */
         gap: 7px;
+    }
+
+    /* Mantém esta linha como parte da estrutura original do CSS. */
+    .lista-dicas,
+    /* Seleciona a lista de cartões de treinos. */
+    .lista-treinos{
+        /* Define o modelo de exibição do elemento. */
+        display: grid;
+        /* Define a propriedade CSS grid-template-columns. */
+        grid-template-columns: repeat(2, 1fr);
+        /* Define o espaçamento entre os itens do contêiner. */
+        gap: 15px;
+        /* Define o comportamento do conteúdo que ultrapassa a largura horizontal. */
+        overflow-x: visible;
+        /* Define a largura máxima permitida. */
+        max-width: 95%;
+    /* Fecha o bloco de regras CSS aberto anteriormente. */
+    }
+
+    /* Mantém esta linha como parte da estrutura original do CSS. */
+    .card-dica,
+    /* Seleciona cada cartão de treino. */
+    .card-treino{
+        /* Define a largura do elemento. */
+        width: 100%;
+        /* Define a largura máxima permitida. */
+        max-width: none;
+        /* Define como a largura e a altura do elemento são calculadas. */
+        box-sizing: border-box;
+    /* Fecha o bloco de regras CSS aberto anteriormente. */
+    }
+
+/* Aplica os estilos abaixo a ".titulo-janela-modal .imagem-botao-fechar". */
+    .titulo-janela-modal .imagem-botao-fechar{
+        /* Define a largura do elemento. */
+        width: 30px;
+    }
+
+/* Aplica os estilos abaixo a ".textos-titulo-modal h1". */
+    .textos-titulo-modal h1{
+        /* Define o espaço do lado de fora do elemento. */
+        margin: 0;
+        /* Define o tamanho do texto. */
+        font-size: clamp(1.1rem, 1.6vw, 1.6rem);
+
+    }
+
+/* Aplica os estilos abaixo a ".textos-titulo-modal h2". */
+    .textos-titulo-modal h2{
+        /* Define o espaço do lado de fora do elemento. */
+        margin: 0;
+        /* Define se o texto fica mais fino ou mais grosso. */
+        font-weight: 30px;
+        /* Define o tamanho do texto. */
+        font-size: clamp(0.6rem, 1.0vw, 1.0rem);
+        /* Define a cor do texto. */
+        color: #6b6e74;
+    }
+
+/* Aplica os estilos abaixo a ".textos-opcao-treino-modal h1". */
+    .textos-opcao-treino-modal h1{
+        /* Define o tamanho do texto. */
+        font-size: clamp(0.7rem, 0.9vw, 0.9rem);
+    }
+
+/* Aplica os estilos abaixo a ".textos-opcao-treino-modal h2". */
+    .textos-opcao-treino-modal h2{
+        /* Define o tamanho do texto. */
+        font-size: clamp(0.6rem, 0.9vw, 0.9rem);
+    }
+
+/* Aplica os estilos abaixo a ".janela-modal". */
+    .janela-modal{
+        /* Define a largura do elemento. */
+        width: 95%;
+    }
+
+/* Aplica os estilos abaixo a ".quant-treino-modal". */
+    .quant-treino-modal{
+        /* Define o espaço do lado de fora do elemento. */
+        margin: 5px;
+        /* Define o espaço entre o conteúdo e a borda. */
+        padding: 5px;
+        /* Define a largura do elemento. */
+        width: 120px;
+    }
+
+/* Aplica os estilos abaixo a ".quant-treino-modal p". */
+    .quant-treino-modal p{
+       /* Define o tamanho do texto. */
+       font-size: clamp(0.7rem, 1.0vw, 1.0rem);
+    }
+
+/* Aplica os estilos abaixo a ".seta-opcao-treino-modal". */
+    .seta-opcao-treino-modal{
+        /* Define o espaço do lado de fora do elemento. */
+        margin: 5px 10px 5px 5px;
+    }
+
+/* Aplica os estilos abaixo a ".titulo-janela-modal". */
+    .titulo-janela-modal{
+        /* Define o espaço do lado de fora do elemento. */
+        margin: 0px;
+    }
+
+/* Aplica os estilos abaixo a ".botao-menu-hamburguer". */
+    .botao-menu-hamburguer{
+        /* Define a largura do elemento. */
+        width: 40px;
+        /* Define a altura do elemento. */
+        height: 40px;
+        /* Define o tamanho do texto. */
+        font-size: 20px;
     }
 }
 
 
+/* Adapta os estilos quando a tela fica deste tamanho ou menor. */
 @media (max-width: 500px) {
 
+/* Aplica os estilos abaixo a ".janela-modal-escolha". */
     .janela-modal-escolha {
+        /* Define a largura do elemento. */
         width: calc(100% - 20px);
 
+        /* Define o espaço entre o conteúdo e a borda. */
         padding: 16px;
     }
 
+/* Aplica os estilos abaixo a ".informacoes-treino h2". */
     .informacoes-treino h2 {
+        /* Define o tamanho do texto. */
         font-size: 22px;
     }
 
+/* Aplica os estilos abaixo a ".dados-treino". */
     .dados-treino {
+        /* Define se os itens ficam em linha ou em coluna. */
         flex-direction: column;
 
+        /* Alinha os itens no sentido contrário ao principal do Flexbox. */
         align-items: flex-start;
 
+        /* Define o espaço entre os itens. */
         gap: 10px;
     }
 
+/* Aplica os estilos abaixo a ".card-exercicio". */
     .card-exercicio {
+        /* Define a menor altura que o elemento pode ter. */
         min-height: 75px;
 
+        /* Define o espaço entre o conteúdo e a borda. */
         padding: 7px;
     }
 
+/* Aplica os estilos abaixo a ".card-exercicio img". */
     .card-exercicio img {
+        /* Define a largura do elemento. */
         width: 65px;
+        /* Define a altura do elemento. */
         height: 55px;
     }
 
+/* Aplica os estilos abaixo a ".informacoes-exercicio strong". */
     .informacoes-exercicio strong {
+        /* Define o tamanho do texto. */
         font-size: 12px;
     }
 
+/* Aplica os estilos abaixo a ".informacoes-exercicio p". */
     .informacoes-exercicio p {
+        /* Define o tamanho do texto. */
         font-size: 10px;
     }
 
+/* Aplica os estilos abaixo a ".detalhes-exercicio". */
     .detalhes-exercicio {
+        /* Define o tamanho do texto. */
         font-size: 9px;
     }
 
+/* Aplica os estilos abaixo a ".seta-exercicio". */
     .seta-exercicio {
+        /* Define o tamanho do texto. */
         font-size: 24px;
     }
 
+/* Aplica os estilos abaixo a ".exercicio-modal". */
     .exercicio-modal {
+        /* Define a largura do elemento. */
         width: 100%;
     }
 
+/* Aplica os estilos abaixo a ".imagem-exercicio-modal". */
     .imagem-exercicio-modal {
+        /* Define a altura do elemento. */
         height: 220px;
     }
 }
@@ -1514,72 +2112,114 @@ dialog::backdrop {
 /* = RESPONSIVIDADE DO MODAL 1 = */
 /* Inicia uma regra CSS condicional para diferentes tamanhos de tela. */
 @media (max-width: 1220px){
+/* Aplica os estilos abaixo a "header". */
     header{
+        /* Define a altura do elemento. */
         height: auto;
     }
+/* Aplica os estilos abaixo a ".menu-principal". */
     .menu-principal {
+        /* Define como o elemento vai aparecer e se organizar na página. */
         display: none;
+        /* Define o espaço entre os itens. */
         gap: 30px;
     }
 
     /* Mostra o botão hamburger */
     .botao-menu-hamburguer {
+        /* Define como o elemento vai aparecer e se organizar na página. */
         display: flex;
+        /* Alinha os itens no sentido contrário ao principal do Flexbox. */
         align-items: center;
+        /* Organiza os itens no sentido principal do Flexbox. */
         justify-content: center;
+        /* Define o espaço do lado de fora do elemento. */
         margin: 5px;
+        /* Define a largura do elemento. */
         width: 45px;
+        /* Define a altura do elemento. */
         height: 45px;
 
+        /* Define a borda do elemento. */
         border: none;
+        /* Arredonda os cantos do elemento. */
         border-radius: 10px;
+        /* Define o fundo do elemento. */
         background: linear-gradient(to bottom, #000000c5, #0000005d);
+        /* Aplica um efeito de desfoque no que está atrás do elemento. */
         backdrop-filter: blur(5px);
+        /* Faz o mesmo efeito de desfoque em navegadores que usam este prefixo. */
         -webkit-backdrop-filter: blur(5px);
+        /* Define a cor do texto. */
         color: #83c30280;
 
+        /* Define o tamanho do texto. */
         font-size: 26px;
+        /* Muda o formato do mouse quando ele passa por cima. */
         cursor: pointer;
     }
 
+/* Aplica os estilos abaixo a ".menu-principal.menu-aberto". */
      .menu-principal.menu-aberto {
+        /* Define como o elemento vai aparecer e se organizar na página. */
         display: flex;
         
+        /* Define se os itens ficam em linha ou em coluna. */
         flex-direction: column;
 
+        /* Define como o elemento fica posicionado na página. */
         position: absolute;
+        /* Define a distância do topo. */
         top: 70px;
+        /* Define a propriedade "right". */
         right: 20px;
 
+        /* Define a largura do elemento. */
         width: 220px;
+        /* Define a altura do elemento. */
         height: auto;
 
+        /* Define o espaço entre o conteúdo e a borda. */
         padding: 30px;
 
+        /* Define a cor de fundo. */
         background-color: #ffffff;
 
+        /* Define a borda do elemento. */
         border: 1px solid #82c302;
+        /* Arredonda os cantos do elemento. */
         border-radius: 12px;
 
+        /* Coloca uma sombra ao redor do elemento. */
         box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
     }
 
+/* Aplica os estilos abaixo a ".menu-principal.menu-aberto a". */
     .menu-principal.menu-aberto a {
+        /* Define o espaço entre o conteúdo e a borda. */
         padding: 14px;
 
+        /* Define a cor do texto. */
         color: #82c302;
+        /* Controla a decoração do texto, como o sublinhado. */
         text-decoration: none;
 
+        /* Arredonda os cantos do elemento. */
         border-radius: 8px;
     }
 
+/* Aplica os estilos abaixo a ".menu-principal li:hover". */
     .menu-principal li:hover{
+        /* Define a borda de baixo. */
         border-bottom: none;
 
     }
 
+/* Aplica os estilos abaixo a ".menu-principal.menu-aberto a:hover". */
     .menu-principal.menu-aberto a:hover {
+        /* Define a cor de fundo. */
         background-color: #83c302c7;
+        /* Define a cor do texto. */
         color: #000409;
     }
     
@@ -1707,35 +2347,53 @@ dialog::backdrop {
    /* Fecha o bloco de regras CSS aberto anteriormente. */
 
     }
+/* Aplica os estilos abaixo a ".titulo-janela-modal .imagem-botao-fechar". */
     .titulo-janela-modal .imagem-botao-fechar{
+        /* Define a largura do elemento. */
         width: 35px;
     }
 
+/* Aplica os estilos abaixo a ".janela-modal". */
     .janela-modal{
+        /* Define a largura do elemento. */
         width: 80%;
     }
 
+/* Aplica os estilos abaixo a ".titulo-janela-modal .card-dica-imagem". */
     .titulo-janela-modal .card-dica-imagem{
+        /* Define o espaço do lado de fora do elemento. */
         margin: 0;
+        /* Arredonda os cantos do elemento. */
         border-radius: 15px;
+        /* Define a largura do elemento. */
         width: 100px;
         
     }
 
+/* Aplica os estilos abaixo a ".titulo-janela-modal". */
     .titulo-janela-modal{
+        /* Define o espaço do lado de fora do elemento. */
         margin: 0px;
     }
 
+/* Aplica os estilos abaixo a ".textos-titulo-modal h1". */
     .textos-titulo-modal h1{
+        /* Define o espaço do lado de fora do elemento. */
         margin: 0;
+        /* Define o tamanho do texto. */
         font-size: clamp(1.2rem, 1.8vw, 1.8rem);
 
     }
 
+/* Aplica os estilos abaixo a ".textos-titulo-modal h2". */
     .textos-titulo-modal h2{
+        /* Define o espaço do lado de fora do elemento. */
         margin: 0;
+        /* Define se o texto fica mais fino ou mais grosso. */
         font-weight: 30px;
+        /* Define o tamanho do texto. */
         font-size: clamp(0.8rem, 1.2vw, 1.2rem);
+        /* Define a cor do texto. */
         color: #6b6e74;
     }
 
@@ -1812,16 +2470,23 @@ dialog::backdrop {
     /* Fecha o bloco de regras CSS aberto anteriormente. */
     }
 
+/* Aplica os estilos abaixo a ".textos-opcao-treino-modal h2". */
     .textos-opcao-treino-modal h2{
+        /* Define o tamanho do texto. */
         font-size: clamp(0.6rem, 0.8vw, 0.9rem);
     }
 
+/* Aplica os estilos abaixo a ".seta-opcao-treino-modal". */
     .seta-opcao-treino-modal{
+        /* Define o espaço do lado de fora do elemento. */
         margin: 2vw 3vw 2vw 2vw;
     }
 
+/* Aplica os estilos abaixo a ".exercicio-modal". */
     .exercicio-modal {
+        /* Define a largura do elemento. */
         width: 420px;
+        /* Define a maior largura que o elemento pode ter. */
         max-width: calc(100% - 30px);
     }
 
@@ -1829,93 +2494,6 @@ dialog::backdrop {
 }
 
 /* Inicia uma regra CSS condicional para diferentes tamanhos de tela. */
-@media (max-width: 600px){
-   
-    /* Mantém esta linha como parte da estrutura original do CSS. */
-    .lista-dicas,
-    /* Seleciona a lista de cartões de treinos. */
-    .lista-treinos{
-        /* Define o modelo de exibição do elemento. */
-        display: grid;
-        /* Define a propriedade CSS grid-template-columns. */
-        grid-template-columns: repeat(2, 1fr);
-        /* Define o espaçamento entre os itens do contêiner. */
-        gap: 15px;
-        /* Define o comportamento do conteúdo que ultrapassa a largura horizontal. */
-        overflow-x: visible;
-        /* Define a largura máxima permitida. */
-        max-width: 95%;
-    /* Fecha o bloco de regras CSS aberto anteriormente. */
-    }
-
-    /* Mantém esta linha como parte da estrutura original do CSS. */
-    .card-dica,
-    /* Seleciona cada cartão de treino. */
-    .card-treino{
-        /* Define a largura do elemento. */
-        width: 100%;
-        /* Define a largura máxima permitida. */
-        max-width: none;
-        /* Define como a largura e a altura do elemento são calculadas. */
-        box-sizing: border-box;
-    /* Fecha o bloco de regras CSS aberto anteriormente. */
-    }
-
-    .titulo-janela-modal .imagem-botao-fechar{
-        width: 30px;
-    }
-
-    .textos-titulo-modal h1{
-        margin: 0;
-        font-size: clamp(1.1rem, 1.6vw, 1.6rem);
-
-    }
-
-    .textos-titulo-modal h2{
-        margin: 0;
-        font-weight: 30px;
-        font-size: clamp(0.6rem, 1.0vw, 1.0rem);
-        color: #6b6e74;
-    }
-
-    .textos-opcao-treino-modal h1{
-        font-size: clamp(0.7rem, 0.9vw, 0.9rem);
-    }
-
-    .textos-opcao-treino-modal h2{
-        font-size: clamp(0.6rem, 0.9vw, 0.9rem);
-    }
-
-    .janela-modal{
-        width: 95%;
-    }
-
-    .quant-treino-modal{
-        margin: 5px;
-        padding: 5px;
-        width: 120px;
-    }
-
-    .quant-treino-modal p{
-       font-size: clamp(0.7rem, 1.0vw, 1.0rem);
-    }
-
-    .seta-opcao-treino-modal{
-        margin: 5px 10px 5px 5px;
-    }
-
-    .titulo-janela-modal{
-        margin: 0px;
-    }
-
-    .botao-menu-hamburguer{
-        width: 40px;
-        height: 40px;
-        font-size: 20px;
-    }
-  
-/* Fecha o bloco de regras CSS aberto anteriormente. */
-}
 
 
 /*Pressione Ctrl + Shift + H (Windows/Linux) ou Cmd + Shift + H (Mac) para abrir a aba de substituição global.Digite o nome antigo da classe no campo de busca.Digite o novo nome no campo de substituição.Clique no botão de Substituir Tudo (ícone com abas) para aplicar em todos os arquivos.*/
