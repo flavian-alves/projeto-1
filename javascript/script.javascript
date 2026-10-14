@@ -46,23 +46,18 @@ document.addEventListener("DOMContentLoaded", function () {
     // Pega o botão que abre o menu quando a tela é menor.
     const botaoMenuHamburguer = document.querySelector(".botao-menu-hamburguer");
 
-
     // Pega o menu principal da página.
     const menuNavegacao = document.querySelector(".menu-principal");
-
 
     // Pega todos os links que ficam dentro do menu.
     const linksMenu = document.querySelectorAll(".menu-principal a");
 
-
-    
     // Quando a pessoa rolar a página, fecha o menu.
     window.addEventListener("scroll", function() {
 
 
         // Remove a classe que deixa o menu aberto.
         menuNavegacao.classList.remove("menu-aberto");
-
 
     });
 
@@ -71,10 +66,8 @@ document.addEventListener("DOMContentLoaded", function () {
     // Quando clicar no botão de menu...
     botaoMenuHamburguer.addEventListener("click", function () {
 
-
         // Abre o menu se estiver fechado e fecha se estiver aberto.
         menuNavegacao.classList.toggle("menu-aberto");
-
 
     });
 
@@ -83,7 +76,6 @@ document.addEventListener("DOMContentLoaded", function () {
     // Passa por cada link que existe dentro do menu.
     linksMenu.forEach(function (link) {
 
-
         // Quando um dos links for clicado...
         link.addEventListener("click", function () {
 
@@ -91,10 +83,7 @@ document.addEventListener("DOMContentLoaded", function () {
             // Fecha o menu depois que o link for escolhido.
             menuNavegacao.classList.remove("menu-aberto");
 
-
         });
-
-
     });
 
 
@@ -113,7 +102,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
             // Identifica este como o treino número 1.
             numero: 1
-
         },
 
         
@@ -128,7 +116,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
             // Identifica este como o treino número 2.
             numero: 2
-
         },
 
 
@@ -144,7 +131,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
             // Identifica este como o treino número 3.
             numero: 3
-
         },
 
 
@@ -160,10 +146,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
             // Identifica este como o treino número 4.
             numero: 4
-
         },
-
-
 
         // Guarda as informações do quinto treino.
         treinoCincoEmCasa: {
@@ -176,9 +159,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
             // Identifica este como o treino número 5.
             numero: 5
-
         }
-
     };
 
 
@@ -194,10 +175,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
             // Frase que aparece junto do nome.
             subtitulo: "Começando com exercícios simples."
-
         },
-
-
 
         // Textos do segundo dia.
         treinoDoisEmCasa: {
@@ -207,10 +185,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
             // Frase que aparece junto do nome.
             subtitulo: "Exercícios ao ar livre, para revitalizar."
-
         },
-
-
 
         // Textos do terceiro dia.
         treinoTresEmCasa: {
@@ -220,10 +195,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
             // Frase que aparece junto do nome.
             subtitulo: "Dia de queimar mais calorias."
-
         },
-
-
 
         // Textos do quarto dia.
         treinoQuatroEmCasa: {
@@ -233,10 +205,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
             // Frase que aparece junto do nome.
             subtitulo: "Um pouco de cardio faz muito bem."
-
         },
-
-
 
         // Textos do quinto dia.
         treinoCincoEmCasa: {
@@ -246,42 +215,30 @@ document.addEventListener("DOMContentLoaded", function () {
 
             // Frase que aparece junto do nome.
             subtitulo: "Vamos de mais exercícios para fortalecer."
-
         }
-
-    };
-
-    
+    }; 
 
     // 2. VARIÁVEIS DE CONTROLE
-
     
     // Guarda as telas que foram abertas.
     // Assim o botão "Voltar" sabe para onde voltar.
     const historico = [];
 
-    
     // Guarda qual exercício está sendo mostrado no momento.
     let exercicioAtual = null;
-
 
     // Guarda qual treino está sendo mostrado no momento.
     let treinoAtual = null;
 
-
     // Guarda o nome do treino atual.
     let nomeTreinoAtual = null;
-
 
     // Guarda a posição do treino atual na lista.
     let indiceTreinoAtual = null;
 
-
     // Diz se o usuário já chegou ao final de todos os treinos.
     // Começa como false porque ainda não terminou.
     let fimDosTreinos = false;
-
-    
 
     // 3. FUNÇÕES
 
@@ -289,51 +246,34 @@ document.addEventListener("DOMContentLoaded", function () {
     // Abre o modal que for passado para esta função.
     function abreModal (modal){
 
-
         // Mostra o modal na tela.
         modal.showModal();
-
-
     }
-
-    
 
     // Fecha o modal que for passado para esta função.
     function fechaModal (modal){
 
-
         // Fecha o modal.
         modal.close();
-
-
     }
-
-    
 
     // Volta para o modal que estava aberto antes.
     function voltarPagina(modalAtual){
 
-
         // Primeiro fecha o modal que está aberto agora.
         fechaModal(modalAtual);
-
 
         // Pega o último modal guardado no histórico e remove ele de lá.
         // Assim conseguimos voltar para a tela anterior.
         const anterior = historico.pop();
 
-        
-
         // Só abre a tela anterior se realmente existir uma.
         if (anterior){
-
 
             // Abre novamente o modal anterior.
             anterior.showModal();
 
-
         }
-
     }
 
 
@@ -394,20 +334,12 @@ document.addEventListener("DOMContentLoaded", function () {
         // Mostra a quarta instrução do exercício.
         document.getElementById("quarta-instrucao").textContent = exercicio.dados.passos[3];
 
-
-
-
-
         // Pega apenas o número do exercício atual.
         // Exemplo: "card-exercicio3" vira o número 3.
         const numeroAtual = Number(exercicioAtual.replace("card-exercicio", ""));
 
-
-
         // Conta quantos exercícios existem no treino atual.
         const quantidadeExercicios = treinoAtual.ordem.length;
-
-
 
         // Mostra o número e o nome do treino atual.
         document.getElementById("treino-atual").innerHTML = `<strong>Treino ${treinoAtual.numero}</strong> - ${treinoAtual.dados.titulo}`;
