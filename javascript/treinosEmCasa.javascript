@@ -30,7 +30,6 @@ const treinoUmEmCasa = {
 
     // Informações do exercício de flexão.
     flexao: {
-
         
         nome: "Flexão de Braços",
         descricao: "Trabalha peito, ombros e tríceps.",
@@ -88,7 +87,6 @@ const treinoUmEmCasa = {
     },
 }
 
-
 // Define a ordem em que os exercícios do primeiro treino aparecerão.
 const ordemExerciciosTreinoUmEmCasa = [
     "agachamento",
@@ -96,7 +94,6 @@ const ordemExerciciosTreinoUmEmCasa = [
     "quadril",
     "prancha"
 ];
-
 
 // Guarda todos os exercícios e informações do segundo treino.
 const treinoDoisEmCasa = {
@@ -204,7 +201,6 @@ const treinoDoisEmCasa = {
     },
 }
 
-
 // Define a ordem em que os exercícios do segundo treino aparecerão.
 const ordemExerciciosTreinoDoisEmCasa = [
     "caminhadaLeve",
@@ -213,7 +209,6 @@ const ordemExerciciosTreinoDoisEmCasa = [
     "elevacaoDosBracos",
     "marchaParada"
 ];
-
 
 // Guarda todos os exercícios e informações do terceiro treino.
 const treinoTresEmCasa = {
@@ -299,7 +294,7 @@ const treinoTresEmCasa = {
             "Movimente os braços naturalmente.",
             "Continue se movimentando durante os 30 segundos.",
         ]
-    },
+    }, 
 
     // Informações da dança livre.
     dancaLivre: {
@@ -340,7 +335,6 @@ const treinoTresEmCasa = {
     },
 }
 
-
 // Define a ordem em que os exercícios do terceiro treino aparecerão.
 const ordemExerciciosTreinoTresEmCasa = [
     "marchaComBracos",
@@ -350,7 +344,6 @@ const ordemExerciciosTreinoTresEmCasa = [
     "dancaLivre",
     "alongamentoLeve"
 ];
-
 
 // Guarda todos os exercícios e informações do quarto treino.
 const treinoQuatroEmCasa = {
@@ -457,7 +450,6 @@ const treinoQuatroEmCasa = {
     },
 }
 
-
 // Define a ordem em que os exercícios do quarto treino aparecerão.
 const ordemExerciciosTreinoQuatroEmCasa = [
     "caminhadaNoLugar",
@@ -466,7 +458,6 @@ const ordemExerciciosTreinoQuatroEmCasa = [
     "marchaJoelhos",
     "caminhadaRapida"
 ];
-
 
 // Guarda todos os exercícios e informações do quinto treino.
 const treinoCincoEmCasa = {
@@ -572,7 +563,6 @@ const treinoCincoEmCasa = {
         ]
     },
 }
-
 
 // Define a ordem em que os exercícios do quinto treino aparecerão.
 const ordemExerciciosTreinoCincoEmCasa = [

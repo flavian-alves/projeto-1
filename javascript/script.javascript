@@ -61,8 +61,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
     });
 
-    
-
     // Quando clicar no botão de menu...
     botaoMenuHamburguer.addEventListener("click", function () {
 
@@ -70,8 +68,6 @@ document.addEventListener("DOMContentLoaded", function () {
         menuNavegacao.classList.toggle("menu-aberto");
 
     });
-
-
 
     // Passa por cada link que existe dentro do menu.
     linksMenu.forEach(function (link) {
@@ -85,8 +81,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
         });
     });
-
-
 
     // Reúne todos os treinos em um só lugar.
     const treinosEmCasa = {
@@ -118,8 +112,6 @@ document.addEventListener("DOMContentLoaded", function () {
             numero: 2
         },
 
-
-
         // Guarda as informações do terceiro treino.
         treinoTresEmCasa: {
 
@@ -132,8 +124,6 @@ document.addEventListener("DOMContentLoaded", function () {
             // Identifica este como o treino número 3.
             numero: 3
         },
-
-
 
         // Guarda as informações do quarto treino.
         treinoQuatroEmCasa: {
@@ -161,8 +151,6 @@ document.addEventListener("DOMContentLoaded", function () {
             numero: 5
         }
     };
-
-
 
     // Guarda os textos que serão mostrados em cada treino.
     const informacoesTreinos = {
@@ -242,7 +230,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
     // 3. FUNÇÕES
 
-    
     // Abre o modal que for passado para esta função.
     function abreModal (modal){
 
@@ -276,60 +263,42 @@ document.addEventListener("DOMContentLoaded", function () {
         }
     }
 
-
-
     // Mostra na tela todas as informações do exercício escolhido.
     function mostrarExercicio(exercicio) {
-
-
 
         // Como estamos mostrando um exercício novamente,
         // ainda não chegamos ao fim dos treinos.
         fimDosTreinos = false;
 
-
-
         // Pega as informações do treino atual.
         const informacaoTreino = informacoesTreinos[nomeTreinoAtual];
-
-
 
         // Mostra o nome e a descrição do treino na tela.
         document.getElementById("treino-atual").innerHTML = `<strong>${informacaoTreino.titulo}</strong> - <span>${informacaoTreino.subtitulo}</span>`;
 
-
-
         // Mostra o nome do exercício.
         document.getElementById("nome-do-treino").textContent = exercicio.dados.nome;
-
 
         // Mostra qual parte do corpo o exercício trabalha.
         document.getElementById("musculo-trabalhado").textContent = exercicio.dados.descricao;
 
-
         // Mostra a quantidade de séries.
         document.getElementById("quantidade-de-series").textContent = exercicio.dados.series;
-
 
         // Mostra a quantidade de repetições.
         document.getElementById("quantidade-de-repeticoes").textContent = exercicio.dados.repeticoes;
 
-
         // Mostra o tempo de descanso.
         document.getElementById("tempo-de-descanso").textContent = exercicio.dados.descanso;
-
 
         // Mostra a primeira instrução do exercício.
         document.getElementById("primeira-instrucao").textContent = exercicio.dados.passos[0];
 
-
         // Mostra a segunda instrução do exercício.
         document.getElementById("segunda-instrucao").textContent = exercicio.dados.passos[1];
 
-
         // Mostra a terceira instrução do exercício.
         document.getElementById("terceira-instrucao").textContent = exercicio.dados.passos[2];
-
 
         // Mostra a quarta instrução do exercício.
         document.getElementById("quarta-instrucao").textContent = exercicio.dados.passos[3];
@@ -344,58 +313,41 @@ document.addEventListener("DOMContentLoaded", function () {
         // Mostra o número e o nome do treino atual.
         document.getElementById("treino-atual").innerHTML = `<strong>Treino ${treinoAtual.numero}</strong> - ${treinoAtual.dados.titulo}`;
 
-
-
         // Pega o espaço onde o vídeo do exercício será mostrado.
         const videoExercicio = document.getElementById("video-exercicio");
 
-
-
         // Verifica se o exercício possui um vídeo.
         if (exercicio.dados.video) {
-
 
             // Se tiver vídeo, coloca o endereço dele no espaço do vídeo.
             videoExercicio.src = `https://www.youtube.com/embed/${exercicio.dados.video}`;
 
         } else {
 
-
             // Se não tiver vídeo, deixa o espaço vazio.
             videoExercicio.src = "";
 
-
         }
-
-
 
         // Mostra em qual exercício estamos.
         // Exemplo: "2/5" significa exercício 2 de um total de 5.
         document.getElementById("contador-pagina-exercicio").textContent = `${numeroAtual}/${quantidadeExercicios}`;
 
-
-
         // Verifica se este é o último exercício do treino.
         if (numeroAtual === quantidadeExercicios) {
-
 
             // Se for o último, o botão avisa que o próximo será outro treino.
             document.getElementById("proximo").textContent = "Próximo Treino";
 
         } else {
 
-
             // Se ainda houver exercícios, mostra "Próximo Exercício".
             document.getElementById("proximo").textContent = "Próximo Exercício";
 
-
         }
-
-
 
         // Verifica se estamos no primeiro exercício.
         if (numeroAtual === 1) {
-
 
             // No primeiro exercício não existe exercício anterior,
             // então o botão fica escondido.
@@ -403,13 +355,10 @@ document.addEventListener("DOMContentLoaded", function () {
 
         } else {
 
-
             // A partir do segundo exercício, mostra o botão "Anterior".
             botaoExercicioAnterior.style.display = "flex";
 
-
         }
-
         
     }
 
@@ -511,7 +460,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
     });
 
-
     // Espera o usuário clicar no botão de exercício anterior.
     botaoExercicioAnterior.addEventListener("click", function() {
 
@@ -544,7 +492,6 @@ document.addEventListener("DOMContentLoaded", function () {
         }
     });
 
-
     // Espera o usuário clicar no botão "Sobre".
     botaoSobre.addEventListener("click", function(){
 
@@ -558,7 +505,6 @@ document.addEventListener("DOMContentLoaded", function () {
         });
 
     });
-
 
     // 4. O QUE OS BOTOES DEVEM FAZER
 
@@ -582,7 +528,6 @@ document.addEventListener("DOMContentLoaded", function () {
         })
     })
 
-
     // Passa por todos os botões de voltar.
     // Cada botão será chamado de "botaoVoltarDaVez".
     botoesVoltar.forEach (function(botaoVoltarDaVez){
@@ -600,7 +545,6 @@ document.addEventListener("DOMContentLoaded", function () {
         })
         
     })
-
 
     // Passa por todos os botões que escolhem o tipo de treino.
     botoesTipoTreino.forEach(function(botao) {
@@ -626,7 +570,6 @@ document.addEventListener("DOMContentLoaded", function () {
             
         });
     });
-
 
     // Cria os cards dos exercícios de um treino.
     function criarCardsExercicios(dadosTreino, ordemExercicios) {
@@ -717,9 +660,7 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 
-
     // Abre o modal de Iniciantes.
-
     // Verifica se o botão de Iniciantes foi encontrado.
     if (botaoIniciantes) {
         
@@ -730,7 +671,6 @@ document.addEventListener("DOMContentLoaded", function () {
             abreModal(modalTreinoEmCasa);
         });
     }
-
 
     // Abre o modal com os exercícios do treino escolhido.
     opcoesTreinos.forEach(function(opcao) {
