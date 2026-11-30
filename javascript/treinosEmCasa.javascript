@@ -113,7 +113,7 @@ const treinoDoisEmCasa = {
         repeticoes: "1",
         descanso: "Caminhe no seu ritmo",
         
-        video: "baCXyqhmuN4",
+        video: "x5BJkTs_6ek",
         
         // Passo a passo do exercício.
         passos: [
