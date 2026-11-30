@@ -228,7 +228,7 @@ const treinoTresEmCasa = {
         repeticoes: "Durante 30s",
         descanso: "30s",
         
-        video: "baCXyqhmuN4",
+        video: "HVgqbyEjTu4",
         
         // Passo a passo do exercício.
         passos: [
