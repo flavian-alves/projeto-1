@@ -1979,32 +1979,93 @@ dialog::backdrop {
         font-size: clamp(0.6rem, 0.9vw, 0.9rem);
     }
 
-/* Aplica os estilos abaixo a ".janela-modal". */
-    .janela-modal{
+/* RESPONSIVIDADE DO MODAL 1 - CELULARES */
+/* Aplica os estilos abaixo ao modal principal de treinos para iniciantes. */
+    #modal-treino-iniciantes .janela-modal {
         /* Define a largura do elemento. */
         width: 95%;
+        /* Faz o tamanho incluir o conteúdo, o espaço interno e a borda. */
+        box-sizing: border-box;
     }
 
-/* Aplica os estilos abaixo a ".quant-treino-modal". */
-    .quant-treino-modal{
+/* Aplica os estilos abaixo à área de seleção dos treinos. */
+    #modal-treino-iniciantes .seleciona-treino {
+        /* Define a largura do elemento, descontando as margens laterais. */
+        width: calc(100% - 40px);
         /* Define o espaço do lado de fora do elemento. */
-        margin: 5px;
+        margin: 10px 20px;
+    }
+
+/* Aplica os estilos abaixo aos cartões de opções de treino. */
+    #modal-treino-iniciantes .opcoes-treino-modal {
+        /* Define como o elemento vai aparecer e se organizar na página. */
+        display: flex;
+        /* Alinha os itens no sentido contrário ao principal do Flexbox. */
+        align-items: center;
+        /* Organiza os itens no sentido principal do Flexbox. */
+        justify-content: flex-start;
+        /* Define o espaço entre os itens. */
+        gap: 10px;
+        /* Define a largura do elemento. */
+        width: 100%;
+        /* Define o espaço entre o conteúdo e a borda. */
+        padding: 8px;
+        /* Faz o tamanho incluir o conteúdo, o espaço interno e a borda. */
+        box-sizing: border-box;
+    }
+
+/* Aplica os estilos abaixo ao número de identificação do treino. */
+    #modal-treino-iniciantes .num-opcao-treino-modal {
+        /* Define o tamanho fixo do elemento dentro do Flexbox. */
+        flex: 0 0 60px;
+        /* Define a largura do elemento. */
+        width: 60px;
+        /* Define a altura do elemento. */
+        height: 60px;
+        /* Define o espaço entre o conteúdo e a borda. */
+        padding: 0;
+        /* Define o espaço do lado de fora do elemento. */
+        margin: 0;
+        /* Faz o tamanho incluir o conteúdo, o espaço interno e a borda. */
+        box-sizing: border-box;
+    }
+
+/* Aplica os estilos abaixo à área dos textos de cada opção de treino. */
+    #modal-treino-iniciantes .textos-opcao-treino-modal {
+        /* Permite que o texto ocupe o espaço disponível. */
+        flex: 1 1 0;
+        /* Impede que o elemento fique menor que o necessário para preservar o layout. */
+        min-width: 0;
+    }
+
+/* Aplica os estilos abaixo à quantidade de treinos disponíveis. */
+    #modal-treino-iniciantes .quant-treino-modal {
+        /* Define o tamanho fixo do elemento dentro do Flexbox. */
+        flex: 0 0 88px;
+        /* Define a largura do elemento. */
+        width: 88px;
+        /* Define a largura mínima permitida. */
+        min-width: 0;
+        /* Define o espaço do lado de fora do elemento. */
+        margin: 0;
         /* Define o espaço entre o conteúdo e a borda. */
         padding: 5px;
-        /* Define a largura do elemento. */
-        width: 120px;
+        /* Faz o tamanho incluir o conteúdo, o espaço interno e a borda. */
+        box-sizing: border-box;
+    }
+
+/* Aplica os estilos abaixo à seta de indicação de cada opção de treino. */
+    #modal-treino-iniciantes .seta-opcao-treino-modal {
+        /* Impede que o elemento diminua de tamanho dentro do Flexbox. */
+        flex: 0 0 auto;
+        /* Define o espaço do lado de fora do elemento. */
+        margin: 0 5px;
     }
 
 /* Aplica os estilos abaixo a ".quant-treino-modal p". */
     .quant-treino-modal p{
        /* Define o tamanho do texto. */
        font-size: clamp(0.7rem, 1.0vw, 1.0rem);
-    }
-
-/* Aplica os estilos abaixo a ".seta-opcao-treino-modal". */
-    .seta-opcao-treino-modal{
-        /* Define o espaço do lado de fora do elemento. */
-        margin: 5px 10px 5px 5px;
     }
 
 /* Aplica os estilos abaixo a ".titulo-janela-modal". */
@@ -2351,12 +2412,6 @@ dialog::backdrop {
     .titulo-janela-modal .imagem-botao-fechar{
         /* Define a largura do elemento. */
         width: 35px;
-    }
-
-/* Aplica os estilos abaixo a ".janela-modal". */
-    .janela-modal{
-        /* Define a largura do elemento. */
-        width: 80%;
     }
 
 /* Aplica os estilos abaixo a ".titulo-janela-modal .card-dica-imagem". */
