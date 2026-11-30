@@ -2017,17 +2017,19 @@ dialog::backdrop {
 /* Aplica os estilos abaixo ao número de identificação do treino. */
     #modal-treino-iniciantes .num-opcao-treino-modal {
         /* Define o tamanho fixo do elemento dentro do Flexbox. */
-        flex: 0 0 60px;
+        flex: 0 0 40px;
         /* Define a largura do elemento. */
-        width: 60px;
+        width: 40px;
         /* Define a altura do elemento. */
-        height: 60px;
+        height: 40px;
         /* Define o espaço entre o conteúdo e a borda. */
         padding: 0;
         /* Define o espaço do lado de fora do elemento. */
         margin: 0;
         /* Faz o tamanho incluir o conteúdo, o espaço interno e a borda. */
         box-sizing: border-box;
+        /* Determina o arredondamento da borda. */
+        border-radius: 15px;
     }
 
 /* Aplica os estilos abaixo à área dos textos de cada opção de treino. */
